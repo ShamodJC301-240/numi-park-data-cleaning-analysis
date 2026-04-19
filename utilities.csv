@@ -1,0 +1,989 @@
+utility_id,household_id,address,water_provider,monthly_water_gal,monthly_water_cost,electric_provider,monthly_kwh,monthly_electric_cost,heating_fuel,monthly_heat_cost,internet_provider,internet_speed_mbps,trash_pickup_day,recycling_pickup_day,solar_panels
+UTL0001,HH0001,614 Maple Avenue,Numi Park Water Dept,7253,117.27,Green Ridge Electric,1477,118.48,Electric,295.77,Spectrum,25,Wednesday,Thursday,No
+UTL0002,HH0002,394 Maple Avenue,Numi Park Water Dept,9903,88.25,Green Ridge Electric,1605,232.3,Propane,209.8,None,200,Wednesday,Tuesday,No
+UTL0003,HH0003,808 Maple Avenue,Numi Park Water Dept,6197,38.84,Green Ridge Electric,567,260.78,Oil,243.03,None,25,Monday,Wednesday,Yes
+UTL0004,HH0004,348 Maple Avenue,Numi Park Water Dept,4608,87.05,Green Ridge Electric,1028,166.89,Oil,279.03,VT Fiber,500,Thursday,Friday,No
+UTL0005,HH0005,572 Maple Avenue,Numi Park Water Dept,4173,25.82,Green Ridge Electric,524,220.73,Wood Pellet,76.36,Spectrum,100,Tuesday,Friday,Yes
+UTL0006,HH0006,922 Maple Avenue,Numi Park Water Dept,11162,36.45,Green Ridge Electric,1956,219.89,Natural Gas,61.86,Satellite,500,Wednesday,Monday,No
+UTL0007,HH0007,976 Maple Avenue,Numi Park Water Dept,8057,67.67,Green Ridge Electric,1037,225.51,Natural Gas,290.99,None,1000,Friday,Tuesday,No
+UTL0008,HH0008,24 Maple Avenue,Numi Park Water Dept,8026,107.33,Green Ridge Electric,1046,180.84,Natural Gas,102.25,Spectrum,200,Thursday,Thursday,Yes
+UTL0009,HH0009,148 Maple Avenue,Numi Park Water Dept,3351,92.29,Green Ridge Electric,1254,149.54,Propane,141.67,VT Fiber,200,Friday,Wednesday,No
+UTL0010,HH0010,206 Maple Avenue,Numi Park Water Dept,5969,108.86,Green Ridge Electric,1869,89.38,Wood Pellet,318.29,None,200,Tuesday,Tuesday,No
+UTL0011,HH0011,130 Maple Avenue,Numi Park Water Dept,10016,114.91,Green Ridge Electric,980,128.73,Natural Gas,249.4,None,100,Tuesday,Thursday,Yes
+UTL0012,HH0012,420 Maple Avenue,Numi Park Water Dept,2898,74.96,Green Ridge Electric,446,198.75,Wood Pellet,249.67,Spectrum,200,Friday,Monday,No
+UTL0013,HH0013,420 Maple Avenue,Numi Park Water Dept,2983,82.83,Green Ridge Electric,1587,167.9,Wood Pellet,149.96,Satellite,0,Monday,Wednesday,Yes
+UTL0014,HH0014,122 Maple Avenue,Numi Park Water Dept,7863,26.11,Green Ridge Electric,1260,184.37,Natural Gas,229.03,Satellite,200,Thursday,Thursday,Yes
+UTL0015,HH0015,50 Maple Avenue,Numi Park Water Dept,11028,95.22,Green Ridge Electric,1777,97.5,Natural Gas,111.47,Spectrum,100,Tuesday,Monday,No
+UTL0016,HH0016,834 Maple Avenue,Numi Park Water Dept,6305,47.37,Green Ridge Electric,2012,106.81,Wood Pellet,221.24,Satellite,200,Friday,Thursday,No
+UTL0017,HH0017,740 Maple Avenue,Numi Park Water Dept,10125,114.84,Green Ridge Electric,518,166.72,Electric,274.08,Spectrum,1000,Friday,Friday,No
+UTL0018,HH0018,320 Maple Avenue,Numi Park Water Dept,2812,40.08,Green Ridge Electric,1139,186.47,Electric,214.14,Spectrum,1000,Wednesday,Monday,No
+UTL0019,HH0019,450 Maple Avenue,Numi Park Water Dept,4245,26.3,Green Ridge Electric,1180,72.02,Natural Gas,126.42,VT Fiber,100,Friday,Friday,No
+UTL0020,HH0020,302 Maple Avenue,Numi Park Water Dept,11443,77.22,Green Ridge Electric,1994,139.35,Oil,73.27,VT Fiber,25,Wednesday,Tuesday,No
+UTL0021,HH0021,298 Maple Avenue,Numi Park Water Dept,5359,69.44,Green Ridge Electric,2187,202.11,Natural Gas,209.74,Spectrum,25,Friday,Tuesday,No
+UTL0022,HH0022,346 Maple Avenue,Numi Park Water Dept,9732,114.41,Green Ridge Electric,1947,176.05,Oil,257.23,None,100,Monday,Tuesday,No
+UTL0023,HH0023,198 Maple Avenue,Numi Park Water Dept,3213,56.29,Green Ridge Electric,1609,267.21,Propane,135.16,None,100,Monday,Friday,No
+UTL0024,HH0024,884 Maple Avenue,Numi Park Water Dept,11442,31.49,Green Ridge Electric,1325,210.61,Electric,71.28,None,500,Friday,Friday,No
+UTL0025,HH0025,318 Maple Avenue,Numi Park Water Dept,9894,72.68,Green Ridge Electric,1579,61.14,Oil,50.69,VT Fiber,200,Friday,Monday,No
+UTL0026,HH0026,758 Maple Avenue,Numi Park Water Dept,8963,101.51,Green Ridge Electric,1492,66.54,Electric,95.07,Spectrum,500,Wednesday,Monday,No
+UTL0027,HH0027,22 Maple Avenue,Numi Park Water Dept,2057,42.45,Green Ridge Electric,1845,163.0,Wood Pellet,223.37,Spectrum,1000,Thursday,Friday,No
+UTL0028,HH0028,380 Maple Avenue,Numi Park Water Dept,10331,83.66,Green Ridge Electric,1549,208.09,Natural Gas,93.74,VT Fiber,200,Tuesday,Wednesday,Yes
+UTL0029,HH0029,178 Maple Avenue,Numi Park Water Dept,10044,55.48,Green Ridge Electric,448,278.81,Wood Pellet,260.66,Satellite,100,Tuesday,Thursday,No
+UTL0030,HH0030,890 Maple Avenue,Numi Park Water Dept,6183,30.33,Green Ridge Electric,1643,274.21,Wood Pellet,126.88,VT Fiber,25,Wednesday,Wednesday,No
+UTL0031,HH0031,588 Maple Avenue,Numi Park Water Dept,5413,117.45,Green Ridge Electric,664,140.66,Wood Pellet,271.89,Spectrum,0,Monday,Tuesday,Yes
+UTL0032,HH0032,78 Maple Avenue,Numi Park Water Dept,5804,56.92,Green Ridge Electric,1447,137.03,Natural Gas,174.79,Spectrum,100,Tuesday,Monday,No
+UTL0033,HH0033,74 Maple Avenue,Numi Park Water Dept,5243,47.57,Green Ridge Electric,667,274.75,Propane,57.89,Spectrum,0,Monday,Tuesday,No
+UTL0034,HH0034,424 Maple Avenue,Numi Park Water Dept,3250,43.05,Green Ridge Electric,2099,261.57,Oil,186.2,Spectrum,25,Friday,Friday,No
+UTL0035,HH0035,50 Maple Avenue,Numi Park Water Dept,6235,56.24,Green Ridge Electric,613,167.3,Electric,82.05,Satellite,1000,Thursday,Wednesday,Yes
+UTL0036,HH0036,450 Maple Avenue,Numi Park Water Dept,10658,49.49,Green Ridge Electric,451,76.37,Oil,196.41,Spectrum,200,Wednesday,Thursday,Yes
+UTL0037,HH0037,280 Maple Avenue,Numi Park Water Dept,3916,87.23,Green Ridge Electric,1994,261.51,Wood Pellet,121.96,Satellite,100,Thursday,Thursday,No
+UTL0038,HH0038,178 Maple Avenue,Numi Park Water Dept,11434,117.38,Green Ridge Electric,1773,93.48,Wood Pellet,283.01,None,500,Wednesday,Thursday,Yes
+UTL0039,HH0039,846 Maple Avenue,Numi Park Water Dept,6211,94.76,Green Ridge Electric,1607,111.5,Oil,244.92,VT Fiber,25,Monday,Friday,No
+UTL0040,HH0040,892 Maple Avenue,Numi Park Water Dept,11213,102.74,Green Ridge Electric,1290,278.26,Oil,304.88,VT Fiber,25,Wednesday,Thursday,No
+UTL0041,HH0041,830 Maple Avenue,Numi Park Water Dept,9035,88.45,Green Ridge Electric,1753,153.57,Propane,52.05,Satellite,0,Wednesday,Friday,Yes
+UTL0042,HH0042,660 Maple Avenue,Numi Park Water Dept,9162,118.66,Green Ridge Electric,1434,120.27,Electric,61.09,Spectrum,0,Wednesday,Wednesday,No
+UTL0043,HH0043,242 Maple Avenue,Numi Park Water Dept,11137,112.89,Green Ridge Electric,1868,115.04,Natural Gas,132.59,VT Fiber,1000,Wednesday,Friday,No
+UTL0044,HH0044,384 Cedar Street,Numi Park Water Dept,10432,69.88,Green Ridge Electric,414,101.22,Electric,249.0,Spectrum,500,Thursday,Friday,No
+UTL0045,HH0045,164 Cedar Street,Numi Park Water Dept,4901,26.37,Green Ridge Electric,1759,228.05,Oil,276.41,VT Fiber,500,Friday,Thursday,No
+UTL0046,HH0046,506 Cedar Street,Numi Park Water Dept,8570,100.59,Green Ridge Electric,1807,261.45,Propane,74.74,None,200,Friday,Tuesday,Yes
+UTL0047,HH0047,680 Cedar Street,Numi Park Water Dept,5155,75.54,Green Ridge Electric,1815,130.63,Oil,256.66,Satellite,100,Tuesday,Wednesday,No
+UTL0048,HH0048,712 Cedar Street,Numi Park Water Dept,9773,64.24,Green Ridge Electric,688,186.58,Electric,47.45,None,200,Monday,Tuesday,No
+UTL0049,HH0049,418 Cedar Street,Numi Park Water Dept,6087,72.92,Green Ridge Electric,1867,121.87,Natural Gas,77.97,Satellite,1000,Tuesday,Friday,No
+UTL0050,HH0050,98 Cedar Street,Numi Park Water Dept,8883,39.44,Green Ridge Electric,681,78.76,Natural Gas,246.31,VT Fiber,0,Friday,Wednesday,No
+UTL0051,HH0051,186 Cedar Street,Numi Park Water Dept,3778,105.64,Green Ridge Electric,2031,227.33,Electric,119.18,None,25,Monday,Thursday,No
+UTL0052,HH0052,956 Cedar Street,Numi Park Water Dept,10972,45.77,Green Ridge Electric,662,106.43,Oil,150.98,None,1000,Friday,Wednesday,No
+UTL0053,HH0053,604 Cedar Street,Numi Park Water Dept,8311,104.19,Green Ridge Electric,1714,242.91,Propane,156.37,None,200,Monday,Tuesday,No
+UTL0054,HH0054,164 Cedar Street,Numi Park Water Dept,4405,114.19,Green Ridge Electric,1638,82.93,Propane,195.5,Spectrum,25,Thursday,Friday,No
+UTL0055,HH0055,208 Cedar Street,Numi Park Water Dept,2865,58.49,Green Ridge Electric,739,128.9,Oil,260.94,None,1000,Thursday,Monday,No
+UTL0056,HH0056,704 Cedar Street,Numi Park Water Dept,9306,58.92,Green Ridge Electric,920,209.15,Oil,269.57,Spectrum,200,Wednesday,Thursday,No
+UTL0057,HH0057,538 Cedar Street,Numi Park Water Dept,10560,42.81,Green Ridge Electric,466,111.06,Wood Pellet,112.0,Satellite,0,Wednesday,Monday,No
+UTL0058,HH0058,332 Cedar Street,Numi Park Water Dept,2589,68.98,Green Ridge Electric,1132,246.49,Natural Gas,222.92,Satellite,0,Tuesday,Thursday,Yes
+UTL0059,HH0059,448 Cedar Street,Numi Park Water Dept,8121,111.51,Green Ridge Electric,484,64.39,Wood Pellet,301.43,Satellite,0,Friday,Monday,No
+UTL0060,HH0060,922 Cedar Street,Numi Park Water Dept,6646,31.62,Green Ridge Electric,1674,218.46,Electric,257.89,Satellite,500,Thursday,Wednesday,No
+UTL0061,HH0061,354 Cedar Street,Numi Park Water Dept,11836,61.23,Green Ridge Electric,742,269.55,Propane,198.62,None,25,Thursday,Thursday,Yes
+UTL0062,HH0062,968 Cedar Street,Numi Park Water Dept,2258,48.74,Green Ridge Electric,800,146.73,Propane,279.65,VT Fiber,200,Tuesday,Wednesday,Yes
+UTL0063,HH0063,390 Cedar Street,Numi Park Water Dept,7374,103.35,Green Ridge Electric,1245,269.72,Natural Gas,298.06,None,1000,Tuesday,Tuesday,Yes
+UTL0064,HH0064,800 Cedar Street,Numi Park Water Dept,4137,61.01,Green Ridge Electric,528,154.67,Wood Pellet,40.5,Spectrum,25,Friday,Friday,No
+UTL0065,HH0065,264 Cedar Street,Numi Park Water Dept,2915,89.3,Green Ridge Electric,1205,202.86,Electric,90.31,None,100,Wednesday,Thursday,Yes
+UTL0066,HH0066,866 Cedar Street,Numi Park Water Dept,2545,102.94,Green Ridge Electric,1664,215.22,Electric,134.7,None,25,Wednesday,Wednesday,No
+UTL0067,HH0067,928 Cedar Street,Numi Park Water Dept,4652,33.89,Green Ridge Electric,835,264.69,Wood Pellet,238.6,None,25,Thursday,Monday,No
+UTL0068,HH0068,66 Cedar Street,Numi Park Water Dept,2053,39.45,Green Ridge Electric,1076,105.97,Wood Pellet,316.64,VT Fiber,0,Tuesday,Monday,Yes
+UTL0069,HH0069,316 Cedar Street,Numi Park Water Dept,3955,25.7,Green Ridge Electric,593,139.65,Propane,128.5,Spectrum,200,Monday,Wednesday,No
+UTL0070,HH0070,270 Cedar Street,Numi Park Water Dept,9825,96.58,Green Ridge Electric,1343,225.73,Electric,66.95,Spectrum,25,Thursday,Thursday,No
+UTL0071,HH0071,966 Cedar Street,Numi Park Water Dept,6611,63.63,Green Ridge Electric,1370,223.69,Wood Pellet,69.95,None,25,Thursday,Friday,No
+UTL0072,HH0072,888 Lakeview Drive,Numi Park Water Dept,4692,25.6,Green Ridge Electric,1517,189.72,Electric,52.21,Satellite,100,Thursday,Monday,No
+UTL0073,HH0073,288 Lakeview Drive,Numi Park Water Dept,7482,63.23,Green Ridge Electric,447,72.93,Propane,311.86,None,1000,Tuesday,Tuesday,No
+UTL0074,HH0074,50 Lakeview Drive,Numi Park Water Dept,7501,54.96,Green Ridge Electric,1869,98.29,Propane,146.82,None,1000,Friday,Monday,No
+UTL0075,HH0075,820 Lakeview Drive,Numi Park Water Dept,11359,71.54,Green Ridge Electric,1660,119.01,Electric,171.91,VT Fiber,100,Friday,Wednesday,No
+UTL0076,HH0076,442 Lakeview Drive,Numi Park Water Dept,9710,89.73,Green Ridge Electric,1764,171.05,Electric,138.22,None,25,Wednesday,Thursday,No
+UTL0077,HH0077,724 Lakeview Drive,Numi Park Water Dept,4393,25.77,Green Ridge Electric,2074,179.79,Propane,133.91,Satellite,1000,Thursday,Thursday,Yes
+UTL0078,HH0078,100 Lakeview Drive,Numi Park Water Dept,10244,73.66,Green Ridge Electric,1262,271.98,Propane,246.08,Spectrum,25,Thursday,Thursday,No
+UTL0079,HH0079,746 Lakeview Drive,Numi Park Water Dept,11101,44.55,Green Ridge Electric,908,103.31,Natural Gas,136.69,VT Fiber,0,Wednesday,Tuesday,No
+UTL0080,HH0080,298 Lakeview Drive,Numi Park Water Dept,8084,45.94,Green Ridge Electric,1736,67.48,Natural Gas,155.89,VT Fiber,500,Thursday,Wednesday,Yes
+UTL0081,HH0081,260 Lakeview Drive,Numi Park Water Dept,4493,27.29,Green Ridge Electric,1875,119.55,Oil,297.49,VT Fiber,100,Wednesday,Tuesday,No
+UTL0082,HH0082,822 Lakeview Drive,Numi Park Water Dept,8946,34.46,Green Ridge Electric,1375,190.9,Electric,203.35,Satellite,200,Friday,Monday,No
+UTL0083,HH0083,446 Lakeview Drive,Numi Park Water Dept,2750,116.81,Green Ridge Electric,1500,141.49,Oil,76.97,Satellite,25,Friday,Tuesday,No
+UTL0084,HH0084,86 Lakeview Drive,Numi Park Water Dept,6547,45.93,Green Ridge Electric,1664,99.14,Natural Gas,47.53,None,1000,Friday,Tuesday,No
+UTL0085,HH0085,200 Lakeview Drive,Numi Park Water Dept,7730,89.34,Green Ridge Electric,1588,205.28,Electric,241.38,None,25,Friday,Tuesday,No
+UTL0086,HH0086,726 Lakeview Drive,Numi Park Water Dept,2511,62.59,Green Ridge Electric,1368,264.32,Propane,202.68,VT Fiber,200,Tuesday,Wednesday,No
+UTL0087,HH0087,116 Lakeview Drive,Numi Park Water Dept,10049,88.88,Green Ridge Electric,1439,179.92,Electric,40.52,None,0,Friday,Monday,No
+UTL0088,HH0088,454 Lakeview Drive,Numi Park Water Dept,11317,35.84,Green Ridge Electric,1509,205.09,Electric,283.21,Spectrum,100,Friday,Wednesday,No
+UTL0089,HH0089,46 Lakeview Drive,Numi Park Water Dept,5376,50.66,Green Ridge Electric,1781,103.36,Natural Gas,193.54,Spectrum,200,Monday,Wednesday,No
+UTL0090,HH0090,984 Lakeview Drive,Numi Park Water Dept,3513,111.27,Green Ridge Electric,421,142.81,Propane,56.01,None,200,Wednesday,Tuesday,Yes
+UTL0091,HH0091,622 Lakeview Drive,Numi Park Water Dept,6771,77.46,Green Ridge Electric,1816,81.95,Electric,248.49,None,200,Friday,Wednesday,Yes
+UTL0092,HH0092,978 Lakeview Drive,Numi Park Water Dept,2222,42.61,Green Ridge Electric,1099,101.34,Oil,227.09,None,500,Tuesday,Thursday,Yes
+UTL0093,HH0093,304 Lakeview Drive,Numi Park Water Dept,3020,37.81,Green Ridge Electric,1842,142.56,Propane,307.15,Satellite,100,Thursday,Friday,No
+UTL0094,HH0094,644 Lakeview Drive,Numi Park Water Dept,4656,36.26,Green Ridge Electric,1280,103.65,Oil,48.87,Spectrum,100,Tuesday,Friday,No
+UTL0095,HH0095,658 Lakeview Drive,Numi Park Water Dept,6303,115.34,Green Ridge Electric,1473,189.02,Propane,81.95,Satellite,0,Wednesday,Tuesday,No
+UTL0096,HH0096,270 Lakeview Drive,Numi Park Water Dept,7623,55.19,Green Ridge Electric,861,151.46,Wood Pellet,312.88,None,0,Thursday,Monday,Yes
+UTL0097,HH0097,620 Lakeview Drive,Numi Park Water Dept,5520,101.05,Green Ridge Electric,2159,123.33,Natural Gas,197.32,Spectrum,500,Thursday,Thursday,No
+UTL0098,HH0098,862 Lakeview Drive,Numi Park Water Dept,3767,96.18,Green Ridge Electric,1200,122.23,Oil,313.19,VT Fiber,500,Friday,Tuesday,No
+UTL0099,HH0099,422 Lakeview Drive,Numi Park Water Dept,5700,101.16,Green Ridge Electric,1833,135.38,Natural Gas,40.81,VT Fiber,1000,Tuesday,Monday,No
+UTL0100,HH0100,988 Lakeview Drive,Numi Park Water Dept,6645,51.49,Green Ridge Electric,2169,154.47,Electric,162.15,Spectrum,1000,Thursday,Thursday,Yes
+UTL0101,HH0101,310 Lakeview Drive,Numi Park Water Dept,7443,44.53,Green Ridge Electric,896,191.09,Propane,234.86,VT Fiber,0,Tuesday,Thursday,Yes
+UTL0102,HH0102,576 Lakeview Drive,Numi Park Water Dept,9235,69.27,Green Ridge Electric,2181,105.66,Oil,265.13,VT Fiber,25,Tuesday,Friday,Yes
+UTL0103,HH0103,222 Lakeview Drive,Numi Park Water Dept,7521,113.86,Green Ridge Electric,1036,268.49,Wood Pellet,214.55,Spectrum,500,Tuesday,Friday,No
+UTL0104,HH0104,736 Lakeview Drive,Numi Park Water Dept,6665,27.0,Green Ridge Electric,1092,167.47,Propane,71.48,Satellite,500,Wednesday,Friday,No
+UTL0105,HH0105,442 Lakeview Drive,Numi Park Water Dept,11126,106.29,Green Ridge Electric,1653,224.2,Electric,197.56,Spectrum,200,Monday,Tuesday,No
+UTL0106,HH0106,740 Lakeview Drive,Numi Park Water Dept,5933,119.96,Green Ridge Electric,1943,246.94,Oil,87.23,Spectrum,1000,Wednesday,Thursday,No
+UTL0107,HH0107,870 Lakeview Drive,Numi Park Water Dept,5490,48.38,Green Ridge Electric,2018,224.19,Oil,79.23,Spectrum,500,Tuesday,Friday,No
+UTL0108,HH0108,154 Lakeview Drive,Numi Park Water Dept,5486,117.3,Green Ridge Electric,2143,109.88,Natural Gas,51.51,Satellite,100,Wednesday,Tuesday,No
+UTL0109,HH0109,980 Lakeview Drive,Numi Park Water Dept,11642,98.44,Green Ridge Electric,586,62.1,Oil,76.41,VT Fiber,1000,Friday,Friday,No
+UTL0110,HH0110,424 Lakeview Drive,Numi Park Water Dept,11482,116.21,Green Ridge Electric,471,71.01,Propane,313.25,None,25,Thursday,Tuesday,No
+UTL0111,HH0111,32 Lakeview Drive,Numi Park Water Dept,11357,100.65,Green Ridge Electric,2124,233.95,Oil,266.98,Satellite,500,Monday,Friday,No
+UTL0112,HH0112,884 Lakeview Drive,Numi Park Water Dept,3980,27.53,Green Ridge Electric,589,179.46,Propane,278.24,Spectrum,0,Monday,Tuesday,Yes
+UTL0113,HH0113,906 Lakeview Drive,Numi Park Water Dept,5887,115.33,Green Ridge Electric,1296,74.47,Wood Pellet,96.37,VT Fiber,0,Thursday,Thursday,No
+UTL0114,HH0114,754 Lakeview Drive,Numi Park Water Dept,3235,57.04,Green Ridge Electric,1768,191.79,Natural Gas,252.77,VT Fiber,500,Monday,Wednesday,Yes
+UTL0115,HH0115,50 Lakeview Drive,Numi Park Water Dept,7849,82.5,Green Ridge Electric,1976,112.08,Natural Gas,273.34,VT Fiber,100,Monday,Wednesday,No
+UTL0116,HH0116,122 Lakeview Drive,Numi Park Water Dept,4378,68.28,Green Ridge Electric,1810,257.92,Electric,233.36,None,200,Friday,Thursday,No
+UTL0117,HH0117,722 Lakeview Drive,Numi Park Water Dept,10391,34.03,Green Ridge Electric,1457,167.97,Oil,275.34,VT Fiber,500,Tuesday,Tuesday,No
+UTL0118,HH0118,396 Lakeview Drive,Numi Park Water Dept,11972,101.51,Green Ridge Electric,1110,72.21,Electric,189.67,VT Fiber,25,Friday,Monday,No
+UTL0119,HH0119,190 Lakeview Drive,Numi Park Water Dept,9986,109.75,Green Ridge Electric,528,106.04,Oil,89.18,VT Fiber,500,Friday,Thursday,Yes
+UTL0120,HH0120,270 Lakeview Drive,Numi Park Water Dept,7204,92.97,Green Ridge Electric,1819,131.37,Wood Pellet,81.03,None,100,Monday,Thursday,No
+UTL0121,HH0121,654 Lakeview Drive,Numi Park Water Dept,5020,64.55,Green Ridge Electric,715,112.63,Natural Gas,168.23,Satellite,25,Friday,Friday,No
+UTL0122,HH0122,148 Lakeview Drive,Numi Park Water Dept,5065,79.33,Green Ridge Electric,1174,61.46,Oil,204.37,Spectrum,0,Monday,Friday,No
+UTL0123,HH0123,456 Lakeview Drive,Numi Park Water Dept,5323,28.37,Green Ridge Electric,1939,209.18,Electric,319.99,Spectrum,200,Friday,Wednesday,Yes
+UTL0124,HH0124,630 Pine Ridge Road,Numi Park Water Dept,3987,81.43,Green Ridge Electric,962,229.64,Propane,259.09,Spectrum,500,Monday,Monday,No
+UTL0125,HH0125,354 Pine Ridge Road,Numi Park Water Dept,6862,88.71,Green Ridge Electric,1009,171.35,Propane,260.78,Satellite,100,Thursday,Friday,Yes
+UTL0126,HH0126,748 Pine Ridge Road,Numi Park Water Dept,11593,97.92,Green Ridge Electric,1940,225.45,Oil,44.91,None,1000,Thursday,Thursday,Yes
+UTL0127,HH0127,954 Pine Ridge Road,Numi Park Water Dept,6986,35.99,Green Ridge Electric,1199,242.94,Natural Gas,192.98,Satellite,200,Wednesday,Tuesday,Yes
+UTL0128,HH0128,226 Pine Ridge Road,Numi Park Water Dept,11406,25.29,Green Ridge Electric,1352,204.22,Wood Pellet,146.63,None,0,Thursday,Wednesday,No
+UTL0129,HH0129,786 Pine Ridge Road,Numi Park Water Dept,2702,38.6,Green Ridge Electric,637,162.22,Propane,107.03,Spectrum,25,Tuesday,Wednesday,Yes
+UTL0130,HH0130,772 Pine Ridge Road,Numi Park Water Dept,2470,55.22,Green Ridge Electric,2192,215.41,Natural Gas,295.67,Satellite,0,Wednesday,Wednesday,Yes
+UTL0131,HH0131,356 Pine Ridge Road,Numi Park Water Dept,6534,41.56,Green Ridge Electric,803,199.04,Natural Gas,289.61,Spectrum,0,Friday,Wednesday,No
+UTL0132,HH0132,596 Pine Ridge Road,Numi Park Water Dept,7747,37.65,Green Ridge Electric,2014,92.84,Propane,316.37,VT Fiber,0,Monday,Monday,No
+UTL0133,HH0133,858 Pine Ridge Road,Numi Park Water Dept,5930,112.94,Green Ridge Electric,893,157.58,Wood Pellet,61.02,Satellite,100,Friday,Wednesday,Yes
+UTL0134,HH0134,310 Pine Ridge Road,Numi Park Water Dept,4936,80.98,Green Ridge Electric,1251,255.9,Oil,283.08,None,25,Tuesday,Friday,No
+UTL0135,HH0135,94 Pine Ridge Road,Numi Park Water Dept,7099,83.84,Green Ridge Electric,1159,130.13,Propane,173.21,None,500,Tuesday,Wednesday,No
+UTL0136,HH0136,950 Pine Ridge Road,Numi Park Water Dept,9339,69.98,Green Ridge Electric,1386,278.09,Electric,79.59,None,1000,Friday,Friday,Yes
+UTL0137,HH0137,984 Pine Ridge Road,Numi Park Water Dept,8973,99.04,Green Ridge Electric,439,145.88,Oil,301.63,None,0,Wednesday,Tuesday,Yes
+UTL0138,HH0138,856 Pine Ridge Road,Numi Park Water Dept,11355,108.82,Green Ridge Electric,1001,111.76,Oil,268.76,None,0,Tuesday,Tuesday,No
+UTL0139,HH0139,116 Pine Ridge Road,Numi Park Water Dept,6143,119.63,Green Ridge Electric,2153,218.85,Oil,218.66,Spectrum,100,Thursday,Monday,No
+UTL0140,HH0140,136 Pine Ridge Road,Numi Park Water Dept,2112,29.57,Green Ridge Electric,606,215.0,Electric,214.79,VT Fiber,200,Wednesday,Wednesday,No
+UTL0141,HH0141,322 Pine Ridge Road,Numi Park Water Dept,10519,89.96,Green Ridge Electric,930,260.68,Natural Gas,289.23,Spectrum,0,Monday,Thursday,No
+UTL0142,HH0142,728 Pine Ridge Road,Numi Park Water Dept,6908,112.99,Green Ridge Electric,568,141.89,Wood Pellet,319.26,VT Fiber,1000,Friday,Wednesday,No
+UTL0143,HH0143,62 Pine Ridge Road,Numi Park Water Dept,7555,32.11,Green Ridge Electric,2092,159.28,Propane,282.16,None,100,Monday,Thursday,No
+UTL0144,HH0144,246 Pine Ridge Road,Numi Park Water Dept,5805,44.21,Green Ridge Electric,623,164.75,Propane,277.79,Satellite,100,Wednesday,Monday,Yes
+UTL0145,HH0145,86 Pine Ridge Road,Numi Park Water Dept,7472,58.36,Green Ridge Electric,448,222.0,Oil,264.77,Satellite,0,Wednesday,Friday,No
+UTL0146,HH0146,632 Pine Ridge Road,Numi Park Water Dept,8885,35.49,Green Ridge Electric,1673,261.28,Natural Gas,155.88,Spectrum,0,Friday,Tuesday,No
+UTL0147,HH0147,988 Pine Ridge Road,Numi Park Water Dept,4533,41.69,Green Ridge Electric,1389,269.32,Natural Gas,151.25,Satellite,1000,Monday,Thursday,No
+UTL0148,HH0148,734 Pine Ridge Road,Numi Park Water Dept,6552,98.89,Green Ridge Electric,491,109.14,Electric,193.2,Spectrum,200,Thursday,Friday,No
+UTL0149,HH0149,722 Pine Ridge Road,Numi Park Water Dept,10614,82.11,Green Ridge Electric,2137,268.2,Propane,265.89,Spectrum,25,Friday,Monday,No
+UTL0150,HH0150,448 Pine Ridge Road,Numi Park Water Dept,9630,96.1,Green Ridge Electric,530,217.89,Wood Pellet,161.6,None,0,Friday,Tuesday,No
+UTL0151,HH0151,78 Pine Ridge Road,Numi Park Water Dept,4558,116.29,Green Ridge Electric,705,205.18,Oil,95.22,VT Fiber,0,Monday,Friday,No
+UTL0152,HH0152,838 Pine Ridge Road,Numi Park Water Dept,9463,74.38,Green Ridge Electric,894,141.3,Wood Pellet,153.42,VT Fiber,100,Wednesday,Thursday,Yes
+UTL0153,HH0153,482 Pine Ridge Road,Numi Park Water Dept,10298,114.43,Green Ridge Electric,1574,99.52,Natural Gas,211.91,None,1000,Tuesday,Tuesday,Yes
+UTL0154,HH0154,706 Pine Ridge Road,Numi Park Water Dept,7909,101.63,Green Ridge Electric,2136,72.32,Electric,261.51,Satellite,25,Thursday,Thursday,No
+UTL0155,HH0155,566 Pine Ridge Road,Numi Park Water Dept,9369,41.52,Green Ridge Electric,1551,124.03,Wood Pellet,65.86,Spectrum,500,Thursday,Tuesday,No
+UTL0156,HH0156,128 Pine Ridge Road,Numi Park Water Dept,2760,107.75,Green Ridge Electric,2129,122.6,Wood Pellet,217.1,Spectrum,500,Friday,Friday,Yes
+UTL0157,HH0157,176 Pine Ridge Road,Numi Park Water Dept,10545,50.42,Green Ridge Electric,1778,110.31,Natural Gas,165.36,None,200,Monday,Thursday,No
+UTL0158,HH0158,530 Pine Ridge Road,Numi Park Water Dept,4690,90.52,Green Ridge Electric,1406,214.59,Electric,238.53,None,100,Monday,Tuesday,Yes
+UTL0159,HH0159,762 Pine Ridge Road,Numi Park Water Dept,8934,115.65,Green Ridge Electric,1647,201.62,Natural Gas,153.71,None,100,Tuesday,Tuesday,No
+UTL0160,HH0160,958 Pine Ridge Road,Numi Park Water Dept,6773,41.7,Green Ridge Electric,1741,119.68,Natural Gas,258.51,Satellite,0,Thursday,Thursday,Yes
+UTL0161,HH0161,926 Birchwood Lane,Numi Park Water Dept,2501,65.56,Green Ridge Electric,1024,193.65,Propane,104.54,None,100,Friday,Friday,No
+UTL0162,HH0162,430 Birchwood Lane,Numi Park Water Dept,4031,54.23,Green Ridge Electric,1612,149.2,Natural Gas,309.22,Satellite,200,Tuesday,Thursday,No
+UTL0163,HH0163,614 Birchwood Lane,Numi Park Water Dept,3399,59.52,Green Ridge Electric,792,78.93,Propane,159.71,None,500,Friday,Friday,Yes
+UTL0164,HH0164,974 Birchwood Lane,Numi Park Water Dept,10408,83.96,Green Ridge Electric,416,239.1,Wood Pellet,198.19,Spectrum,500,Thursday,Wednesday,No
+UTL0165,HH0165,352 Birchwood Lane,Numi Park Water Dept,6048,89.35,Green Ridge Electric,1649,67.03,Electric,91.74,VT Fiber,500,Wednesday,Wednesday,No
+UTL0166,HH0166,520 Birchwood Lane,Numi Park Water Dept,11011,113.68,Green Ridge Electric,1220,129.13,Natural Gas,272.63,Spectrum,200,Tuesday,Friday,No
+UTL0167,HH0167,886 Birchwood Lane,Numi Park Water Dept,8204,77.18,Green Ridge Electric,1251,105.98,Natural Gas,46.89,Satellite,200,Friday,Tuesday,No
+UTL0168,HH0168,872 Birchwood Lane,Numi Park Water Dept,3335,91.95,Green Ridge Electric,1901,165.07,Electric,47.87,Spectrum,500,Wednesday,Monday,No
+UTL0169,HH0169,144 Birchwood Lane,Numi Park Water Dept,9480,52.76,Green Ridge Electric,2055,64.29,Propane,285.53,Spectrum,0,Thursday,Tuesday,No
+UTL0170,HH0170,26 Birchwood Lane,Numi Park Water Dept,3754,37.62,Green Ridge Electric,2031,96.21,Propane,164.9,Satellite,1000,Thursday,Thursday,No
+UTL0171,HH0171,518 Birchwood Lane,Numi Park Water Dept,7451,25.71,Green Ridge Electric,1520,181.08,Natural Gas,221.94,Satellite,1000,Tuesday,Monday,Yes
+UTL0172,HH0172,466 Birchwood Lane,Numi Park Water Dept,10281,32.72,Green Ridge Electric,963,227.28,Electric,250.32,Satellite,500,Friday,Thursday,No
+UTL0173,HH0173,124 Birchwood Lane,Numi Park Water Dept,9004,107.62,Green Ridge Electric,2028,235.64,Propane,151.76,VT Fiber,25,Monday,Wednesday,No
+UTL0174,HH0174,580 Birchwood Lane,Numi Park Water Dept,6294,93.33,Green Ridge Electric,407,217.25,Electric,318.9,VT Fiber,200,Friday,Wednesday,Yes
+UTL0175,HH0175,938 Birchwood Lane,Numi Park Water Dept,8604,76.47,Green Ridge Electric,646,241.0,Natural Gas,128.48,VT Fiber,200,Thursday,Thursday,No
+UTL0176,HH0176,546 Birchwood Lane,Numi Park Water Dept,8779,56.88,Green Ridge Electric,408,125.24,Wood Pellet,314.88,None,100,Wednesday,Thursday,No
+UTL0177,HH0177,830 Birchwood Lane,Numi Park Water Dept,8152,60.17,Green Ridge Electric,418,99.49,Natural Gas,112.19,VT Fiber,1000,Monday,Monday,Yes
+UTL0178,HH0178,848 Birchwood Lane,Numi Park Water Dept,3932,107.12,Green Ridge Electric,594,75.81,Propane,280.1,Satellite,25,Monday,Tuesday,No
+UTL0179,HH0179,886 Birchwood Lane,Numi Park Water Dept,7120,44.82,Green Ridge Electric,465,127.36,Natural Gas,263.13,Spectrum,25,Tuesday,Friday,No
+UTL0180,HH0180,460 Birchwood Lane,Numi Park Water Dept,3125,80.18,Green Ridge Electric,1547,106.23,Natural Gas,202.83,Spectrum,500,Wednesday,Tuesday,No
+UTL0181,HH0181,384 Birchwood Lane,Numi Park Water Dept,9926,41.25,Green Ridge Electric,2139,63.42,Oil,191.28,VT Fiber,100,Friday,Wednesday,No
+UTL0182,HH0182,534 Birchwood Lane,Numi Park Water Dept,5411,90.02,Green Ridge Electric,926,270.79,Electric,209.66,VT Fiber,0,Tuesday,Tuesday,No
+UTL0183,HH0183,454 Birchwood Lane,Numi Park Water Dept,5769,37.57,Green Ridge Electric,1353,254.92,Electric,128.85,VT Fiber,100,Thursday,Thursday,Yes
+UTL0184,HH0184,664 Birchwood Lane,Numi Park Water Dept,3066,59.63,Green Ridge Electric,1926,151.97,Electric,280.81,Satellite,25,Wednesday,Monday,No
+UTL0185,HH0185,860 Birchwood Lane,Numi Park Water Dept,10380,71.21,Green Ridge Electric,477,95.82,Natural Gas,159.09,VT Fiber,100,Friday,Wednesday,No
+UTL0186,HH0186,414 Birchwood Lane,Numi Park Water Dept,2193,109.96,Green Ridge Electric,1799,262.45,Natural Gas,299.0,VT Fiber,100,Thursday,Wednesday,No
+UTL0187,HH0187,254 Summit Court,Numi Park Water Dept,5473,33.1,Green Ridge Electric,496,263.09,Natural Gas,267.46,Satellite,25,Thursday,Wednesday,Yes
+UTL0188,HH0188,694 Summit Court,Numi Park Water Dept,6874,76.76,Green Ridge Electric,792,149.88,Propane,184.63,Spectrum,0,Monday,Friday,Yes
+UTL0189,HH0189,930 Summit Court,Numi Park Water Dept,4926,104.66,Green Ridge Electric,1606,269.87,Oil,312.14,Spectrum,25,Monday,Wednesday,No
+UTL0190,HH0190,162 Summit Court,Numi Park Water Dept,11036,90.32,Green Ridge Electric,1542,162.39,Natural Gas,269.11,VT Fiber,1000,Friday,Monday,No
+UTL0191,HH0191,584 Summit Court,Numi Park Water Dept,6688,98.01,Green Ridge Electric,1579,203.04,Electric,178.35,VT Fiber,200,Wednesday,Wednesday,No
+UTL0192,HH0192,158 Summit Court,Numi Park Water Dept,9912,78.03,Green Ridge Electric,1595,194.33,Propane,277.57,Satellite,200,Monday,Monday,No
+UTL0193,HH0193,464 Summit Court,Numi Park Water Dept,3022,98.37,Green Ridge Electric,1650,266.11,Oil,99.3,Satellite,100,Wednesday,Friday,Yes
+UTL0194,HH0194,262 Summit Court,Numi Park Water Dept,2322,37.79,Green Ridge Electric,2013,154.66,Electric,81.27,Spectrum,0,Wednesday,Friday,Yes
+UTL0195,HH0195,204 Summit Court,Numi Park Water Dept,3352,93.23,Green Ridge Electric,1538,271.23,Electric,199.32,Spectrum,0,Wednesday,Monday,No
+UTL0196,HH0196,952 Summit Court,Numi Park Water Dept,5739,68.78,Green Ridge Electric,578,212.77,Natural Gas,85.59,None,200,Monday,Friday,Yes
+UTL0197,HH0197,2 Summit Court,Numi Park Water Dept,11148,90.91,Green Ridge Electric,1939,190.88,Propane,297.67,Spectrum,25,Thursday,Thursday,No
+UTL0198,HH0198,914 Summit Court,Numi Park Water Dept,9899,77.85,Green Ridge Electric,820,79.71,Wood Pellet,48.18,None,25,Wednesday,Thursday,No
+UTL0199,HH0199,728 Summit Court,Numi Park Water Dept,4599,85.35,Green Ridge Electric,1232,99.51,Wood Pellet,57.59,Spectrum,1000,Friday,Friday,No
+UTL0200,HH0200,412 Summit Court,Numi Park Water Dept,10127,51.96,Green Ridge Electric,1272,86.21,Natural Gas,113.5,Satellite,0,Wednesday,Thursday,No
+UTL0201,HH0201,252 Summit Court,Numi Park Water Dept,9764,59.08,Green Ridge Electric,1087,184.44,Wood Pellet,249.6,Spectrum,1000,Thursday,Thursday,Yes
+UTL0202,HH0202,310 Summit Court,Numi Park Water Dept,2654,77.01,Green Ridge Electric,1070,267.37,Natural Gas,156.07,Spectrum,25,Friday,Tuesday,No
+UTL0203,HH0203,370 Summit Court,Numi Park Water Dept,5968,111.24,Green Ridge Electric,555,244.07,Wood Pellet,136.0,Satellite,200,Monday,Thursday,Yes
+UTL0204,HH0204,902 Summit Court,Numi Park Water Dept,2351,110.15,Green Ridge Electric,1520,195.94,Propane,229.36,VT Fiber,100,Thursday,Monday,No
+UTL0205,HH0205,792 Summit Court,Numi Park Water Dept,4381,105.91,Green Ridge Electric,1893,224.83,Wood Pellet,50.76,Satellite,200,Monday,Tuesday,No
+UTL0206,HH0206,236 Summit Court,Numi Park Water Dept,11551,104.08,Green Ridge Electric,442,262.89,Propane,56.48,Satellite,500,Thursday,Thursday,No
+UTL0207,HH0207,182 Summit Court,Numi Park Water Dept,5494,73.56,Green Ridge Electric,1562,66.88,Wood Pellet,149.79,None,200,Thursday,Thursday,No
+UTL0208,HH0208,2 Summit Court,Numi Park Water Dept,9884,82.74,Green Ridge Electric,1777,191.76,Oil,118.97,Spectrum,500,Friday,Thursday,Yes
+UTL0209,HH0209,744 Summit Court,Numi Park Water Dept,4409,61.99,Green Ridge Electric,617,121.82,Oil,127.46,VT Fiber,100,Tuesday,Friday,No
+UTL0210,HH0210,200 Summit Court,Numi Park Water Dept,3611,48.73,Green Ridge Electric,559,114.6,Oil,84.31,Spectrum,1000,Monday,Thursday,Yes
+UTL0211,HH0211,48 Summit Court,Numi Park Water Dept,11292,64.87,Green Ridge Electric,1366,102.43,Oil,117.89,Spectrum,25,Friday,Monday,No
+UTL0212,HH0212,380 Summit Court,Numi Park Water Dept,11027,48.2,Green Ridge Electric,633,161.82,Electric,196.73,Spectrum,100,Wednesday,Wednesday,No
+UTL0213,HH0213,596 Summit Court,Numi Park Water Dept,5406,32.25,Green Ridge Electric,1262,117.71,Electric,126.48,Spectrum,100,Friday,Thursday,Yes
+UTL0214,HH0214,86 Summit Court,Numi Park Water Dept,6289,68.94,Green Ridge Electric,525,115.5,Wood Pellet,223.77,Satellite,1000,Monday,Wednesday,No
+UTL0215,HH0215,554 Summit Court,Numi Park Water Dept,7066,52.09,Green Ridge Electric,960,194.52,Propane,131.2,Spectrum,500,Monday,Thursday,Yes
+UTL0216,HH0216,414 Summit Court,Numi Park Water Dept,9414,42.28,Green Ridge Electric,817,207.14,Natural Gas,264.43,Satellite,100,Friday,Monday,No
+UTL0217,HH0217,874 Summit Court,Numi Park Water Dept,6002,56.83,Green Ridge Electric,1228,231.26,Electric,293.81,Satellite,100,Thursday,Thursday,No
+UTL0218,HH0218,948 Summit Court,Numi Park Water Dept,3265,73.94,Green Ridge Electric,1700,71.65,Propane,260.4,Spectrum,0,Wednesday,Wednesday,No
+UTL0219,HH0219,368 Summit Court,Numi Park Water Dept,8700,85.72,Green Ridge Electric,470,117.44,Propane,250.3,Satellite,25,Friday,Monday,No
+UTL0220,HH0220,980 Summit Court,Numi Park Water Dept,4571,71.0,Green Ridge Electric,663,70.96,Wood Pellet,48.83,VT Fiber,0,Wednesday,Thursday,No
+UTL0221,HH0221,402 Summit Court,Numi Park Water Dept,7810,100.48,Green Ridge Electric,1095,251.35,Oil,201.06,VT Fiber,200,Wednesday,Friday,No
+UTL0222,HH0222,558 Valley Road,Numi Park Water Dept,7697,55.09,Green Ridge Electric,406,195.7,Electric,60.32,Satellite,500,Thursday,Thursday,No
+UTL0223,HH0223,608 Valley Road,Numi Park Water Dept,7607,61.98,Green Ridge Electric,2090,89.64,Oil,255.59,Satellite,1000,Monday,Tuesday,No
+UTL0224,HH0224,404 Valley Road,Numi Park Water Dept,3409,95.66,Green Ridge Electric,2185,92.64,Oil,139.32,None,200,Monday,Thursday,No
+UTL0225,HH0225,674 Valley Road,Numi Park Water Dept,8019,60.59,Green Ridge Electric,1734,272.68,Oil,280.16,Satellite,500,Wednesday,Friday,No
+UTL0226,HH0226,354 Valley Road,Numi Park Water Dept,4509,77.01,Green Ridge Electric,1584,100.35,Electric,103.57,Spectrum,500,Wednesday,Wednesday,No
+UTL0227,HH0227,272 Valley Road,Numi Park Water Dept,11316,94.88,Green Ridge Electric,1137,63.33,Natural Gas,294.23,Spectrum,500,Tuesday,Thursday,Yes
+UTL0228,HH0228,900 Valley Road,Numi Park Water Dept,4907,28.19,Green Ridge Electric,1322,176.24,Wood Pellet,153.49,Spectrum,100,Friday,Wednesday,No
+UTL0229,HH0229,660 Valley Road,Numi Park Water Dept,11958,30.6,Green Ridge Electric,536,64.73,Natural Gas,160.03,VT Fiber,1000,Monday,Wednesday,No
+UTL0230,HH0230,144 Valley Road,Numi Park Water Dept,11697,83.6,Green Ridge Electric,1264,128.6,Propane,225.76,Spectrum,0,Friday,Thursday,Yes
+UTL0231,HH0231,486 Valley Road,Numi Park Water Dept,4382,97.88,Green Ridge Electric,2113,214.36,Oil,257.25,Spectrum,0,Tuesday,Wednesday,No
+UTL0232,HH0232,496 Valley Road,Numi Park Water Dept,11665,107.09,Green Ridge Electric,1747,127.07,Wood Pellet,288.84,Spectrum,200,Friday,Tuesday,No
+UTL0233,HH0233,940 Valley Road,Numi Park Water Dept,2868,78.93,Green Ridge Electric,1578,117.69,Wood Pellet,48.58,VT Fiber,1000,Tuesday,Tuesday,No
+UTL0234,HH0234,946 Valley Road,Numi Park Water Dept,4274,50.54,Green Ridge Electric,1903,201.12,Propane,292.89,None,500,Thursday,Wednesday,No
+UTL0235,HH0235,386 Valley Road,Numi Park Water Dept,11868,118.48,Green Ridge Electric,1762,104.7,Wood Pellet,277.29,None,500,Wednesday,Monday,No
+UTL0236,HH0236,150 Valley Road,Numi Park Water Dept,3277,101.53,Green Ridge Electric,496,256.49,Oil,274.87,Spectrum,0,Monday,Friday,No
+UTL0237,HH0237,808 Valley Road,Numi Park Water Dept,9278,49.46,Green Ridge Electric,822,215.87,Oil,311.68,Spectrum,200,Wednesday,Monday,No
+UTL0238,HH0238,180 Valley Road,Numi Park Water Dept,6357,107.85,Green Ridge Electric,861,62.37,Propane,128.32,Satellite,100,Friday,Wednesday,No
+UTL0239,HH0239,678 Valley Road,Numi Park Water Dept,4947,39.97,Green Ridge Electric,1388,219.2,Wood Pellet,281.29,VT Fiber,100,Thursday,Monday,No
+UTL0240,HH0240,994 Valley Road,Numi Park Water Dept,3375,63.34,Green Ridge Electric,943,74.27,Propane,170.83,None,1000,Thursday,Thursday,No
+UTL0241,HH0241,116 Valley Road,Numi Park Water Dept,6833,86.88,Green Ridge Electric,425,246.52,Propane,178.91,Satellite,1000,Thursday,Monday,No
+UTL0242,HH0242,920 Valley Road,Numi Park Water Dept,11756,41.81,Green Ridge Electric,933,200.24,Wood Pellet,68.56,Satellite,25,Thursday,Friday,No
+UTL0243,HH0243,28 Valley Road,Numi Park Water Dept,4434,86.17,Green Ridge Electric,530,226.25,Wood Pellet,318.09,Satellite,25,Monday,Monday,No
+UTL0244,HH0244,60 Valley Road,Numi Park Water Dept,6851,54.8,Green Ridge Electric,1807,157.51,Natural Gas,146.29,Spectrum,100,Wednesday,Thursday,No
+UTL0245,HH0245,158 Valley Road,Numi Park Water Dept,2358,38.48,Green Ridge Electric,1786,278.16,Wood Pellet,83.5,None,200,Monday,Friday,Yes
+UTL0246,HH0246,140 Valley Road,Numi Park Water Dept,3723,75.88,Green Ridge Electric,520,216.49,Natural Gas,137.86,VT Fiber,0,Wednesday,Friday,No
+UTL0247,HH0247,498 Valley Road,Numi Park Water Dept,3065,116.03,Green Ridge Electric,563,157.19,Natural Gas,309.12,Satellite,25,Friday,Friday,No
+UTL0248,HH0248,572 Valley Road,Numi Park Water Dept,6884,110.42,Green Ridge Electric,1734,87.79,Oil,50.44,Satellite,100,Thursday,Thursday,No
+UTL0249,HH0249,302 Valley Road,Numi Park Water Dept,10333,103.46,Green Ridge Electric,563,158.03,Wood Pellet,189.46,VT Fiber,25,Thursday,Monday,No
+UTL0250,HH0250,412 Valley Road,Numi Park Water Dept,2151,62.8,Green Ridge Electric,878,276.77,Wood Pellet,214.33,Spectrum,25,Monday,Wednesday,No
+UTL0251,HH0251,620 Valley Road,Numi Park Water Dept,2646,70.48,Green Ridge Electric,1928,250.88,Propane,199.29,None,1000,Monday,Friday,No
+UTL0252,HH0252,856 Valley Road,Numi Park Water Dept,11266,90.04,Green Ridge Electric,488,133.69,Wood Pellet,176.29,Satellite,1000,Wednesday,Wednesday,No
+UTL0253,HH0253,930 Valley Road,Numi Park Water Dept,10271,48.51,Green Ridge Electric,979,232.78,Oil,141.18,None,100,Monday,Friday,No
+UTL0254,HH0254,666 Valley Road,Numi Park Water Dept,7847,85.15,Green Ridge Electric,1029,72.0,Propane,128.09,Satellite,200,Wednesday,Friday,No
+UTL0255,HH0255,250 Valley Road,Numi Park Water Dept,6764,26.27,Green Ridge Electric,1996,192.29,Wood Pellet,196.65,None,0,Friday,Wednesday,No
+UTL0256,HH0256,932 Valley Road,Numi Park Water Dept,11464,83.02,Green Ridge Electric,1277,84.13,Oil,246.43,None,500,Tuesday,Thursday,No
+UTL0257,HH0257,248 Valley Road,Numi Park Water Dept,2399,61.3,Green Ridge Electric,1709,109.06,Natural Gas,168.92,None,100,Tuesday,Friday,No
+UTL0258,HH0258,760 Valley Road,Numi Park Water Dept,10495,38.43,Green Ridge Electric,1603,82.74,Electric,73.87,VT Fiber,0,Monday,Friday,Yes
+UTL0259,HH0259,732 Valley Road,Numi Park Water Dept,2024,51.73,Green Ridge Electric,1929,210.99,Propane,111.72,VT Fiber,0,Friday,Tuesday,Yes
+UTL0260,HH0260,116 Valley Road,Numi Park Water Dept,7161,114.14,Green Ridge Electric,1192,91.49,Wood Pellet,160.74,None,1000,Monday,Friday,Yes
+UTL0261,HH0261,238 Valley Road,Numi Park Water Dept,2537,110.01,Green Ridge Electric,919,144.61,Electric,162.67,Satellite,100,Tuesday,Friday,Yes
+UTL0262,HH0262,550 Valley Road,Numi Park Water Dept,6674,85.05,Green Ridge Electric,2195,279.6,Oil,96.55,Spectrum,0,Friday,Friday,No
+UTL0263,HH0263,328 Valley Road,Numi Park Water Dept,2617,93.74,Green Ridge Electric,900,73.98,Electric,136.12,VT Fiber,500,Tuesday,Thursday,No
+UTL0264,HH0264,44 Valley Road,Numi Park Water Dept,9779,112.34,Green Ridge Electric,419,62.2,Electric,107.16,None,0,Wednesday,Wednesday,No
+UTL0265,HH0265,196 Valley Road,Numi Park Water Dept,10329,37.88,Green Ridge Electric,1039,191.4,Electric,178.62,VT Fiber,200,Monday,Thursday,Yes
+UTL0266,HH0266,456 Valley Road,Numi Park Water Dept,5456,119.28,Green Ridge Electric,639,85.57,Propane,211.42,Spectrum,1000,Monday,Friday,No
+UTL0267,HH0267,26 Valley Road,Numi Park Water Dept,8830,28.39,Green Ridge Electric,566,245.41,Natural Gas,207.05,VT Fiber,100,Thursday,Tuesday,No
+UTL0268,HH0268,432 Valley Road,Numi Park Water Dept,2986,73.29,Green Ridge Electric,893,277.0,Oil,74.05,VT Fiber,500,Thursday,Thursday,Yes
+UTL0269,HH0269,410 Valley Road,Numi Park Water Dept,8979,70.27,Green Ridge Electric,1868,77.42,Wood Pellet,143.61,Spectrum,500,Thursday,Tuesday,No
+UTL0270,HH0270,446 Valley Road,Numi Park Water Dept,7602,53.77,Green Ridge Electric,1372,178.73,Electric,51.23,VT Fiber,100,Thursday,Monday,No
+UTL0271,HH0271,740 Valley Road,Numi Park Water Dept,7348,75.68,Green Ridge Electric,2095,75.29,Propane,68.7,Spectrum,100,Wednesday,Wednesday,No
+UTL0272,HH0272,842 Valley Road,Numi Park Water Dept,10705,37.31,Green Ridge Electric,2016,98.4,Wood Pellet,193.24,None,100,Tuesday,Friday,Yes
+UTL0273,HH0273,70 Valley Road,Numi Park Water Dept,5843,76.99,Green Ridge Electric,425,145.86,Natural Gas,66.99,Satellite,100,Tuesday,Thursday,No
+UTL0274,HH0274,268 Valley Road,Numi Park Water Dept,4576,100.33,Green Ridge Electric,714,126.21,Natural Gas,177.67,Satellite,200,Tuesday,Wednesday,No
+UTL0275,HH0275,12 Elm Street,Numi Park Water Dept,10428,69.8,Green Ridge Electric,675,137.41,Wood Pellet,77.31,VT Fiber,200,Friday,Tuesday,No
+UTL0276,HH0276,494 Elm Street,Numi Park Water Dept,3150,95.61,Green Ridge Electric,1454,69.06,Natural Gas,106.35,None,200,Thursday,Monday,No
+UTL0277,HH0277,562 Elm Street,Numi Park Water Dept,6023,110.6,Green Ridge Electric,658,93.84,Wood Pellet,107.44,Satellite,200,Monday,Thursday,No
+UTL0278,HH0278,174 Elm Street,Numi Park Water Dept,6456,46.51,Green Ridge Electric,759,275.06,Propane,250.95,Spectrum,500,Monday,Monday,No
+UTL0279,HH0279,850 Elm Street,Numi Park Water Dept,10891,84.66,Green Ridge Electric,657,186.05,Wood Pellet,274.14,Spectrum,200,Wednesday,Thursday,No
+UTL0280,HH0280,848 Elm Street,Numi Park Water Dept,4563,59.64,Green Ridge Electric,2039,118.04,Oil,251.04,Spectrum,200,Tuesday,Wednesday,Yes
+UTL0281,HH0281,398 Elm Street,Numi Park Water Dept,3073,44.15,Green Ridge Electric,1172,214.64,Oil,297.95,Spectrum,100,Wednesday,Friday,No
+UTL0282,HH0282,838 Elm Street,Numi Park Water Dept,7097,61.37,Green Ridge Electric,1823,232.44,Oil,228.44,VT Fiber,100,Wednesday,Tuesday,No
+UTL0283,HH0283,912 Elm Street,Numi Park Water Dept,2641,115.87,Green Ridge Electric,1692,148.95,Natural Gas,144.19,Satellite,200,Tuesday,Monday,No
+UTL0284,HH0284,890 Elm Street,Numi Park Water Dept,8357,48.77,Green Ridge Electric,418,103.23,Oil,261.0,VT Fiber,500,Friday,Friday,No
+UTL0285,HH0285,658 Elm Street,Numi Park Water Dept,8968,110.8,Green Ridge Electric,2075,200.4,Oil,191.08,None,1000,Wednesday,Tuesday,No
+UTL0286,HH0286,444 Elm Street,Numi Park Water Dept,10811,102.24,Green Ridge Electric,629,71.98,Natural Gas,109.24,Spectrum,200,Friday,Tuesday,No
+UTL0287,HH0287,846 Elm Street,Numi Park Water Dept,2908,91.21,Green Ridge Electric,747,241.82,Wood Pellet,221.05,Spectrum,200,Tuesday,Monday,No
+UTL0288,HH0288,672 Elm Street,Numi Park Water Dept,8272,57.05,Green Ridge Electric,1579,214.92,Oil,175.47,None,500,Friday,Thursday,Yes
+UTL0289,HH0289,692 Elm Street,Numi Park Water Dept,5690,116.4,Green Ridge Electric,1904,256.05,Electric,204.17,Satellite,500,Tuesday,Thursday,No
+UTL0290,HH0290,842 Elm Street,Numi Park Water Dept,5529,47.43,Green Ridge Electric,1539,255.1,Wood Pellet,74.82,Satellite,500,Monday,Monday,No
+UTL0291,HH0291,266 Elm Street,Numi Park Water Dept,11679,95.77,Green Ridge Electric,1419,174.58,Propane,76.59,Spectrum,25,Thursday,Monday,No
+UTL0292,HH0292,904 Elm Street,Numi Park Water Dept,2841,78.23,Green Ridge Electric,750,238.61,Wood Pellet,281.33,VT Fiber,25,Tuesday,Thursday,No
+UTL0293,HH0293,992 Elm Street,Numi Park Water Dept,11288,116.12,Green Ridge Electric,2029,214.43,Oil,94.9,Satellite,0,Friday,Friday,No
+UTL0294,HH0294,700 Elm Street,Numi Park Water Dept,9993,113.99,Green Ridge Electric,749,103.1,Electric,123.28,VT Fiber,500,Wednesday,Friday,No
+UTL0295,HH0295,980 Elm Street,Numi Park Water Dept,4930,50.29,Green Ridge Electric,2180,218.63,Oil,119.3,Satellite,1000,Friday,Friday,Yes
+UTL0296,HH0296,820 Elm Street,Numi Park Water Dept,11902,107.32,Green Ridge Electric,1327,108.79,Wood Pellet,166.7,None,200,Thursday,Thursday,No
+UTL0297,HH0297,120 Elm Street,Numi Park Water Dept,4412,65.84,Green Ridge Electric,1454,85.38,Oil,141.05,Satellite,500,Friday,Tuesday,No
+UTL0298,HH0298,986 Elm Street,Numi Park Water Dept,5629,87.93,Green Ridge Electric,1337,126.29,Natural Gas,275.25,None,25,Tuesday,Thursday,No
+UTL0299,HH0299,580 Elm Street,Numi Park Water Dept,10502,88.18,Green Ridge Electric,1371,109.49,Natural Gas,240.44,VT Fiber,1000,Friday,Wednesday,No
+UTL0300,HH0300,260 Elm Street,Numi Park Water Dept,7801,108.14,Green Ridge Electric,1191,108.9,Propane,268.05,Spectrum,25,Thursday,Wednesday,No
+UTL0301,HH0301,422 Elm Street,Numi Park Water Dept,6944,89.85,Green Ridge Electric,1070,77.25,Wood Pellet,77.61,None,200,Wednesday,Monday,Yes
+UTL0302,HH0302,910 Elm Street,Numi Park Water Dept,11079,44.23,Green Ridge Electric,527,183.46,Wood Pellet,94.91,None,25,Friday,Monday,No
+UTL0303,HH0303,138 Elm Street,Numi Park Water Dept,9243,40.83,Green Ridge Electric,723,202.55,Oil,256.67,None,0,Wednesday,Thursday,Yes
+UTL0304,HH0304,20 Elm Street,Numi Park Water Dept,9014,91.54,Green Ridge Electric,2056,204.97,Wood Pellet,279.96,VT Fiber,100,Thursday,Wednesday,Yes
+UTL0305,HH0305,122 Elm Street,Numi Park Water Dept,2413,62.87,Green Ridge Electric,726,89.02,Oil,50.21,Satellite,100,Friday,Friday,No
+UTL0306,HH0306,188 Orchard Way,Numi Park Water Dept,8412,60.83,Green Ridge Electric,1574,219.47,Natural Gas,172.51,Spectrum,0,Wednesday,Monday,No
+UTL0307,HH0307,884 Orchard Way,Numi Park Water Dept,5377,51.97,Green Ridge Electric,2151,255.53,Oil,73.23,VT Fiber,25,Wednesday,Thursday,No
+UTL0308,HH0308,964 Orchard Way,Numi Park Water Dept,10747,116.57,Green Ridge Electric,861,102.57,Wood Pellet,139.39,Satellite,0,Tuesday,Thursday,No
+UTL0309,HH0309,620 Orchard Way,Numi Park Water Dept,11869,55.37,Green Ridge Electric,554,196.63,Oil,238.85,None,100,Tuesday,Thursday,No
+UTL0310,HH0310,738 Orchard Way,Numi Park Water Dept,11798,61.26,Green Ridge Electric,1111,122.7,Natural Gas,182.11,Satellite,0,Wednesday,Friday,Yes
+UTL0311,HH0311,328 Orchard Way,Numi Park Water Dept,5454,102.76,Green Ridge Electric,2181,164.96,Electric,91.73,None,100,Thursday,Wednesday,No
+UTL0312,HH0312,644 Orchard Way,Numi Park Water Dept,2667,35.24,Green Ridge Electric,742,122.75,Propane,182.76,Spectrum,25,Tuesday,Thursday,Yes
+UTL0313,HH0313,892 Orchard Way,Numi Park Water Dept,3758,87.79,Green Ridge Electric,545,123.51,Oil,129.33,VT Fiber,1000,Tuesday,Friday,Yes
+UTL0314,HH0314,536 Orchard Way,Numi Park Water Dept,11166,44.41,Green Ridge Electric,753,142.2,Oil,291.46,Spectrum,0,Monday,Monday,No
+UTL0315,HH0315,336 Orchard Way,Numi Park Water Dept,4968,47.87,Green Ridge Electric,835,188.02,Natural Gas,200.87,VT Fiber,200,Wednesday,Friday,No
+UTL0316,HH0316,670 Orchard Way,Numi Park Water Dept,9934,51.83,Green Ridge Electric,1581,257.09,Electric,78.15,Satellite,100,Monday,Monday,No
+UTL0317,HH0317,780 Orchard Way,Numi Park Water Dept,3967,76.82,Green Ridge Electric,1378,179.89,Wood Pellet,222.46,Satellite,0,Friday,Thursday,No
+UTL0318,HH0318,302 Orchard Way,Numi Park Water Dept,4470,114.2,Green Ridge Electric,1600,62.31,Wood Pellet,53.31,Spectrum,25,Tuesday,Wednesday,Yes
+UTL0319,HH0319,710 Orchard Way,Numi Park Water Dept,7602,39.48,Green Ridge Electric,463,201.31,Natural Gas,188.35,VT Fiber,200,Thursday,Wednesday,No
+UTL0320,HH0320,848 Orchard Way,Numi Park Water Dept,4085,38.06,Green Ridge Electric,992,236.13,Wood Pellet,204.7,VT Fiber,1000,Friday,Thursday,No
+UTL0321,HH0321,70 Orchard Way,Numi Park Water Dept,10954,50.86,Green Ridge Electric,2014,200.87,Natural Gas,150.23,Satellite,500,Thursday,Tuesday,No
+UTL0322,HH0322,500 Orchard Way,Numi Park Water Dept,11577,36.93,Green Ridge Electric,947,231.31,Wood Pellet,213.37,Satellite,0,Friday,Monday,No
+UTL0323,HH0323,880 Orchard Way,Numi Park Water Dept,7095,80.94,Green Ridge Electric,1295,235.34,Propane,56.72,VT Fiber,200,Friday,Wednesday,No
+UTL0324,HH0324,588 Orchard Way,Numi Park Water Dept,11902,71.8,Green Ridge Electric,1982,82.88,Electric,256.49,Spectrum,500,Friday,Tuesday,Yes
+UTL0325,HH0325,558 Orchard Way,Numi Park Water Dept,9329,87.85,Green Ridge Electric,1279,90.34,Wood Pellet,263.29,None,1000,Friday,Friday,No
+UTL0326,HH0326,356 Orchard Way,Numi Park Water Dept,9658,55.45,Green Ridge Electric,2125,109.65,Wood Pellet,166.95,Spectrum,1000,Tuesday,Tuesday,Yes
+UTL0327,HH0327,840 Orchard Way,Numi Park Water Dept,6425,41.29,Green Ridge Electric,2062,73.82,Wood Pellet,156.93,None,200,Tuesday,Friday,Yes
+UTL0328,HH0328,542 Orchard Way,Numi Park Water Dept,9135,67.75,Green Ridge Electric,1020,166.55,Electric,296.69,None,100,Friday,Friday,No
+UTL0329,HH0329,74 Orchard Way,Numi Park Water Dept,3042,86.78,Green Ridge Electric,2073,159.83,Propane,298.6,None,1000,Thursday,Tuesday,Yes
+UTL0330,HH0330,512 Orchard Way,Numi Park Water Dept,10656,100.25,Green Ridge Electric,1118,209.88,Oil,189.9,Satellite,500,Monday,Thursday,Yes
+UTL0331,HH0331,978 Orchard Way,Numi Park Water Dept,5649,113.88,Green Ridge Electric,787,223.35,Wood Pellet,295.08,VT Fiber,0,Thursday,Friday,No
+UTL0332,HH0332,362 Orchard Way,Numi Park Water Dept,8348,31.24,Green Ridge Electric,1962,276.78,Propane,122.13,None,200,Monday,Monday,No
+UTL0333,HH0333,640 Orchard Way,Numi Park Water Dept,10973,95.31,Green Ridge Electric,484,114.83,Natural Gas,83.29,Spectrum,500,Tuesday,Friday,No
+UTL0334,HH0334,736 Orchard Way,Numi Park Water Dept,10519,67.36,Green Ridge Electric,1937,63.0,Electric,293.03,Satellite,25,Thursday,Wednesday,No
+UTL0335,HH0335,848 Orchard Way,Numi Park Water Dept,10727,42.12,Green Ridge Electric,1706,254.58,Oil,263.39,VT Fiber,100,Friday,Friday,Yes
+UTL0336,HH0336,96 Orchard Way,Numi Park Water Dept,4709,102.69,Green Ridge Electric,984,158.79,Propane,233.3,Spectrum,25,Friday,Wednesday,No
+UTL0337,HH0337,574 Orchard Way,Numi Park Water Dept,11110,71.83,Green Ridge Electric,1862,104.4,Propane,237.15,Satellite,1000,Wednesday,Monday,No
+UTL0338,HH0338,588 Orchard Way,Numi Park Water Dept,7563,72.44,Green Ridge Electric,2043,123.72,Electric,273.98,None,1000,Wednesday,Monday,No
+UTL0339,HH0339,238 Orchard Way,Numi Park Water Dept,10980,35.95,Green Ridge Electric,1414,277.94,Wood Pellet,90.6,Spectrum,25,Wednesday,Thursday,No
+UTL0340,HH0340,472 Orchard Way,Numi Park Water Dept,8761,66.98,Green Ridge Electric,1998,181.43,Oil,203.94,None,500,Wednesday,Thursday,No
+UTL0341,HH0341,700 Orchard Way,Numi Park Water Dept,6961,86.43,Green Ridge Electric,596,96.24,Propane,249.53,VT Fiber,100,Thursday,Friday,Yes
+UTL0342,HH0342,776 Orchard Way,Numi Park Water Dept,6445,39.09,Green Ridge Electric,1718,221.05,Natural Gas,50.85,Spectrum,200,Monday,Friday,Yes
+UTL0343,HH0343,406 Orchard Way,Numi Park Water Dept,8030,115.89,Green Ridge Electric,1079,272.02,Electric,74.95,None,100,Friday,Tuesday,No
+UTL0344,HH0344,712 Orchard Way,Numi Park Water Dept,6020,92.56,Green Ridge Electric,1033,155.66,Natural Gas,221.0,Satellite,100,Tuesday,Wednesday,No
+UTL0345,HH0345,464 Orchard Way,Numi Park Water Dept,2319,109.43,Green Ridge Electric,607,139.53,Oil,95.87,VT Fiber,100,Thursday,Tuesday,No
+UTL0346,HH0346,536 Orchard Way,Numi Park Water Dept,10128,60.36,Green Ridge Electric,788,173.68,Natural Gas,85.43,Spectrum,1000,Thursday,Thursday,No
+UTL0347,HH0347,310 Orchard Way,Numi Park Water Dept,5943,25.94,Green Ridge Electric,1032,126.02,Electric,86.86,Satellite,100,Wednesday,Friday,No
+UTL0348,HH0348,272 Orchard Way,Numi Park Water Dept,10808,71.64,Green Ridge Electric,1609,61.95,Wood Pellet,304.4,Satellite,200,Wednesday,Monday,No
+UTL0349,HH0349,498 River Bend Road,Numi Park Water Dept,5836,91.11,Green Ridge Electric,1388,197.68,Propane,124.68,None,200,Thursday,Tuesday,No
+UTL0350,HH0350,44 River Bend Road,Numi Park Water Dept,5279,45.48,Green Ridge Electric,1028,83.23,Wood Pellet,316.62,Satellite,25,Tuesday,Wednesday,No
+UTL0351,HH0351,184 River Bend Road,Numi Park Water Dept,3762,32.94,Green Ridge Electric,1577,98.12,Electric,112.89,Satellite,25,Thursday,Monday,No
+UTL0352,HH0352,630 River Bend Road,Numi Park Water Dept,2152,99.77,Green Ridge Electric,2121,199.04,Wood Pellet,297.04,VT Fiber,500,Tuesday,Thursday,No
+UTL0353,HH0353,956 River Bend Road,Numi Park Water Dept,7719,48.16,Green Ridge Electric,786,192.49,Propane,83.11,Satellite,0,Wednesday,Wednesday,No
+UTL0354,HH0354,732 River Bend Road,Numi Park Water Dept,10114,56.33,Green Ridge Electric,1713,165.12,Natural Gas,126.59,Satellite,25,Tuesday,Monday,No
+UTL0355,HH0355,428 River Bend Road,Numi Park Water Dept,5675,118.14,Green Ridge Electric,1766,160.96,Propane,290.3,None,1000,Monday,Wednesday,No
+UTL0356,HH0356,796 River Bend Road,Numi Park Water Dept,7902,63.97,Green Ridge Electric,1860,74.13,Propane,195.38,VT Fiber,500,Friday,Tuesday,No
+UTL0357,HH0357,962 River Bend Road,Numi Park Water Dept,7544,81.67,Green Ridge Electric,1840,142.18,Natural Gas,85.21,None,0,Thursday,Wednesday,Yes
+UTL0358,HH0358,742 River Bend Road,Numi Park Water Dept,3507,86.89,Green Ridge Electric,2057,119.09,Oil,111.91,None,1000,Wednesday,Monday,No
+UTL0359,HH0359,10 River Bend Road,Numi Park Water Dept,2325,42.85,Green Ridge Electric,741,251.42,Electric,304.55,None,100,Tuesday,Tuesday,No
+UTL0360,HH0360,20 River Bend Road,Numi Park Water Dept,8282,89.17,Green Ridge Electric,603,85.77,Wood Pellet,255.81,None,100,Thursday,Tuesday,No
+UTL0361,HH0361,332 River Bend Road,Numi Park Water Dept,10677,86.27,Green Ridge Electric,511,129.1,Oil,230.85,VT Fiber,500,Friday,Thursday,No
+UTL0362,HH0362,194 River Bend Road,Numi Park Water Dept,9675,28.87,Green Ridge Electric,1202,67.53,Electric,99.62,VT Fiber,500,Monday,Monday,No
+UTL0363,HH0363,702 River Bend Road,Numi Park Water Dept,11605,110.81,Green Ridge Electric,562,100.04,Electric,109.25,Satellite,0,Wednesday,Wednesday,No
+UTL0364,HH0364,4 River Bend Road,Numi Park Water Dept,9111,100.12,Green Ridge Electric,1980,113.13,Natural Gas,66.3,Spectrum,25,Wednesday,Friday,No
+UTL0365,HH0365,548 River Bend Road,Numi Park Water Dept,3413,47.64,Green Ridge Electric,790,228.15,Wood Pellet,73.59,Satellite,1000,Thursday,Monday,No
+UTL0366,HH0366,414 River Bend Road,Numi Park Water Dept,9846,38.65,Green Ridge Electric,1774,260.48,Wood Pellet,40.39,VT Fiber,500,Tuesday,Thursday,Yes
+UTL0367,HH0367,234 River Bend Road,Numi Park Water Dept,8245,99.31,Green Ridge Electric,1094,185.63,Propane,145.34,Spectrum,100,Monday,Wednesday,No
+UTL0368,HH0368,548 River Bend Road,Numi Park Water Dept,5615,81.54,Green Ridge Electric,518,207.68,Natural Gas,191.18,Spectrum,25,Monday,Monday,No
+UTL0369,HH0369,22 River Bend Road,Numi Park Water Dept,5224,57.49,Green Ridge Electric,1260,264.53,Wood Pellet,270.2,VT Fiber,200,Tuesday,Monday,No
+UTL0370,HH0370,886 River Bend Road,Numi Park Water Dept,3815,99.59,Green Ridge Electric,1163,270.11,Wood Pellet,65.04,Spectrum,25,Thursday,Friday,Yes
+UTL0371,HH0371,326 Hilltop Circle,Numi Park Water Dept,7663,26.1,Green Ridge Electric,1627,169.9,Oil,138.22,Spectrum,500,Wednesday,Friday,No
+UTL0372,HH0372,678 Hilltop Circle,Numi Park Water Dept,6801,28.95,Green Ridge Electric,1327,269.09,Oil,285.1,VT Fiber,25,Thursday,Wednesday,No
+UTL0373,HH0373,60 Hilltop Circle,Numi Park Water Dept,4700,111.29,Green Ridge Electric,2164,89.87,Propane,263.49,VT Fiber,200,Thursday,Wednesday,No
+UTL0374,HH0374,130 Hilltop Circle,Numi Park Water Dept,10375,74.0,Green Ridge Electric,844,210.65,Wood Pellet,295.3,None,100,Tuesday,Thursday,No
+UTL0375,HH0375,798 Hilltop Circle,Numi Park Water Dept,8616,36.71,Green Ridge Electric,1255,209.84,Wood Pellet,94.23,Spectrum,100,Thursday,Tuesday,No
+UTL0376,HH0376,208 Hilltop Circle,Numi Park Water Dept,3203,117.46,Green Ridge Electric,1077,84.55,Natural Gas,105.66,VT Fiber,25,Tuesday,Thursday,Yes
+UTL0377,HH0377,686 Hilltop Circle,Numi Park Water Dept,2994,52.92,Green Ridge Electric,1179,167.44,Electric,256.07,Spectrum,0,Wednesday,Tuesday,No
+UTL0378,HH0378,434 Hilltop Circle,Numi Park Water Dept,9581,71.8,Green Ridge Electric,1804,185.19,Wood Pellet,229.05,None,100,Wednesday,Monday,No
+UTL0379,HH0379,988 Hilltop Circle,Numi Park Water Dept,4493,105.17,Green Ridge Electric,587,135.88,Propane,236.05,VT Fiber,100,Tuesday,Friday,No
+UTL0380,HH0380,388 Hilltop Circle,Numi Park Water Dept,3943,27.58,Green Ridge Electric,1462,146.85,Propane,140.11,None,25,Friday,Thursday,No
+UTL0381,HH0381,810 Hilltop Circle,Numi Park Water Dept,5586,86.14,Green Ridge Electric,1789,273.69,Propane,184.48,Spectrum,200,Tuesday,Monday,Yes
+UTL0382,HH0382,412 Hilltop Circle,Numi Park Water Dept,6049,72.59,Green Ridge Electric,2171,98.52,Natural Gas,121.08,VT Fiber,25,Friday,Wednesday,No
+UTL0383,HH0383,972 Hilltop Circle,Numi Park Water Dept,7666,82.28,Green Ridge Electric,1345,198.56,Wood Pellet,278.22,None,500,Thursday,Wednesday,No
+UTL0384,HH0384,874 Hilltop Circle,Numi Park Water Dept,11948,47.14,Green Ridge Electric,1962,112.66,Wood Pellet,237.18,Satellite,0,Friday,Friday,No
+UTL0385,HH0385,180 Hilltop Circle,Numi Park Water Dept,4990,106.24,Green Ridge Electric,942,84.1,Electric,82.33,Spectrum,1000,Monday,Friday,No
+UTL0386,HH0386,634 Hilltop Circle,Numi Park Water Dept,2913,79.14,Green Ridge Electric,557,91.1,Electric,147.64,Spectrum,100,Monday,Friday,No
+UTL0387,HH0387,982 Hilltop Circle,Numi Park Water Dept,7592,58.08,Green Ridge Electric,425,64.89,Electric,161.29,Satellite,25,Monday,Wednesday,Yes
+UTL0388,HH0388,126 Hilltop Circle,Numi Park Water Dept,3990,95.74,Green Ridge Electric,1263,221.0,Electric,183.02,Spectrum,25,Monday,Friday,No
+UTL0389,HH0389,652 Hilltop Circle,Numi Park Water Dept,9621,95.86,Green Ridge Electric,442,254.34,Oil,248.41,None,100,Tuesday,Friday,No
+UTL0390,HH0390,394 Hilltop Circle,Numi Park Water Dept,8490,100.4,Green Ridge Electric,1492,206.22,Natural Gas,62.12,VT Fiber,0,Tuesday,Monday,No
+UTL0391,HH0391,982 Hilltop Circle,Numi Park Water Dept,7111,60.89,Green Ridge Electric,2109,135.59,Electric,138.42,Spectrum,1000,Tuesday,Wednesday,Yes
+UTL0392,HH0392,924 Hilltop Circle,Numi Park Water Dept,2008,58.64,Green Ridge Electric,2047,78.92,Wood Pellet,168.16,VT Fiber,200,Friday,Wednesday,Yes
+UTL0393,HH0393,860 Hilltop Circle,Numi Park Water Dept,8304,96.14,Green Ridge Electric,1475,114.98,Propane,128.81,Satellite,1000,Tuesday,Friday,No
+UTL0394,HH0394,850 Hilltop Circle,Numi Park Water Dept,8399,49.19,Green Ridge Electric,1343,167.84,Natural Gas,63.6,Satellite,0,Wednesday,Thursday,No
+UTL0395,HH0395,136 Hilltop Circle,Numi Park Water Dept,10334,76.82,Green Ridge Electric,1530,122.19,Wood Pellet,50.27,VT Fiber,500,Monday,Monday,No
+UTL0396,HH0396,706 Hilltop Circle,Numi Park Water Dept,8557,50.25,Green Ridge Electric,804,264.07,Wood Pellet,213.44,VT Fiber,100,Thursday,Wednesday,No
+UTL0397,HH0397,602 Hilltop Circle,Numi Park Water Dept,3748,39.07,Green Ridge Electric,1402,69.12,Electric,233.47,None,200,Tuesday,Thursday,No
+UTL0398,HH0398,402 Hilltop Circle,Numi Park Water Dept,9331,103.67,Green Ridge Electric,2165,250.92,Natural Gas,40.28,Spectrum,25,Tuesday,Wednesday,No
+UTL0399,HH0399,430 Hilltop Circle,Numi Park Water Dept,7694,28.29,Green Ridge Electric,879,192.72,Propane,240.57,Spectrum,200,Tuesday,Wednesday,No
+UTL0400,HH0400,714 Hilltop Circle,Numi Park Water Dept,3678,45.22,Green Ridge Electric,724,123.65,Electric,291.17,VT Fiber,25,Friday,Friday,No
+UTL0401,HH0401,684 Hilltop Circle,Numi Park Water Dept,11270,106.03,Green Ridge Electric,2198,175.98,Wood Pellet,253.43,None,1000,Thursday,Monday,No
+UTL0402,HH0402,456 Hilltop Circle,Numi Park Water Dept,7856,64.77,Green Ridge Electric,621,75.57,Propane,71.55,Satellite,200,Friday,Tuesday,No
+UTL0403,HH0403,314 Hilltop Circle,Numi Park Water Dept,3169,32.09,Green Ridge Electric,1235,166.18,Wood Pellet,307.66,Satellite,200,Wednesday,Friday,No
+UTL0404,HH0404,584 Hilltop Circle,Numi Park Water Dept,5915,68.77,Green Ridge Electric,482,268.23,Electric,237.05,Spectrum,100,Friday,Thursday,No
+UTL0405,HH0405,590 Hilltop Circle,Numi Park Water Dept,7712,25.31,Green Ridge Electric,2053,79.82,Electric,174.85,None,100,Thursday,Friday,No
+UTL0406,HH0406,644 Hilltop Circle,Numi Park Water Dept,5565,101.86,Green Ridge Electric,1011,266.58,Electric,164.96,VT Fiber,0,Monday,Wednesday,Yes
+UTL0407,HH0407,480 Hilltop Circle,Numi Park Water Dept,11253,92.76,Green Ridge Electric,495,88.39,Electric,156.34,Satellite,500,Tuesday,Friday,No
+UTL0408,HH0408,306 Hilltop Circle,Numi Park Water Dept,8039,87.99,Green Ridge Electric,2065,69.75,Electric,200.89,VT Fiber,500,Tuesday,Friday,Yes
+UTL0409,HH0409,38 Hilltop Circle,Numi Park Water Dept,6161,79.02,Green Ridge Electric,1364,127.99,Wood Pellet,240.91,None,100,Monday,Monday,No
+UTL0410,HH0410,772 Hilltop Circle,Numi Park Water Dept,7618,98.7,Green Ridge Electric,699,100.07,Propane,48.88,Satellite,25,Thursday,Friday,No
+UTL0411,HH0411,406 Hilltop Circle,Numi Park Water Dept,11905,95.69,Green Ridge Electric,1659,238.48,Oil,249.12,None,1000,Wednesday,Tuesday,No
+UTL0412,HH0412,340 Hilltop Circle,Numi Park Water Dept,6562,72.91,Green Ridge Electric,1654,222.5,Propane,102.65,VT Fiber,0,Wednesday,Friday,No
+UTL0413,HH0413,950 Meadow Lane,Numi Park Water Dept,2288,42.76,Green Ridge Electric,1946,190.72,Wood Pellet,268.63,Satellite,25,Friday,Monday,Yes
+UTL0414,HH0414,120 Meadow Lane,Numi Park Water Dept,6117,74.89,Green Ridge Electric,1174,150.9,Oil,296.18,None,0,Thursday,Wednesday,No
+UTL0415,HH0415,88 Meadow Lane,Numi Park Water Dept,6429,39.26,Green Ridge Electric,455,229.31,Electric,253.01,Spectrum,1000,Wednesday,Thursday,No
+UTL0416,HH0416,714 Meadow Lane,Numi Park Water Dept,11702,73.29,Green Ridge Electric,764,119.73,Wood Pellet,73.54,Spectrum,25,Wednesday,Tuesday,No
+UTL0417,HH0417,488 Meadow Lane,Numi Park Water Dept,2898,67.0,Green Ridge Electric,1868,192.62,Oil,239.69,Spectrum,100,Tuesday,Wednesday,No
+UTL0418,HH0418,220 Meadow Lane,Numi Park Water Dept,3925,92.06,Green Ridge Electric,596,94.4,Natural Gas,314.94,Spectrum,1000,Tuesday,Thursday,No
+UTL0419,HH0419,420 Meadow Lane,Numi Park Water Dept,4228,44.82,Green Ridge Electric,1639,262.74,Oil,155.66,Satellite,100,Monday,Monday,No
+UTL0420,HH0420,356 Meadow Lane,Numi Park Water Dept,11155,57.88,Green Ridge Electric,1263,71.41,Wood Pellet,161.83,Spectrum,0,Wednesday,Tuesday,No
+UTL0421,HH0421,288 Meadow Lane,Numi Park Water Dept,2205,30.82,Green Ridge Electric,1480,133.07,Natural Gas,296.98,Satellite,500,Monday,Wednesday,No
+UTL0422,HH0422,460 Meadow Lane,Numi Park Water Dept,10048,45.56,Green Ridge Electric,2114,127.69,Wood Pellet,252.88,Spectrum,25,Thursday,Friday,Yes
+UTL0423,HH0423,248 Meadow Lane,Numi Park Water Dept,3933,48.45,Green Ridge Electric,1753,107.7,Natural Gas,282.37,None,500,Wednesday,Friday,Yes
+UTL0424,HH0424,64 Meadow Lane,Numi Park Water Dept,7257,52.38,Green Ridge Electric,727,94.98,Electric,165.14,Spectrum,500,Friday,Tuesday,No
+UTL0425,HH0425,150 Meadow Lane,Numi Park Water Dept,4525,106.61,Green Ridge Electric,2084,224.88,Natural Gas,163.01,None,25,Friday,Tuesday,Yes
+UTL0426,HH0426,918 Meadow Lane,Numi Park Water Dept,8510,99.07,Green Ridge Electric,511,163.46,Oil,103.66,Satellite,25,Tuesday,Monday,Yes
+UTL0427,HH0427,890 Meadow Lane,Numi Park Water Dept,3135,87.3,Green Ridge Electric,1761,263.29,Propane,45.36,None,0,Tuesday,Friday,No
+UTL0428,HH0428,58 Meadow Lane,Numi Park Water Dept,5753,74.26,Green Ridge Electric,1600,252.73,Wood Pellet,234.51,VT Fiber,0,Tuesday,Tuesday,No
+UTL0429,HH0429,182 Meadow Lane,Numi Park Water Dept,7960,73.17,Green Ridge Electric,1161,159.25,Oil,166.84,None,200,Friday,Thursday,Yes
+UTL0430,HH0430,218 Meadow Lane,Numi Park Water Dept,3170,52.84,Green Ridge Electric,1805,235.05,Natural Gas,102.86,VT Fiber,25,Tuesday,Monday,No
+UTL0431,HH0431,762 Meadow Lane,Numi Park Water Dept,3081,82.07,Green Ridge Electric,1330,204.17,Propane,54.05,Spectrum,500,Tuesday,Tuesday,No
+UTL0432,HH0432,260 Meadow Lane,Numi Park Water Dept,4977,25.03,Green Ridge Electric,1087,127.21,Natural Gas,81.95,VT Fiber,100,Friday,Monday,No
+UTL0433,HH0433,264 Meadow Lane,Numi Park Water Dept,2538,96.12,Green Ridge Electric,569,190.74,Electric,101.4,None,0,Tuesday,Monday,No
+UTL0434,HH0434,264 Meadow Lane,Numi Park Water Dept,4179,69.05,Green Ridge Electric,977,215.85,Propane,184.72,None,200,Friday,Thursday,No
+UTL0435,HH0435,230 Meadow Lane,Numi Park Water Dept,5217,36.49,Green Ridge Electric,882,186.07,Natural Gas,293.66,Satellite,25,Tuesday,Thursday,No
+UTL0436,HH0436,266 Meadow Lane,Numi Park Water Dept,2428,113.65,Green Ridge Electric,672,193.6,Electric,311.87,VT Fiber,500,Wednesday,Wednesday,No
+UTL0437,HH0437,224 Meadow Lane,Numi Park Water Dept,3193,25.91,Green Ridge Electric,1844,65.12,Propane,137.85,Satellite,100,Tuesday,Tuesday,No
+UTL0438,HH0438,198 Meadow Lane,Numi Park Water Dept,4822,39.25,Green Ridge Electric,402,86.03,Electric,274.07,VT Fiber,500,Wednesday,Thursday,No
+UTL0439,HH0439,968 Meadow Lane,Numi Park Water Dept,7476,108.18,Green Ridge Electric,911,89.07,Propane,197.49,Spectrum,25,Tuesday,Wednesday,Yes
+UTL0440,HH0440,698 Meadow Lane,Numi Park Water Dept,3190,73.99,Green Ridge Electric,2105,266.25,Natural Gas,319.39,VT Fiber,200,Friday,Thursday,Yes
+UTL0441,HH0441,704 Meadow Lane,Numi Park Water Dept,2783,94.54,Green Ridge Electric,1736,249.41,Electric,246.09,Spectrum,200,Tuesday,Monday,No
+UTL0442,HH0442,530 Meadow Lane,Numi Park Water Dept,8595,119.17,Green Ridge Electric,2045,76.98,Oil,303.0,Satellite,500,Tuesday,Wednesday,Yes
+UTL0443,HH0443,946 Meadow Lane,Numi Park Water Dept,3708,25.32,Green Ridge Electric,403,234.16,Natural Gas,86.39,VT Fiber,100,Tuesday,Thursday,No
+UTL0444,HH0444,396 Meadow Lane,Numi Park Water Dept,5038,72.88,Green Ridge Electric,2031,86.47,Electric,223.47,VT Fiber,25,Monday,Friday,No
+UTL0445,HH0445,932 Meadow Lane,Numi Park Water Dept,6347,108.89,Green Ridge Electric,1915,273.93,Propane,287.88,Satellite,200,Wednesday,Friday,Yes
+UTL0446,HH0446,182 Meadow Lane,Numi Park Water Dept,6847,53.11,Green Ridge Electric,1538,259.64,Wood Pellet,90.76,None,200,Wednesday,Friday,No
+UTL0447,HH0447,884 Meadow Lane,Numi Park Water Dept,8740,29.4,Green Ridge Electric,2076,157.35,Wood Pellet,163.41,Spectrum,25,Friday,Tuesday,No
+UTL0448,HH0448,778 Meadow Lane,Numi Park Water Dept,7152,35.62,Green Ridge Electric,995,131.67,Electric,276.37,Satellite,200,Wednesday,Monday,No
+UTL0449,HH0449,676 Meadow Lane,Numi Park Water Dept,8132,27.33,Green Ridge Electric,1589,194.95,Natural Gas,138.95,Satellite,100,Wednesday,Thursday,No
+UTL0450,HH0450,718 Meadow Lane,Numi Park Water Dept,5024,100.32,Green Ridge Electric,1562,268.39,Wood Pellet,220.46,VT Fiber,100,Thursday,Thursday,No
+UTL0451,HH0451,402 Meadow Lane,Numi Park Water Dept,5494,59.24,Green Ridge Electric,1463,186.52,Wood Pellet,98.61,None,100,Monday,Tuesday,No
+UTL0452,HH0452,682 Meadow Lane,Numi Park Water Dept,8658,66.74,Green Ridge Electric,634,86.57,Wood Pellet,131.69,Satellite,0,Wednesday,Tuesday,Yes
+UTL0453,HH0453,374 Meadow Lane,Numi Park Water Dept,2675,102.24,Green Ridge Electric,1284,149.34,Propane,302.6,None,0,Wednesday,Friday,No
+UTL0454,HH0454,328 Meadow Lane,Numi Park Water Dept,10418,61.17,Green Ridge Electric,1468,76.33,Natural Gas,269.21,None,200,Tuesday,Friday,No
+UTL0455,HH0455,984 Meadow Lane,Numi Park Water Dept,4082,99.05,Green Ridge Electric,1389,231.17,Natural Gas,157.05,None,500,Tuesday,Thursday,No
+UTL0456,HH0456,888 Forest Path,Numi Park Water Dept,5693,41.4,Green Ridge Electric,2115,232.3,Natural Gas,104.34,None,500,Monday,Tuesday,No
+UTL0457,HH0457,474 Forest Path,Numi Park Water Dept,8131,115.04,Green Ridge Electric,1973,119.61,Electric,287.44,VT Fiber,25,Tuesday,Wednesday,No
+UTL0458,HH0458,678 Forest Path,Numi Park Water Dept,2422,82.66,Green Ridge Electric,2073,221.96,Wood Pellet,269.06,Satellite,200,Friday,Thursday,No
+UTL0459,HH0459,24 Forest Path,Numi Park Water Dept,3565,69.95,Green Ridge Electric,2058,177.03,Propane,185.37,Satellite,100,Thursday,Thursday,No
+UTL0460,HH0460,70 Forest Path,Numi Park Water Dept,10654,29.28,Green Ridge Electric,1512,100.91,Electric,259.56,Spectrum,100,Monday,Wednesday,No
+UTL0461,HH0461,738 Forest Path,Numi Park Water Dept,5332,44.55,Green Ridge Electric,1247,191.03,Propane,264.08,VT Fiber,500,Thursday,Monday,Yes
+UTL0462,HH0462,158 Forest Path,Numi Park Water Dept,3501,36.17,Green Ridge Electric,1810,234.85,Propane,211.94,Spectrum,0,Wednesday,Tuesday,No
+UTL0463,HH0463,900 Forest Path,Numi Park Water Dept,11697,53.4,Green Ridge Electric,520,186.22,Natural Gas,75.93,VT Fiber,25,Monday,Friday,Yes
+UTL0464,HH0464,814 Forest Path,Numi Park Water Dept,9306,38.83,Green Ridge Electric,821,167.01,Propane,298.66,Satellite,100,Monday,Thursday,No
+UTL0465,HH0465,926 Forest Path,Numi Park Water Dept,2077,57.25,Green Ridge Electric,1820,216.56,Electric,289.86,None,0,Wednesday,Friday,No
+UTL0466,HH0466,330 Forest Path,Numi Park Water Dept,4401,63.77,Green Ridge Electric,1438,138.27,Wood Pellet,256.12,VT Fiber,1000,Monday,Tuesday,No
+UTL0467,HH0467,658 Forest Path,Numi Park Water Dept,9440,27.99,Green Ridge Electric,1507,212.54,Oil,78.23,Satellite,25,Friday,Tuesday,No
+UTL0468,HH0468,366 Forest Path,Numi Park Water Dept,3281,74.86,Green Ridge Electric,2087,166.69,Oil,183.78,Spectrum,0,Friday,Monday,No
+UTL0469,HH0469,8 Forest Path,Numi Park Water Dept,4950,118.18,Green Ridge Electric,944,251.62,Oil,126.56,None,500,Wednesday,Tuesday,No
+UTL0470,HH0470,228 Forest Path,Numi Park Water Dept,10552,105.52,Green Ridge Electric,1324,93.53,Oil,66.59,Spectrum,500,Monday,Thursday,Yes
+UTL0471,HH0471,518 Forest Path,Numi Park Water Dept,9127,78.64,Green Ridge Electric,1368,274.55,Wood Pellet,114.29,Satellite,100,Monday,Tuesday,No
+UTL0472,HH0472,706 Forest Path,Numi Park Water Dept,10408,63.56,Green Ridge Electric,1419,189.02,Natural Gas,64.64,VT Fiber,100,Tuesday,Thursday,Yes
+UTL0473,HH0473,584 Forest Path,Numi Park Water Dept,9820,76.7,Green Ridge Electric,2080,97.0,Natural Gas,67.44,VT Fiber,500,Wednesday,Monday,No
+UTL0474,HH0474,882 Forest Path,Numi Park Water Dept,4867,28.16,Green Ridge Electric,2031,235.73,Oil,149.8,None,500,Monday,Thursday,No
+UTL0475,HH0475,412 Forest Path,Numi Park Water Dept,10012,119.83,Green Ridge Electric,1469,88.38,Propane,165.74,Spectrum,25,Friday,Monday,No
+UTL0476,HH0476,974 Forest Path,Numi Park Water Dept,8822,68.48,Green Ridge Electric,1618,233.25,Oil,104.49,None,1000,Thursday,Thursday,No
+UTL0477,HH0477,662 Forest Path,Numi Park Water Dept,9112,32.82,Green Ridge Electric,1118,251.07,Natural Gas,211.04,Spectrum,1000,Tuesday,Wednesday,Yes
+UTL0478,HH0478,672 Forest Path,Numi Park Water Dept,11524,105.36,Green Ridge Electric,1250,211.41,Natural Gas,239.79,Spectrum,1000,Monday,Tuesday,No
+UTL0479,HH0479,20 Forest Path,Numi Park Water Dept,11344,91.29,Green Ridge Electric,731,150.07,Propane,286.06,None,100,Friday,Monday,No
+UTL0480,HH0480,218 Forest Path,Numi Park Water Dept,6776,98.24,Green Ridge Electric,886,228.43,Wood Pellet,60.32,Spectrum,500,Tuesday,Friday,Yes
+UTL0481,HH0481,630 Forest Path,Numi Park Water Dept,11157,54.54,Green Ridge Electric,479,108.97,Oil,101.33,None,1000,Wednesday,Wednesday,No
+UTL0482,HH0482,900 Forest Path,Numi Park Water Dept,10855,36.78,Green Ridge Electric,2053,172.2,Propane,66.14,Spectrum,1000,Wednesday,Wednesday,Yes
+UTL0483,HH0483,372 Forest Path,Numi Park Water Dept,11781,95.88,Green Ridge Electric,699,62.53,Oil,112.82,VT Fiber,1000,Wednesday,Thursday,No
+UTL0484,HH0484,744 Forest Path,Numi Park Water Dept,7437,119.55,Green Ridge Electric,1351,124.57,Wood Pellet,125.35,None,0,Wednesday,Monday,No
+UTL0485,HH0485,278 Forest Path,Numi Park Water Dept,11691,101.93,Green Ridge Electric,872,248.57,Propane,113.45,None,200,Tuesday,Thursday,Yes
+UTL0486,HH0486,936 Forest Path,Numi Park Water Dept,3250,107.73,Green Ridge Electric,631,199.83,Natural Gas,222.25,Satellite,100,Wednesday,Tuesday,No
+UTL0487,HH0487,450 Forest Path,Numi Park Water Dept,7043,63.62,Green Ridge Electric,1972,205.53,Wood Pellet,262.85,None,1000,Tuesday,Monday,Yes
+UTL0488,HH0488,744 Forest Path,Numi Park Water Dept,2795,42.89,Green Ridge Electric,2200,213.41,Wood Pellet,104.66,Satellite,0,Friday,Wednesday,No
+UTL0489,HH0489,144 Forest Path,Numi Park Water Dept,6082,34.26,Green Ridge Electric,2087,165.49,Oil,263.36,VT Fiber,100,Friday,Friday,No
+UTL0490,HH0490,842 Forest Path,Numi Park Water Dept,7239,33.72,Green Ridge Electric,1501,193.88,Wood Pellet,185.8,VT Fiber,0,Monday,Thursday,Yes
+UTL0491,HH0491,808 Forest Path,Numi Park Water Dept,7935,43.1,Green Ridge Electric,433,238.66,Wood Pellet,242.37,VT Fiber,1000,Monday,Thursday,No
+UTL0492,HH0492,686 Forest Path,Numi Park Water Dept,9883,113.68,Green Ridge Electric,1202,85.22,Natural Gas,174.96,VT Fiber,200,Wednesday,Friday,No
+UTL0493,HH0493,306 Forest Path,Numi Park Water Dept,7081,111.14,Green Ridge Electric,1743,128.74,Oil,279.91,None,1000,Tuesday,Wednesday,No
+UTL0494,HH0494,914 Forest Path,Numi Park Water Dept,8600,28.71,Green Ridge Electric,1359,148.41,Propane,117.21,Spectrum,0,Thursday,Monday,Yes
+UTL0495,HH0495,440 Forest Path,Numi Park Water Dept,7490,57.46,Green Ridge Electric,1304,65.79,Propane,288.23,Spectrum,100,Monday,Thursday,Yes
+UTL0496,HH0496,668 Forest Path,Numi Park Water Dept,3020,116.03,Green Ridge Electric,834,254.81,Propane,147.79,None,100,Tuesday,Monday,Yes
+UTL0497,HH0497,644 Forest Path,Numi Park Water Dept,10626,85.11,Green Ridge Electric,622,83.6,Propane,72.2,VT Fiber,25,Monday,Tuesday,No
+UTL0498,HH0498,114 Forest Path,Numi Park Water Dept,7829,42.13,Green Ridge Electric,1483,107.56,Wood Pellet,291.14,Spectrum,200,Thursday,Wednesday,Yes
+UTL0499,HH0499,492 Forest Path,Numi Park Water Dept,3712,75.12,Green Ridge Electric,603,153.37,Propane,283.41,VT Fiber,25,Friday,Tuesday,No
+UTL0500,HH0500,424 Forest Path,Numi Park Water Dept,6141,53.91,Green Ridge Electric,1180,75.23,Oil,249.03,VT Fiber,500,Friday,Wednesday,Yes
+UTL0501,HH0501,888 Forest Path,Numi Park Water Dept,5611,52.87,Green Ridge Electric,565,256.39,Oil,174.42,Spectrum,0,Tuesday,Monday,No
+UTL0502,HH0502,44 Forest Path,Numi Park Water Dept,9525,107.33,Green Ridge Electric,1404,209.02,Propane,296.86,Satellite,200,Wednesday,Monday,No
+UTL0503,HH0503,620 Cobblestone Way,Numi Park Water Dept,2770,71.6,Green Ridge Electric,710,169.54,Oil,265.19,Satellite,100,Monday,Monday,No
+UTL0504,HH0504,694 Cobblestone Way,Numi Park Water Dept,4541,107.03,Green Ridge Electric,858,101.47,Natural Gas,257.99,Satellite,1000,Monday,Thursday,Yes
+UTL0505,HH0505,50 Cobblestone Way,Numi Park Water Dept,8048,110.22,Green Ridge Electric,2138,258.02,Electric,66.48,Satellite,200,Friday,Friday,No
+UTL0506,HH0506,896 Cobblestone Way,Numi Park Water Dept,10391,77.32,Green Ridge Electric,869,188.46,Electric,117.78,Satellite,0,Wednesday,Tuesday,No
+UTL0507,HH0507,336 Cobblestone Way,Numi Park Water Dept,7097,63.68,Green Ridge Electric,2057,191.06,Wood Pellet,211.39,Spectrum,100,Wednesday,Thursday,No
+UTL0508,HH0508,926 Cobblestone Way,Numi Park Water Dept,10742,107.1,Green Ridge Electric,1658,215.88,Electric,62.67,Spectrum,100,Wednesday,Monday,No
+UTL0509,HH0509,348 Cobblestone Way,Numi Park Water Dept,10930,26.14,Green Ridge Electric,2102,101.97,Wood Pellet,269.09,Spectrum,200,Thursday,Monday,Yes
+UTL0510,HH0510,244 Cobblestone Way,Numi Park Water Dept,6693,67.49,Green Ridge Electric,405,229.59,Electric,173.1,None,100,Wednesday,Thursday,No
+UTL0511,HH0511,630 Cobblestone Way,Numi Park Water Dept,10559,109.2,Green Ridge Electric,1081,106.87,Electric,80.32,Spectrum,1000,Tuesday,Friday,Yes
+UTL0512,HH0512,104 Cobblestone Way,Numi Park Water Dept,3338,118.36,Green Ridge Electric,1834,141.18,Natural Gas,128.57,VT Fiber,500,Wednesday,Monday,No
+UTL0513,HH0513,94 Cobblestone Way,Numi Park Water Dept,8255,109.15,Green Ridge Electric,965,167.12,Wood Pellet,189.49,Spectrum,500,Tuesday,Friday,No
+UTL0514,HH0514,76 Cobblestone Way,Numi Park Water Dept,8178,68.85,Green Ridge Electric,1367,151.36,Oil,96.85,None,500,Wednesday,Friday,No
+UTL0515,HH0515,774 Cobblestone Way,Numi Park Water Dept,6871,89.72,Green Ridge Electric,452,156.83,Propane,184.21,VT Fiber,0,Tuesday,Monday,Yes
+UTL0516,HH0516,48 Cobblestone Way,Numi Park Water Dept,3027,25.26,Green Ridge Electric,1712,162.32,Propane,181.59,VT Fiber,100,Thursday,Thursday,No
+UTL0517,HH0517,590 Cobblestone Way,Numi Park Water Dept,2435,32.81,Green Ridge Electric,1006,176.96,Propane,158.85,Spectrum,200,Thursday,Tuesday,No
+UTL0518,HH0518,986 Cobblestone Way,Numi Park Water Dept,10374,90.91,Green Ridge Electric,1057,198.21,Wood Pellet,90.58,VT Fiber,25,Thursday,Tuesday,No
+UTL0519,HH0519,240 Cobblestone Way,Numi Park Water Dept,2316,49.16,Green Ridge Electric,414,107.2,Oil,102.27,VT Fiber,100,Tuesday,Thursday,No
+UTL0520,HH0520,18 Cobblestone Way,Numi Park Water Dept,5957,33.41,Green Ridge Electric,1566,92.2,Oil,203.84,VT Fiber,1000,Tuesday,Wednesday,No
+UTL0521,HH0521,984 Willow Creek Drive,Numi Park Water Dept,11862,100.67,Green Ridge Electric,1796,90.0,Oil,242.65,Spectrum,1000,Monday,Thursday,No
+UTL0522,HH0522,362 Willow Creek Drive,Numi Park Water Dept,6553,64.54,Green Ridge Electric,1906,240.85,Electric,282.79,None,25,Friday,Tuesday,No
+UTL0523,HH0523,176 Willow Creek Drive,Numi Park Water Dept,2176,25.99,Green Ridge Electric,1682,165.34,Propane,62.25,Satellite,100,Friday,Wednesday,Yes
+UTL0524,HH0524,676 Willow Creek Drive,Numi Park Water Dept,4477,59.7,Green Ridge Electric,565,234.63,Electric,205.35,None,500,Thursday,Monday,No
+UTL0525,HH0525,468 Willow Creek Drive,Numi Park Water Dept,11689,48.12,Green Ridge Electric,614,152.02,Oil,309.49,Satellite,0,Wednesday,Tuesday,No
+UTL0526,HH0526,390 Willow Creek Drive,Numi Park Water Dept,2451,79.38,Green Ridge Electric,628,119.76,Propane,77.9,None,100,Tuesday,Monday,No
+UTL0527,HH0527,690 Willow Creek Drive,Numi Park Water Dept,6477,67.41,Green Ridge Electric,516,215.47,Propane,289.46,None,0,Friday,Friday,Yes
+UTL0528,HH0528,266 Willow Creek Drive,Numi Park Water Dept,9548,104.48,Green Ridge Electric,1156,130.38,Propane,109.32,None,25,Friday,Friday,Yes
+UTL0529,HH0529,456 Willow Creek Drive,Numi Park Water Dept,3140,64.7,Green Ridge Electric,664,85.14,Oil,69.16,VT Fiber,100,Tuesday,Friday,No
+UTL0530,HH0530,132 Willow Creek Drive,Numi Park Water Dept,10037,75.52,Green Ridge Electric,1378,217.51,Electric,316.76,Satellite,1000,Thursday,Thursday,Yes
+UTL0531,HH0531,828 Willow Creek Drive,Numi Park Water Dept,5962,87.33,Green Ridge Electric,1794,129.27,Wood Pellet,294.66,Spectrum,1000,Wednesday,Monday,No
+UTL0532,HH0532,462 Willow Creek Drive,Numi Park Water Dept,2330,78.66,Green Ridge Electric,1830,210.57,Electric,235.19,Spectrum,25,Monday,Tuesday,No
+UTL0533,HH0533,100 Willow Creek Drive,Numi Park Water Dept,7916,93.55,Green Ridge Electric,2012,191.12,Natural Gas,255.85,Spectrum,25,Friday,Friday,No
+UTL0534,HH0534,510 Willow Creek Drive,Numi Park Water Dept,4528,34.5,Green Ridge Electric,877,249.69,Oil,316.1,Satellite,25,Monday,Wednesday,No
+UTL0535,HH0535,146 Willow Creek Drive,Numi Park Water Dept,8924,39.54,Green Ridge Electric,1730,197.81,Oil,83.34,Spectrum,200,Tuesday,Friday,No
+UTL0536,HH0536,326 Willow Creek Drive,Numi Park Water Dept,11061,112.03,Green Ridge Electric,969,239.38,Propane,291.1,VT Fiber,1000,Tuesday,Tuesday,No
+UTL0537,HH0537,788 Willow Creek Drive,Numi Park Water Dept,3686,117.44,Green Ridge Electric,962,82.71,Electric,206.88,VT Fiber,200,Monday,Friday,No
+UTL0538,HH0538,106 Willow Creek Drive,Numi Park Water Dept,7591,80.24,Green Ridge Electric,400,248.28,Natural Gas,77.86,Spectrum,100,Friday,Friday,No
+UTL0539,HH0539,194 Willow Creek Drive,Numi Park Water Dept,6829,36.45,Green Ridge Electric,648,147.97,Wood Pellet,180.61,None,200,Thursday,Thursday,No
+UTL0540,HH0540,270 Willow Creek Drive,Numi Park Water Dept,8282,77.31,Green Ridge Electric,1300,90.34,Wood Pellet,174.49,Spectrum,0,Tuesday,Monday,No
+UTL0541,HH0541,572 Willow Creek Drive,Numi Park Water Dept,7591,119.26,Green Ridge Electric,2136,102.7,Wood Pellet,206.47,None,0,Monday,Thursday,Yes
+UTL0542,HH0542,940 Willow Creek Drive,Numi Park Water Dept,8277,74.87,Green Ridge Electric,1444,231.63,Wood Pellet,267.43,Satellite,200,Wednesday,Monday,Yes
+UTL0543,HH0543,334 Willow Creek Drive,Numi Park Water Dept,2988,48.0,Green Ridge Electric,1814,174.13,Oil,49.27,VT Fiber,25,Tuesday,Tuesday,No
+UTL0544,HH0544,806 Willow Creek Drive,Numi Park Water Dept,7405,91.29,Green Ridge Electric,776,255.14,Wood Pellet,77.86,VT Fiber,1000,Wednesday,Monday,No
+UTL0545,HH0545,292 Willow Creek Drive,Numi Park Water Dept,5159,64.98,Green Ridge Electric,2064,193.84,Propane,279.86,None,0,Monday,Tuesday,No
+UTL0546,HH0546,342 Willow Creek Drive,Numi Park Water Dept,4739,78.53,Green Ridge Electric,1874,80.63,Oil,152.07,Satellite,100,Thursday,Tuesday,Yes
+UTL0547,HH0547,808 Willow Creek Drive,Numi Park Water Dept,7507,85.05,Green Ridge Electric,1213,111.64,Propane,201.93,Satellite,100,Monday,Monday,No
+UTL0548,HH0548,648 Willow Creek Drive,Numi Park Water Dept,9318,115.28,Green Ridge Electric,2008,76.82,Natural Gas,91.44,Satellite,500,Tuesday,Monday,No
+UTL0549,HH0549,174 Willow Creek Drive,Numi Park Water Dept,5690,57.06,Green Ridge Electric,1349,229.99,Propane,102.65,Satellite,100,Tuesday,Friday,No
+UTL0550,HH0550,210 Willow Creek Drive,Numi Park Water Dept,4656,34.26,Green Ridge Electric,2105,245.7,Propane,222.84,None,1000,Tuesday,Thursday,No
+UTL0551,HH0551,796 Willow Creek Drive,Numi Park Water Dept,5158,93.66,Green Ridge Electric,1515,232.72,Wood Pellet,106.49,None,25,Monday,Friday,No
+UTL0552,HH0552,600 Willow Creek Drive,Numi Park Water Dept,11498,25.42,Green Ridge Electric,791,182.86,Propane,255.92,Satellite,0,Thursday,Monday,No
+UTL0553,HH0553,214 Willow Creek Drive,Numi Park Water Dept,5324,81.48,Green Ridge Electric,1648,102.79,Wood Pellet,233.05,None,500,Monday,Tuesday,No
+UTL0554,HH0554,678 Willow Creek Drive,Numi Park Water Dept,11140,69.08,Green Ridge Electric,835,109.56,Wood Pellet,136.85,Spectrum,1000,Tuesday,Monday,Yes
+UTL0555,HH0555,110 Willow Creek Drive,Numi Park Water Dept,6361,114.11,Green Ridge Electric,1812,192.72,Electric,292.1,Satellite,0,Friday,Friday,No
+UTL0556,HH0556,122 Willow Creek Drive,Numi Park Water Dept,9432,113.55,Green Ridge Electric,1733,173.43,Propane,261.61,Spectrum,0,Wednesday,Wednesday,Yes
+UTL0557,HH0557,956 Willow Creek Drive,Numi Park Water Dept,5087,39.76,Green Ridge Electric,1937,204.39,Electric,210.61,Satellite,200,Monday,Thursday,No
+UTL0558,HH0558,748 Willow Creek Drive,Numi Park Water Dept,5116,35.09,Green Ridge Electric,1177,142.22,Wood Pellet,165.95,Satellite,0,Thursday,Monday,No
+UTL0559,HH0559,728 Willow Creek Drive,Numi Park Water Dept,11661,27.4,Green Ridge Electric,433,253.87,Oil,312.5,Satellite,1000,Thursday,Friday,Yes
+UTL0560,HH0560,594 Willow Creek Drive,Numi Park Water Dept,8432,108.88,Green Ridge Electric,2089,196.44,Wood Pellet,121.87,Satellite,200,Monday,Tuesday,No
+UTL0561,HH0561,364 Willow Creek Drive,Numi Park Water Dept,11286,99.4,Green Ridge Electric,1582,200.05,Electric,150.17,Satellite,100,Monday,Thursday,Yes
+UTL0562,HH0562,396 Willow Creek Drive,Numi Park Water Dept,11000,78.26,Green Ridge Electric,1766,100.5,Wood Pellet,177.0,Spectrum,500,Monday,Friday,Yes
+UTL0563,HH0563,360 Willow Creek Drive,Numi Park Water Dept,6552,69.99,Green Ridge Electric,2080,74.83,Electric,138.24,VT Fiber,25,Friday,Tuesday,No
+UTL0564,HH0564,822 Willow Creek Drive,Numi Park Water Dept,3441,76.11,Green Ridge Electric,529,170.45,Oil,148.07,VT Fiber,100,Wednesday,Wednesday,No
+UTL0565,HH0565,280 Willow Creek Drive,Numi Park Water Dept,8669,26.61,Green Ridge Electric,1098,224.79,Natural Gas,231.63,Spectrum,0,Thursday,Wednesday,Yes
+UTL0566,HH0566,880 Willow Creek Drive,Numi Park Water Dept,10531,99.22,Green Ridge Electric,1584,250.23,Oil,126.82,Spectrum,0,Friday,Monday,Yes
+UTL0567,HH0567,556 Willow Creek Drive,Numi Park Water Dept,5911,77.89,Green Ridge Electric,1034,256.39,Electric,85.54,None,100,Thursday,Wednesday,No
+UTL0568,HH0568,534 Willow Creek Drive,Numi Park Water Dept,10501,28.69,Green Ridge Electric,1681,159.2,Oil,55.3,VT Fiber,200,Friday,Friday,No
+UTL0569,HH0569,374 Willow Creek Drive,Numi Park Water Dept,6191,88.32,Green Ridge Electric,530,266.56,Propane,179.89,VT Fiber,500,Tuesday,Monday,No
+UTL0570,HH0570,24 Willow Creek Drive,Numi Park Water Dept,8066,80.91,Green Ridge Electric,1021,233.86,Propane,121.17,None,1000,Monday,Thursday,No
+UTL0571,HH0571,818 Willow Creek Drive,Numi Park Water Dept,4944,58.64,Green Ridge Electric,991,165.67,Electric,257.35,None,1000,Tuesday,Thursday,No
+UTL0572,HH0572,348 Sunrise Blvd,Numi Park Water Dept,2620,85.38,Green Ridge Electric,2183,264.89,Wood Pellet,257.79,VT Fiber,100,Thursday,Friday,No
+UTL0573,HH0573,908 Sunrise Blvd,Numi Park Water Dept,11104,102.26,Green Ridge Electric,541,204.14,Natural Gas,197.77,VT Fiber,500,Wednesday,Thursday,No
+UTL0574,HH0574,450 Sunrise Blvd,Numi Park Water Dept,8992,88.49,Green Ridge Electric,1546,225.76,Oil,316.84,Spectrum,200,Thursday,Friday,No
+UTL0575,HH0575,588 Sunrise Blvd,Numi Park Water Dept,9374,77.87,Green Ridge Electric,866,105.09,Oil,314.42,Satellite,200,Monday,Thursday,Yes
+UTL0576,HH0576,826 Sunrise Blvd,Numi Park Water Dept,9621,27.14,Green Ridge Electric,496,245.68,Wood Pellet,224.64,None,0,Thursday,Thursday,No
+UTL0577,HH0577,682 Sunrise Blvd,Numi Park Water Dept,5711,32.94,Green Ridge Electric,1909,215.23,Electric,121.76,Spectrum,500,Monday,Wednesday,No
+UTL0578,HH0578,756 Sunrise Blvd,Numi Park Water Dept,5834,59.0,Green Ridge Electric,1475,122.01,Natural Gas,207.27,VT Fiber,1000,Monday,Monday,No
+UTL0579,HH0579,186 Sunrise Blvd,Numi Park Water Dept,4194,51.29,Green Ridge Electric,1844,84.13,Natural Gas,223.54,VT Fiber,200,Wednesday,Thursday,Yes
+UTL0580,HH0580,144 Sunrise Blvd,Numi Park Water Dept,2037,33.65,Green Ridge Electric,2023,253.66,Wood Pellet,295.35,VT Fiber,1000,Monday,Tuesday,No
+UTL0581,HH0581,802 Sunrise Blvd,Numi Park Water Dept,3933,75.34,Green Ridge Electric,803,100.03,Electric,71.01,Satellite,500,Tuesday,Monday,No
+UTL0582,HH0582,408 Sunrise Blvd,Numi Park Water Dept,10449,105.94,Green Ridge Electric,805,203.84,Natural Gas,244.72,VT Fiber,1000,Monday,Friday,No
+UTL0583,HH0583,150 Sunrise Blvd,Numi Park Water Dept,9529,111.87,Green Ridge Electric,1709,274.04,Wood Pellet,130.71,Satellite,100,Wednesday,Thursday,No
+UTL0584,HH0584,552 Sunrise Blvd,Numi Park Water Dept,7891,118.87,Green Ridge Electric,2064,240.54,Oil,237.78,None,500,Wednesday,Monday,No
+UTL0585,HH0585,214 Sunrise Blvd,Numi Park Water Dept,3467,29.56,Green Ridge Electric,1505,255.11,Propane,83.09,None,500,Monday,Thursday,No
+UTL0586,HH0586,498 Sunrise Blvd,Numi Park Water Dept,7469,32.13,Green Ridge Electric,1130,226.39,Propane,271.91,None,25,Friday,Monday,Yes
+UTL0587,HH0587,824 Sunrise Blvd,Numi Park Water Dept,11107,80.61,Green Ridge Electric,2126,244.65,Electric,176.27,None,500,Monday,Tuesday,No
+UTL0588,HH0588,790 Sunrise Blvd,Numi Park Water Dept,3325,87.7,Green Ridge Electric,1738,147.93,Propane,88.32,Satellite,500,Thursday,Friday,No
+UTL0589,HH0589,930 Sunrise Blvd,Numi Park Water Dept,6584,58.77,Green Ridge Electric,436,163.17,Natural Gas,246.16,Spectrum,0,Monday,Monday,Yes
+UTL0590,HH0590,930 Sunrise Blvd,Numi Park Water Dept,10421,94.4,Green Ridge Electric,865,132.36,Oil,91.57,Satellite,0,Tuesday,Tuesday,No
+UTL0591,HH0591,176 Sunrise Blvd,Numi Park Water Dept,4847,85.89,Green Ridge Electric,678,270.47,Wood Pellet,257.7,VT Fiber,500,Thursday,Thursday,No
+UTL0592,HH0592,944 Autumn Ridge Road,Numi Park Water Dept,7921,82.88,Green Ridge Electric,1160,230.7,Wood Pellet,300.97,Satellite,1000,Monday,Monday,Yes
+UTL0593,HH0593,742 Autumn Ridge Road,Numi Park Water Dept,9082,29.01,Green Ridge Electric,1205,204.73,Wood Pellet,311.38,VT Fiber,25,Friday,Monday,Yes
+UTL0594,HH0594,374 Autumn Ridge Road,Numi Park Water Dept,10921,38.24,Green Ridge Electric,841,179.05,Propane,78.77,Spectrum,500,Monday,Monday,No
+UTL0595,HH0595,704 Autumn Ridge Road,Numi Park Water Dept,5581,58.92,Green Ridge Electric,1361,186.9,Electric,68.67,Spectrum,1000,Wednesday,Monday,No
+UTL0596,HH0596,208 Autumn Ridge Road,Numi Park Water Dept,6285,113.33,Green Ridge Electric,1678,241.04,Natural Gas,238.7,None,0,Tuesday,Thursday,Yes
+UTL0597,HH0597,422 Autumn Ridge Road,Numi Park Water Dept,11579,29.49,Green Ridge Electric,1989,204.08,Natural Gas,241.27,Spectrum,100,Monday,Thursday,No
+UTL0598,HH0598,188 Autumn Ridge Road,Numi Park Water Dept,9659,90.27,Green Ridge Electric,1020,122.28,Propane,41.66,Satellite,0,Wednesday,Wednesday,Yes
+UTL0599,HH0599,106 Autumn Ridge Road,Numi Park Water Dept,4031,101.64,Green Ridge Electric,689,116.53,Electric,168.67,Spectrum,1000,Monday,Tuesday,No
+UTL0600,HH0600,176 Autumn Ridge Road,Numi Park Water Dept,11740,62.58,Green Ridge Electric,1203,228.56,Oil,303.0,Satellite,200,Friday,Tuesday,No
+UTL0601,HH0601,438 Autumn Ridge Road,Numi Park Water Dept,5454,91.03,Green Ridge Electric,1408,190.38,Oil,43.69,Satellite,100,Wednesday,Tuesday,No
+UTL0602,HH0602,154 Autumn Ridge Road,Numi Park Water Dept,5799,28.92,Green Ridge Electric,663,198.92,Natural Gas,237.67,None,0,Friday,Wednesday,No
+UTL0603,HH0603,678 Autumn Ridge Road,Numi Park Water Dept,4266,88.08,Green Ridge Electric,1988,270.89,Electric,272.82,None,100,Tuesday,Thursday,No
+UTL0604,HH0604,910 Autumn Ridge Road,Numi Park Water Dept,10590,65.3,Green Ridge Electric,1920,225.62,Oil,71.92,Spectrum,1000,Tuesday,Tuesday,No
+UTL0605,HH0605,618 Autumn Ridge Road,Numi Park Water Dept,2271,82.12,Green Ridge Electric,694,226.22,Natural Gas,117.19,None,1000,Tuesday,Tuesday,No
+UTL0606,HH0606,852 Autumn Ridge Road,Numi Park Water Dept,6666,98.25,Green Ridge Electric,658,76.27,Natural Gas,65.2,Satellite,100,Monday,Thursday,Yes
+UTL0607,HH0607,658 Autumn Ridge Road,Numi Park Water Dept,9753,90.37,Green Ridge Electric,1844,265.65,Wood Pellet,127.54,Spectrum,0,Friday,Wednesday,No
+UTL0608,HH0608,862 Autumn Ridge Road,Numi Park Water Dept,7911,54.26,Green Ridge Electric,2155,122.23,Natural Gas,205.59,Spectrum,500,Friday,Thursday,No
+UTL0609,HH0609,942 Autumn Ridge Road,Numi Park Water Dept,10602,73.02,Green Ridge Electric,1059,270.71,Oil,186.33,None,200,Tuesday,Monday,No
+UTL0610,HH0610,418 Autumn Ridge Road,Numi Park Water Dept,9408,76.53,Green Ridge Electric,1472,164.77,Wood Pellet,55.13,VT Fiber,100,Thursday,Thursday,Yes
+UTL0611,HH0611,142 Autumn Ridge Road,Numi Park Water Dept,6144,90.3,Green Ridge Electric,1311,247.99,Wood Pellet,121.93,VT Fiber,25,Monday,Tuesday,Yes
+UTL0612,HH0612,374 Autumn Ridge Road,Numi Park Water Dept,5413,106.5,Green Ridge Electric,1339,208.91,Wood Pellet,182.52,Satellite,0,Thursday,Friday,No
+UTL0613,HH0613,296 Autumn Ridge Road,Numi Park Water Dept,3539,29.0,Green Ridge Electric,498,237.2,Natural Gas,160.47,VT Fiber,100,Tuesday,Thursday,No
+UTL0614,HH0614,316 Autumn Ridge Road,Numi Park Water Dept,2094,112.95,Green Ridge Electric,714,120.78,Oil,111.25,None,0,Monday,Wednesday,No
+UTL0615,HH0615,410 Autumn Ridge Road,Numi Park Water Dept,5690,118.91,Green Ridge Electric,1445,240.29,Oil,242.26,Spectrum,100,Tuesday,Thursday,No
+UTL0616,HH0616,494 Autumn Ridge Road,Numi Park Water Dept,3254,48.14,Green Ridge Electric,1596,248.14,Wood Pellet,104.54,VT Fiber,200,Wednesday,Wednesday,No
+UTL0617,HH0617,6 Autumn Ridge Road,Numi Park Water Dept,5294,33.67,Green Ridge Electric,2080,150.03,Electric,191.01,None,1000,Wednesday,Friday,No
+UTL0618,HH0618,822 Autumn Ridge Road,Numi Park Water Dept,2405,84.45,Green Ridge Electric,749,159.74,Wood Pellet,276.13,Spectrum,100,Friday,Thursday,No
+UTL0619,HH0619,282 Autumn Ridge Road,Numi Park Water Dept,11279,72.96,Green Ridge Electric,1496,224.97,Wood Pellet,134.41,Satellite,500,Thursday,Tuesday,No
+UTL0620,HH0620,810 Autumn Ridge Road,Numi Park Water Dept,2339,70.38,Green Ridge Electric,1828,217.54,Natural Gas,163.43,VT Fiber,1000,Tuesday,Friday,No
+UTL0621,HH0621,134 Autumn Ridge Road,Numi Park Water Dept,11743,28.95,Green Ridge Electric,1742,120.76,Oil,311.94,None,500,Wednesday,Wednesday,No
+UTL0622,HH0622,532 Autumn Ridge Road,Numi Park Water Dept,2828,99.98,Green Ridge Electric,895,73.63,Oil,191.06,Spectrum,500,Monday,Tuesday,No
+UTL0623,HH0623,566 Autumn Ridge Road,Numi Park Water Dept,11555,60.47,Green Ridge Electric,768,255.11,Electric,125.38,Spectrum,0,Wednesday,Monday,Yes
+UTL0624,HH0624,970 Autumn Ridge Road,Numi Park Water Dept,8155,65.38,Green Ridge Electric,921,103.48,Oil,94.79,None,100,Friday,Tuesday,No
+UTL0625,HH0625,86 Autumn Ridge Road,Numi Park Water Dept,5989,102.62,Green Ridge Electric,839,159.64,Natural Gas,170.61,VT Fiber,0,Tuesday,Thursday,No
+UTL0626,HH0626,98 Autumn Ridge Road,Numi Park Water Dept,8397,101.74,Green Ridge Electric,830,76.41,Electric,113.92,Spectrum,1000,Thursday,Friday,No
+UTL0627,HH0627,254 Autumn Ridge Road,Numi Park Water Dept,3251,97.87,Green Ridge Electric,2140,125.62,Natural Gas,274.94,None,200,Thursday,Wednesday,No
+UTL0628,HH0628,840 Autumn Ridge Road,Numi Park Water Dept,11860,40.67,Green Ridge Electric,649,131.79,Oil,136.09,Spectrum,200,Friday,Wednesday,No
+UTL0629,HH0629,464 Autumn Ridge Road,Numi Park Water Dept,8737,33.97,Green Ridge Electric,887,211.58,Natural Gas,298.91,Spectrum,0,Wednesday,Tuesday,No
+UTL0630,HH0630,792 Autumn Ridge Road,Numi Park Water Dept,3129,80.92,Green Ridge Electric,1436,95.12,Propane,221.42,Satellite,100,Thursday,Friday,No
+UTL0631,HH0631,832 Autumn Ridge Road,Numi Park Water Dept,8453,36.31,Green Ridge Electric,854,62.3,Propane,190.18,VT Fiber,500,Friday,Wednesday,No
+UTL0632,HH0632,686 Autumn Ridge Road,Numi Park Water Dept,9185,118.17,Green Ridge Electric,598,176.71,Electric,74.32,None,1000,Monday,Wednesday,Yes
+UTL0633,HH0633,526 Autumn Ridge Road,Numi Park Water Dept,9901,108.66,Green Ridge Electric,1611,81.57,Natural Gas,266.89,VT Fiber,25,Monday,Friday,No
+UTL0634,HH0634,426 Autumn Ridge Road,Numi Park Water Dept,6205,94.53,Green Ridge Electric,1137,172.55,Electric,232.23,Satellite,100,Tuesday,Monday,Yes
+UTL0635,HH0635,872 Autumn Ridge Road,Numi Park Water Dept,10380,115.54,Green Ridge Electric,1589,127.32,Oil,194.65,Spectrum,200,Thursday,Friday,No
+UTL0636,HH0636,780 Autumn Ridge Road,Numi Park Water Dept,11663,45.41,Green Ridge Electric,1855,178.01,Wood Pellet,217.15,None,1000,Friday,Thursday,No
+UTL0637,HH0637,818 Autumn Ridge Road,Numi Park Water Dept,8902,47.01,Green Ridge Electric,424,144.25,Natural Gas,255.78,VT Fiber,500,Friday,Monday,No
+UTL0638,HH0638,446 Autumn Ridge Road,Numi Park Water Dept,5314,92.61,Green Ridge Electric,1413,110.37,Oil,303.32,VT Fiber,100,Monday,Wednesday,No
+UTL0639,HH0639,306 Autumn Ridge Road,Numi Park Water Dept,3465,103.34,Green Ridge Electric,916,73.58,Wood Pellet,105.57,None,0,Friday,Thursday,Yes
+UTL0640,HH0640,648 Ironwood Street,Numi Park Water Dept,6635,36.38,Green Ridge Electric,1754,232.73,Propane,150.25,VT Fiber,1000,Friday,Friday,No
+UTL0641,HH0641,878 Ironwood Street,Numi Park Water Dept,9067,93.71,Green Ridge Electric,445,60.49,Oil,276.35,None,0,Monday,Monday,No
+UTL0642,HH0642,374 Ironwood Street,Numi Park Water Dept,6009,95.92,Green Ridge Electric,689,271.64,Wood Pellet,157.09,Satellite,500,Wednesday,Thursday,Yes
+UTL0643,HH0643,158 Ironwood Street,Numi Park Water Dept,4425,98.65,Green Ridge Electric,1130,234.49,Oil,46.72,VT Fiber,0,Monday,Tuesday,Yes
+UTL0644,HH0644,400 Ironwood Street,Numi Park Water Dept,4401,87.48,Green Ridge Electric,720,211.96,Propane,82.64,Satellite,25,Friday,Friday,No
+UTL0645,HH0645,416 Ironwood Street,Numi Park Water Dept,9925,118.36,Green Ridge Electric,1874,182.92,Natural Gas,252.49,VT Fiber,500,Thursday,Friday,No
+UTL0646,HH0646,498 Ironwood Street,Numi Park Water Dept,5113,83.78,Green Ridge Electric,1784,68.69,Propane,291.69,Spectrum,500,Thursday,Friday,Yes
+UTL0647,HH0647,890 Ironwood Street,Numi Park Water Dept,7589,75.67,Green Ridge Electric,2175,276.25,Natural Gas,93.33,None,25,Thursday,Friday,No
+UTL0648,HH0648,922 Ironwood Street,Numi Park Water Dept,3126,40.57,Green Ridge Electric,1630,106.65,Propane,151.42,Spectrum,0,Wednesday,Monday,No
+UTL0649,HH0649,308 Ironwood Street,Numi Park Water Dept,9031,25.38,Green Ridge Electric,589,139.07,Oil,92.34,Spectrum,500,Wednesday,Thursday,Yes
+UTL0650,HH0650,660 Ironwood Street,Numi Park Water Dept,4227,42.0,Green Ridge Electric,1468,223.14,Natural Gas,313.43,Satellite,25,Wednesday,Monday,No
+UTL0651,HH0651,278 Ironwood Street,Numi Park Water Dept,4477,56.92,Green Ridge Electric,1115,267.43,Electric,264.5,None,25,Thursday,Monday,No
+UTL0652,HH0652,166 Ironwood Street,Numi Park Water Dept,5548,117.47,Green Ridge Electric,2060,149.34,Electric,200.0,Satellite,500,Tuesday,Friday,No
+UTL0653,HH0653,588 Ironwood Street,Numi Park Water Dept,5665,40.69,Green Ridge Electric,986,107.92,Natural Gas,238.46,VT Fiber,0,Monday,Friday,Yes
+UTL0654,HH0654,26 Ironwood Street,Numi Park Water Dept,8578,111.8,Green Ridge Electric,453,90.96,Propane,72.56,Satellite,25,Tuesday,Tuesday,No
+UTL0655,HH0655,330 Ironwood Street,Numi Park Water Dept,7487,31.88,Green Ridge Electric,1542,136.43,Propane,123.88,VT Fiber,1000,Thursday,Tuesday,No
+UTL0656,HH0656,846 Ironwood Street,Numi Park Water Dept,4934,60.78,Green Ridge Electric,1838,267.73,Oil,110.06,None,100,Wednesday,Thursday,No
+UTL0657,HH0657,252 Ironwood Street,Numi Park Water Dept,2452,96.78,Green Ridge Electric,2119,89.86,Wood Pellet,89.2,Spectrum,0,Thursday,Thursday,Yes
+UTL0658,HH0658,778 Ironwood Street,Numi Park Water Dept,10751,54.21,Green Ridge Electric,1763,65.59,Oil,170.68,Spectrum,100,Thursday,Friday,Yes
+UTL0659,HH0659,536 Ironwood Street,Numi Park Water Dept,3836,107.19,Green Ridge Electric,1840,217.58,Oil,76.16,Spectrum,25,Monday,Monday,No
+UTL0660,HH0660,718 Ironwood Street,Numi Park Water Dept,7075,73.17,Green Ridge Electric,2005,110.44,Wood Pellet,314.85,VT Fiber,500,Thursday,Tuesday,No
+UTL0661,HH0661,658 Clover Field Lane,Numi Park Water Dept,5837,60.41,Green Ridge Electric,2166,108.04,Oil,125.7,VT Fiber,1000,Thursday,Tuesday,No
+UTL0662,HH0662,678 Clover Field Lane,Numi Park Water Dept,11382,83.73,Green Ridge Electric,1898,235.86,Propane,204.12,VT Fiber,500,Monday,Monday,Yes
+UTL0663,HH0663,88 Clover Field Lane,Numi Park Water Dept,10649,34.53,Green Ridge Electric,941,128.73,Propane,117.18,Satellite,1000,Thursday,Tuesday,No
+UTL0664,HH0664,776 Clover Field Lane,Numi Park Water Dept,2310,96.11,Green Ridge Electric,763,92.95,Wood Pellet,78.77,VT Fiber,0,Friday,Monday,No
+UTL0665,HH0665,806 Clover Field Lane,Numi Park Water Dept,5975,72.01,Green Ridge Electric,505,178.49,Natural Gas,214.16,Spectrum,200,Thursday,Monday,No
+UTL0666,HH0666,144 Clover Field Lane,Numi Park Water Dept,2747,102.44,Green Ridge Electric,987,138.19,Natural Gas,233.37,Satellite,0,Wednesday,Monday,Yes
+UTL0667,HH0667,354 Clover Field Lane,Numi Park Water Dept,5288,112.83,Green Ridge Electric,1511,210.68,Natural Gas,187.97,None,25,Thursday,Friday,No
+UTL0668,HH0668,648 Clover Field Lane,Numi Park Water Dept,4139,67.48,Green Ridge Electric,1838,176.0,Natural Gas,233.99,Satellite,1000,Thursday,Wednesday,No
+UTL0669,HH0669,232 Clover Field Lane,Numi Park Water Dept,6230,77.97,Green Ridge Electric,2148,107.74,Natural Gas,154.42,None,500,Wednesday,Friday,No
+UTL0670,HH0670,472 Clover Field Lane,Numi Park Water Dept,11156,56.79,Green Ridge Electric,1481,133.15,Oil,165.82,VT Fiber,0,Thursday,Wednesday,No
+UTL0671,HH0671,714 Clover Field Lane,Numi Park Water Dept,3513,111.41,Green Ridge Electric,1383,208.25,Natural Gas,165.98,Satellite,100,Thursday,Thursday,No
+UTL0672,HH0672,794 Clover Field Lane,Numi Park Water Dept,3553,78.97,Green Ridge Electric,870,195.08,Wood Pellet,305.32,VT Fiber,100,Tuesday,Friday,No
+UTL0673,HH0673,244 Clover Field Lane,Numi Park Water Dept,2434,111.73,Green Ridge Electric,838,152.3,Wood Pellet,179.51,Satellite,100,Wednesday,Friday,No
+UTL0674,HH0674,120 Clover Field Lane,Numi Park Water Dept,4854,28.91,Green Ridge Electric,1684,250.96,Natural Gas,225.91,None,0,Thursday,Thursday,No
+UTL0675,HH0675,374 Clover Field Lane,Numi Park Water Dept,11807,47.79,Green Ridge Electric,929,199.26,Oil,86.46,None,200,Thursday,Tuesday,No
+UTL0676,HH0676,788 Clover Field Lane,Numi Park Water Dept,2334,111.23,Green Ridge Electric,1186,192.47,Oil,289.03,VT Fiber,25,Tuesday,Thursday,No
+UTL0677,HH0677,978 Clover Field Lane,Numi Park Water Dept,10612,48.91,Green Ridge Electric,480,278.76,Electric,282.5,Spectrum,0,Monday,Wednesday,Yes
+UTL0678,HH0678,800 Clover Field Lane,Numi Park Water Dept,4640,28.91,Green Ridge Electric,852,79.59,Wood Pellet,93.24,None,25,Tuesday,Tuesday,No
+UTL0679,HH0679,784 Clover Field Lane,Numi Park Water Dept,8874,45.7,Green Ridge Electric,1971,62.62,Electric,184.65,VT Fiber,200,Tuesday,Thursday,No
+UTL0680,HH0680,512 Clover Field Lane,Numi Park Water Dept,5872,80.79,Green Ridge Electric,1397,196.65,Natural Gas,110.27,VT Fiber,25,Wednesday,Friday,No
+UTL0681,HH0681,144 Clover Field Lane,Numi Park Water Dept,9055,93.41,Green Ridge Electric,863,215.84,Natural Gas,73.62,VT Fiber,200,Thursday,Friday,No
+UTL0682,HH0682,826 Clover Field Lane,Numi Park Water Dept,4188,90.39,Green Ridge Electric,510,100.12,Natural Gas,126.5,Spectrum,25,Wednesday,Thursday,No
+UTL0683,HH0683,864 Misty Hollow,Numi Park Water Dept,10501,76.87,Green Ridge Electric,1329,118.33,Wood Pellet,45.35,VT Fiber,500,Monday,Tuesday,No
+UTL0684,HH0684,294 Misty Hollow,Numi Park Water Dept,11939,35.62,Green Ridge Electric,1837,248.87,Wood Pellet,120.27,Satellite,200,Wednesday,Tuesday,Yes
+UTL0685,HH0685,808 Misty Hollow,Numi Park Water Dept,10103,81.77,Green Ridge Electric,869,155.87,Electric,76.64,Satellite,25,Friday,Thursday,No
+UTL0686,HH0686,382 Misty Hollow,Numi Park Water Dept,7411,96.02,Green Ridge Electric,817,278.51,Wood Pellet,121.96,Satellite,100,Thursday,Wednesday,No
+UTL0687,HH0687,480 Misty Hollow,Numi Park Water Dept,4118,109.06,Green Ridge Electric,2017,205.61,Propane,243.0,None,200,Tuesday,Monday,No
+UTL0688,HH0688,994 Misty Hollow,Numi Park Water Dept,9437,27.29,Green Ridge Electric,462,78.99,Natural Gas,279.33,Satellite,25,Friday,Wednesday,No
+UTL0689,HH0689,790 Misty Hollow,Numi Park Water Dept,3542,83.47,Green Ridge Electric,1306,254.36,Oil,76.26,None,0,Thursday,Monday,No
+UTL0690,HH0690,382 Misty Hollow,Numi Park Water Dept,3710,82.82,Green Ridge Electric,1208,226.63,Propane,132.64,None,100,Friday,Monday,Yes
+UTL0691,HH0691,370 Misty Hollow,Numi Park Water Dept,10123,25.49,Green Ridge Electric,1709,139.91,Wood Pellet,40.04,Spectrum,25,Thursday,Tuesday,No
+UTL0692,HH0692,564 Misty Hollow,Numi Park Water Dept,3652,86.96,Green Ridge Electric,1592,265.64,Oil,279.6,Satellite,100,Tuesday,Friday,No
+UTL0693,HH0693,540 Misty Hollow,Numi Park Water Dept,11131,98.65,Green Ridge Electric,1228,208.31,Oil,209.28,Spectrum,25,Monday,Monday,No
+UTL0694,HH0694,352 Misty Hollow,Numi Park Water Dept,7440,75.43,Green Ridge Electric,959,108.39,Propane,282.75,None,1000,Thursday,Tuesday,No
+UTL0695,HH0695,340 Misty Hollow,Numi Park Water Dept,9046,74.43,Green Ridge Electric,2008,141.37,Natural Gas,278.27,Spectrum,200,Thursday,Friday,No
+UTL0696,HH0696,882 Misty Hollow,Numi Park Water Dept,5736,27.42,Green Ridge Electric,1770,154.59,Propane,164.99,Spectrum,0,Monday,Thursday,No
+UTL0697,HH0697,402 Misty Hollow,Numi Park Water Dept,2508,43.25,Green Ridge Electric,1254,84.25,Propane,73.29,VT Fiber,0,Wednesday,Wednesday,No
+UTL0698,HH0698,660 Misty Hollow,Numi Park Water Dept,7292,93.67,Green Ridge Electric,1465,260.58,Natural Gas,302.95,VT Fiber,25,Monday,Thursday,No
+UTL0699,HH0699,616 Misty Hollow,Numi Park Water Dept,8098,90.06,Green Ridge Electric,2018,176.5,Oil,104.62,None,200,Friday,Tuesday,No
+UTL0700,HH0700,718 Misty Hollow,Numi Park Water Dept,9320,42.83,Green Ridge Electric,1554,171.94,Propane,138.95,VT Fiber,100,Wednesday,Friday,No
+UTL0701,HH0701,472 Misty Hollow,Numi Park Water Dept,9703,118.46,Green Ridge Electric,1818,217.9,Oil,115.75,Spectrum,25,Friday,Wednesday,Yes
+UTL0702,HH0702,632 Misty Hollow,Numi Park Water Dept,10113,57.77,Green Ridge Electric,1627,215.54,Wood Pellet,214.6,Spectrum,25,Friday,Friday,Yes
+UTL0703,HH0703,36 Misty Hollow,Numi Park Water Dept,4971,56.07,Green Ridge Electric,493,258.81,Propane,218.85,Satellite,0,Friday,Tuesday,No
+UTL0704,HH0704,768 Misty Hollow,Numi Park Water Dept,10543,95.62,Green Ridge Electric,550,67.76,Propane,241.39,Spectrum,1000,Monday,Monday,No
+UTL0705,HH0705,368 Misty Hollow,Numi Park Water Dept,8853,58.67,Green Ridge Electric,1492,177.43,Propane,91.79,VT Fiber,1000,Monday,Friday,Yes
+UTL0706,HH0706,398 Misty Hollow,Numi Park Water Dept,10502,37.28,Green Ridge Electric,1725,64.24,Oil,211.14,Spectrum,0,Monday,Thursday,Yes
+UTL0707,HH0707,616 Misty Hollow,Numi Park Water Dept,8502,75.08,Green Ridge Electric,932,185.59,Propane,147.34,VT Fiber,200,Friday,Friday,No
+UTL0708,HH0708,844 Misty Hollow,Numi Park Water Dept,10201,84.32,Green Ridge Electric,1597,207.37,Wood Pellet,89.93,Satellite,200,Monday,Monday,No
+UTL0709,HH0709,112 Misty Hollow,Numi Park Water Dept,4580,72.1,Green Ridge Electric,1161,172.82,Propane,46.71,Satellite,500,Tuesday,Friday,No
+UTL0710,HH0710,418 Misty Hollow,Numi Park Water Dept,9054,100.92,Green Ridge Electric,1192,192.01,Oil,117.78,Spectrum,500,Wednesday,Friday,Yes
+UTL0711,HH0711,214 Misty Hollow,Numi Park Water Dept,9121,85.41,Green Ridge Electric,1126,227.1,Electric,282.57,Satellite,25,Friday,Thursday,No
+UTL0712,HH0712,182 Harbor View Road,Numi Park Water Dept,11536,40.88,Green Ridge Electric,1489,237.81,Electric,46.1,Satellite,200,Friday,Friday,Yes
+UTL0713,HH0713,306 Harbor View Road,Numi Park Water Dept,10720,50.58,Green Ridge Electric,1502,249.01,Natural Gas,163.13,Satellite,500,Tuesday,Monday,No
+UTL0714,HH0714,596 Harbor View Road,Numi Park Water Dept,8405,112.5,Green Ridge Electric,1588,223.7,Propane,79.07,None,25,Wednesday,Wednesday,Yes
+UTL0715,HH0715,808 Harbor View Road,Numi Park Water Dept,7862,78.93,Green Ridge Electric,1569,256.97,Electric,158.54,Satellite,200,Wednesday,Thursday,Yes
+UTL0716,HH0716,24 Harbor View Road,Numi Park Water Dept,2545,34.56,Green Ridge Electric,1676,106.24,Wood Pellet,216.24,Satellite,0,Friday,Thursday,No
+UTL0717,HH0717,582 Harbor View Road,Numi Park Water Dept,11190,58.03,Green Ridge Electric,2093,220.04,Electric,151.74,VT Fiber,1000,Tuesday,Wednesday,No
+UTL0718,HH0718,794 Harbor View Road,Numi Park Water Dept,7585,69.08,Green Ridge Electric,814,97.59,Electric,213.31,None,1000,Wednesday,Monday,No
+UTL0719,HH0719,890 Harbor View Road,Numi Park Water Dept,3495,98.86,Green Ridge Electric,1729,251.14,Oil,208.88,Spectrum,500,Wednesday,Thursday,No
+UTL0720,HH0720,466 Harbor View Road,Numi Park Water Dept,10953,85.31,Green Ridge Electric,1228,183.07,Electric,200.74,VT Fiber,200,Monday,Wednesday,Yes
+UTL0721,HH0721,990 Harbor View Road,Numi Park Water Dept,9206,84.94,Green Ridge Electric,994,149.54,Natural Gas,107.1,Satellite,100,Wednesday,Tuesday,No
+UTL0722,HH0722,394 Harbor View Road,Numi Park Water Dept,6199,28.9,Green Ridge Electric,1569,128.1,Electric,269.78,Satellite,25,Wednesday,Monday,Yes
+UTL0723,HH0723,230 Harbor View Road,Numi Park Water Dept,10579,70.1,Green Ridge Electric,2027,263.86,Natural Gas,179.06,Spectrum,200,Tuesday,Friday,Yes
+UTL0724,HH0724,610 Harbor View Road,Numi Park Water Dept,8479,70.23,Green Ridge Electric,712,80.25,Wood Pellet,165.53,None,200,Monday,Friday,Yes
+UTL0725,HH0725,886 Harbor View Road,Numi Park Water Dept,5641,115.24,Green Ridge Electric,1434,206.91,Natural Gas,101.77,Satellite,0,Monday,Friday,No
+UTL0726,HH0726,66 Harbor View Road,Numi Park Water Dept,7772,100.74,Green Ridge Electric,1844,102.46,Oil,83.48,VT Fiber,0,Friday,Monday,Yes
+UTL0727,HH0727,630 Harbor View Road,Numi Park Water Dept,8261,109.0,Green Ridge Electric,1216,113.43,Electric,77.64,Spectrum,0,Wednesday,Friday,No
+UTL0728,HH0728,76 Harbor View Road,Numi Park Water Dept,9412,115.13,Green Ridge Electric,1620,169.73,Wood Pellet,128.62,Satellite,25,Wednesday,Thursday,No
+UTL0729,HH0729,450 Harbor View Road,Numi Park Water Dept,8119,82.91,Green Ridge Electric,2036,113.54,Natural Gas,319.25,Satellite,100,Friday,Friday,Yes
+UTL0730,HH0730,754 Harbor View Road,Numi Park Water Dept,9451,78.64,Green Ridge Electric,1909,63.04,Oil,306.88,VT Fiber,500,Tuesday,Tuesday,No
+UTL0731,HH0731,248 Harbor View Road,Numi Park Water Dept,10999,64.72,Green Ridge Electric,1884,210.72,Oil,197.51,VT Fiber,1000,Thursday,Thursday,No
+UTL0732,HH0732,886 Harbor View Road,Numi Park Water Dept,10146,50.38,Green Ridge Electric,1375,107.19,Natural Gas,245.34,VT Fiber,500,Thursday,Thursday,No
+UTL0733,HH0733,292 Harbor View Road,Numi Park Water Dept,2736,48.93,Green Ridge Electric,1364,69.7,Electric,58.46,VT Fiber,200,Monday,Friday,No
+UTL0734,HH0734,790 Harbor View Road,Numi Park Water Dept,2480,92.45,Green Ridge Electric,1073,206.16,Oil,190.65,VT Fiber,1000,Monday,Friday,No
+UTL0735,HH0735,794 Harbor View Road,Numi Park Water Dept,2808,26.82,Green Ridge Electric,1929,145.78,Propane,261.07,Satellite,1000,Friday,Friday,No
+UTL0736,HH0736,194 Harbor View Road,Numi Park Water Dept,2124,85.52,Green Ridge Electric,1804,245.47,Electric,69.01,None,1000,Thursday,Monday,No
+UTL0737,HH0737,324 Harbor View Road,Numi Park Water Dept,3322,50.62,Green Ridge Electric,1503,260.98,Electric,252.79,Spectrum,1000,Wednesday,Monday,No
+UTL0738,HH0738,462 Stonegate Drive,Numi Park Water Dept,8865,99.44,Green Ridge Electric,899,222.98,Wood Pellet,155.51,Spectrum,0,Monday,Thursday,No
+UTL0739,HH0739,934 Stonegate Drive,Numi Park Water Dept,8044,118.57,Green Ridge Electric,1064,279.27,Electric,241.0,Spectrum,1000,Wednesday,Tuesday,No
+UTL0740,HH0740,256 Stonegate Drive,Numi Park Water Dept,9169,75.42,Green Ridge Electric,1171,250.05,Electric,107.46,None,1000,Thursday,Wednesday,Yes
+UTL0741,HH0741,620 Stonegate Drive,Numi Park Water Dept,11920,90.86,Green Ridge Electric,1791,202.43,Propane,92.4,None,200,Friday,Thursday,Yes
+UTL0742,HH0742,530 Stonegate Drive,Numi Park Water Dept,2569,101.49,Green Ridge Electric,878,125.1,Propane,63.95,Spectrum,100,Thursday,Monday,No
+UTL0743,HH0743,668 Stonegate Drive,Numi Park Water Dept,6237,39.99,Green Ridge Electric,1768,108.81,Electric,145.75,None,200,Monday,Friday,Yes
+UTL0744,HH0744,716 Stonegate Drive,Numi Park Water Dept,11063,99.32,Green Ridge Electric,1578,142.36,Propane,94.57,None,1000,Monday,Friday,No
+UTL0745,HH0745,410 Stonegate Drive,Numi Park Water Dept,8211,74.83,Green Ridge Electric,1525,211.72,Natural Gas,303.0,Spectrum,25,Monday,Monday,No
+UTL0746,HH0746,688 Stonegate Drive,Numi Park Water Dept,2478,80.05,Green Ridge Electric,2080,119.0,Wood Pellet,73.23,Satellite,500,Monday,Wednesday,No
+UTL0747,HH0747,754 Stonegate Drive,Numi Park Water Dept,5741,31.71,Green Ridge Electric,477,106.91,Wood Pellet,155.97,Spectrum,200,Wednesday,Wednesday,Yes
+UTL0748,HH0748,984 Stonegate Drive,Numi Park Water Dept,10739,96.75,Green Ridge Electric,476,243.15,Oil,162.5,None,1000,Tuesday,Tuesday,No
+UTL0749,HH0749,654 Stonegate Drive,Numi Park Water Dept,7875,79.43,Green Ridge Electric,1599,131.93,Oil,76.76,Spectrum,200,Monday,Wednesday,Yes
+UTL0750,HH0750,966 Stonegate Drive,Numi Park Water Dept,6112,117.34,Green Ridge Electric,1636,183.76,Propane,66.09,Satellite,0,Monday,Monday,No
+UTL0751,HH0751,888 Stonegate Drive,Numi Park Water Dept,11334,86.53,Green Ridge Electric,1868,134.04,Oil,243.77,Satellite,500,Wednesday,Wednesday,Yes
+UTL0752,HH0752,990 Stonegate Drive,Numi Park Water Dept,11096,38.2,Green Ridge Electric,1252,234.24,Oil,119.95,VT Fiber,200,Thursday,Wednesday,Yes
+UTL0753,HH0753,920 Stonegate Drive,Numi Park Water Dept,5394,69.38,Green Ridge Electric,481,175.84,Electric,249.0,Spectrum,25,Tuesday,Monday,No
+UTL0754,HH0754,18 Stonegate Drive,Numi Park Water Dept,3910,65.53,Green Ridge Electric,445,268.51,Wood Pellet,237.52,Satellite,100,Monday,Monday,No
+UTL0755,HH0755,626 Stonegate Drive,Numi Park Water Dept,6259,38.29,Green Ridge Electric,2047,108.81,Propane,267.2,Spectrum,25,Wednesday,Thursday,Yes
+UTL0756,HH0756,534 Stonegate Drive,Numi Park Water Dept,5225,114.96,Green Ridge Electric,1635,118.18,Natural Gas,280.34,None,200,Wednesday,Thursday,Yes
+UTL0757,HH0757,984 Stonegate Drive,Numi Park Water Dept,4265,89.6,Green Ridge Electric,2147,119.77,Oil,174.8,VT Fiber,500,Thursday,Monday,No
+UTL0758,HH0758,930 Stonegate Drive,Numi Park Water Dept,10259,116.2,Green Ridge Electric,644,208.1,Electric,180.02,VT Fiber,25,Friday,Wednesday,Yes
+UTL0759,HH0759,10 Fernwood Circle,Numi Park Water Dept,6708,105.98,Green Ridge Electric,839,124.45,Natural Gas,130.84,VT Fiber,500,Thursday,Tuesday,No
+UTL0760,HH0760,290 Fernwood Circle,Numi Park Water Dept,8570,104.22,Green Ridge Electric,1028,103.62,Electric,211.11,Satellite,1000,Wednesday,Friday,No
+UTL0761,HH0761,872 Fernwood Circle,Numi Park Water Dept,6416,57.61,Green Ridge Electric,443,238.8,Wood Pellet,163.99,VT Fiber,200,Monday,Thursday,No
+UTL0762,HH0762,878 Fernwood Circle,Numi Park Water Dept,11315,93.49,Green Ridge Electric,1875,157.05,Oil,137.1,Satellite,0,Thursday,Thursday,Yes
+UTL0763,HH0763,772 Fernwood Circle,Numi Park Water Dept,7729,52.39,Green Ridge Electric,501,130.68,Oil,124.62,Satellite,100,Tuesday,Thursday,No
+UTL0764,HH0764,620 Fernwood Circle,Numi Park Water Dept,6878,102.66,Green Ridge Electric,1089,229.35,Wood Pellet,73.14,VT Fiber,0,Thursday,Thursday,No
+UTL0765,HH0765,20 Fernwood Circle,Numi Park Water Dept,4329,49.04,Green Ridge Electric,1993,62.7,Natural Gas,146.55,VT Fiber,500,Monday,Tuesday,No
+UTL0766,HH0766,962 Fernwood Circle,Numi Park Water Dept,3107,72.01,Green Ridge Electric,1188,223.09,Oil,311.32,VT Fiber,25,Tuesday,Tuesday,No
+UTL0767,HH0767,534 Fernwood Circle,Numi Park Water Dept,3638,34.48,Green Ridge Electric,1209,238.82,Oil,164.46,Satellite,0,Friday,Wednesday,No
+UTL0768,HH0768,888 Fernwood Circle,Numi Park Water Dept,9932,73.27,Green Ridge Electric,1943,211.07,Propane,87.81,VT Fiber,200,Thursday,Wednesday,No
+UTL0769,HH0769,544 Fernwood Circle,Numi Park Water Dept,10109,88.98,Green Ridge Electric,1118,241.76,Natural Gas,203.4,None,25,Tuesday,Monday,No
+UTL0770,HH0770,486 Fernwood Circle,Numi Park Water Dept,10660,82.95,Green Ridge Electric,443,273.7,Propane,118.51,None,500,Wednesday,Tuesday,No
+UTL0771,HH0771,572 Fernwood Circle,Numi Park Water Dept,6948,37.29,Green Ridge Electric,1168,178.93,Oil,128.48,VT Fiber,500,Wednesday,Wednesday,No
+UTL0772,HH0772,890 Fernwood Circle,Numi Park Water Dept,10144,59.59,Green Ridge Electric,620,72.71,Natural Gas,167.67,None,0,Wednesday,Tuesday,Yes
+UTL0773,HH0773,328 Fernwood Circle,Numi Park Water Dept,10940,67.15,Green Ridge Electric,1610,270.23,Oil,294.74,VT Fiber,25,Tuesday,Thursday,Yes
+UTL0774,HH0774,856 Fernwood Circle,Numi Park Water Dept,4749,106.38,Green Ridge Electric,2199,104.15,Electric,258.35,None,100,Friday,Tuesday,Yes
+UTL0775,HH0775,978 Fernwood Circle,Numi Park Water Dept,2440,113.56,Green Ridge Electric,1680,117.91,Wood Pellet,114.33,Satellite,1000,Monday,Friday,Yes
+UTL0776,HH0776,346 Fernwood Circle,Numi Park Water Dept,5043,78.61,Green Ridge Electric,493,89.75,Oil,264.51,None,500,Wednesday,Thursday,No
+UTL0777,HH0777,18 Fernwood Circle,Numi Park Water Dept,7137,80.75,Green Ridge Electric,798,121.72,Natural Gas,209.05,VT Fiber,1000,Monday,Friday,No
+UTL0778,HH0778,582 Fernwood Circle,Numi Park Water Dept,5283,61.02,Green Ridge Electric,580,185.37,Natural Gas,225.67,None,1000,Friday,Monday,No
+UTL0779,HH0779,210 Fernwood Circle,Numi Park Water Dept,10629,116.18,Green Ridge Electric,648,78.54,Wood Pellet,298.65,Spectrum,100,Wednesday,Thursday,No
+UTL0780,HH0780,318 Fernwood Circle,Numi Park Water Dept,2113,105.33,Green Ridge Electric,985,177.35,Oil,60.43,VT Fiber,0,Friday,Wednesday,No
+UTL0781,HH0781,350 Fernwood Circle,Numi Park Water Dept,7882,43.81,Green Ridge Electric,535,85.95,Electric,56.76,Spectrum,1000,Monday,Friday,No
+UTL0782,HH0782,854 Fernwood Circle,Numi Park Water Dept,6978,66.03,Green Ridge Electric,792,104.34,Electric,47.41,VT Fiber,100,Friday,Wednesday,Yes
+UTL0783,HH0783,162 Fernwood Circle,Numi Park Water Dept,6081,98.89,Green Ridge Electric,1928,279.07,Natural Gas,102.25,None,200,Thursday,Tuesday,No
+UTL0784,HH0784,72 Fernwood Circle,Numi Park Water Dept,4166,112.26,Green Ridge Electric,1243,164.92,Wood Pellet,232.57,VT Fiber,200,Friday,Monday,Yes
+UTL0785,HH0785,254 Fernwood Circle,Numi Park Water Dept,5324,84.42,Green Ridge Electric,1520,73.06,Oil,175.92,None,100,Friday,Thursday,No
+UTL0786,HH0786,446 Fernwood Circle,Numi Park Water Dept,3759,117.5,Green Ridge Electric,1882,241.65,Oil,44.66,VT Fiber,200,Friday,Wednesday,Yes
+UTL0787,HH0787,736 Fernwood Circle,Numi Park Water Dept,11909,111.75,Green Ridge Electric,796,274.85,Electric,186.61,VT Fiber,500,Friday,Monday,No
+UTL0788,HH0788,456 Fernwood Circle,Numi Park Water Dept,10642,68.4,Green Ridge Electric,1695,241.44,Electric,76.53,Satellite,200,Tuesday,Wednesday,No
+UTL0789,HH0789,706 Fernwood Circle,Numi Park Water Dept,5801,44.21,Green Ridge Electric,1981,212.84,Propane,202.72,None,200,Thursday,Thursday,Yes
+UTL0790,HH0790,392 Fernwood Circle,Numi Park Water Dept,10962,98.4,Green Ridge Electric,468,93.78,Wood Pellet,141.84,VT Fiber,0,Tuesday,Thursday,Yes
+UTL0791,HH0791,178 Fernwood Circle,Numi Park Water Dept,5849,71.86,Green Ridge Electric,986,116.69,Electric,176.23,None,100,Wednesday,Monday,No
+UTL0792,HH0792,432 Fernwood Circle,Numi Park Water Dept,10255,49.73,Green Ridge Electric,975,197.15,Propane,298.01,None,200,Monday,Wednesday,No
+UTL0793,HH0793,490 Fernwood Circle,Numi Park Water Dept,4524,102.97,Green Ridge Electric,1615,245.27,Electric,268.74,None,0,Wednesday,Friday,No
+UTL0794,HH0794,896 Fernwood Circle,Numi Park Water Dept,10658,108.35,Green Ridge Electric,1591,202.34,Natural Gas,166.3,VT Fiber,0,Wednesday,Wednesday,No
+UTL0795,HH0795,552 Fernwood Circle,Numi Park Water Dept,3714,31.7,Green Ridge Electric,1504,258.77,Oil,230.74,None,0,Monday,Monday,No
+UTL0796,HH0796,632 Fernwood Circle,Numi Park Water Dept,11806,92.86,Green Ridge Electric,1768,219.69,Natural Gas,161.53,Satellite,25,Friday,Thursday,No
+UTL0797,HH0797,982 Fernwood Circle,Numi Park Water Dept,7457,44.75,Green Ridge Electric,2070,231.31,Electric,315.24,Satellite,500,Wednesday,Wednesday,No
+UTL0798,HH0798,920 Fernwood Circle,Numi Park Water Dept,9129,59.66,Green Ridge Electric,798,197.68,Propane,289.21,None,200,Monday,Monday,No
+UTL0799,HH0799,340 Fernwood Circle,Numi Park Water Dept,8844,69.67,Green Ridge Electric,1762,272.25,Natural Gas,318.36,Satellite,0,Thursday,Tuesday,No
+UTL0800,HH0800,130 Fernwood Circle,Numi Park Water Dept,3713,105.61,Green Ridge Electric,1370,147.82,Electric,131.17,None,200,Wednesday,Monday,Yes
+UTL0801,HH0801,952 Fernwood Circle,Numi Park Water Dept,9305,71.57,Green Ridge Electric,1994,126.18,Propane,241.03,Satellite,200,Thursday,Thursday,Yes
+UTL0802,HH0802,914 Fernwood Circle,Numi Park Water Dept,8894,33.21,Green Ridge Electric,1000,190.24,Propane,300.33,Spectrum,1000,Tuesday,Friday,No
+UTL0803,HH0803,276 Fernwood Circle,Numi Park Water Dept,7356,86.75,Green Ridge Electric,956,103.56,Propane,161.96,None,0,Tuesday,Thursday,No
+UTL0804,HH0804,760 Fernwood Circle,Numi Park Water Dept,2608,29.57,Green Ridge Electric,1732,279.53,Natural Gas,263.5,Spectrum,0,Friday,Friday,No
+UTL0805,HH0805,992 Blue Heron Way,Numi Park Water Dept,6384,51.44,Green Ridge Electric,405,276.77,Oil,316.6,None,25,Thursday,Thursday,No
+UTL0806,HH0806,872 Blue Heron Way,Numi Park Water Dept,8656,90.9,Green Ridge Electric,1688,202.2,Propane,170.16,Spectrum,200,Monday,Monday,Yes
+UTL0807,HH0807,868 Blue Heron Way,Numi Park Water Dept,2287,86.95,Green Ridge Electric,2191,134.93,Propane,255.98,Spectrum,500,Wednesday,Wednesday,No
+UTL0808,HH0808,426 Blue Heron Way,Numi Park Water Dept,7902,98.17,Green Ridge Electric,909,125.63,Propane,225.9,VT Fiber,100,Monday,Thursday,Yes
+UTL0809,HH0809,340 Blue Heron Way,Numi Park Water Dept,2103,54.79,Green Ridge Electric,1699,151.08,Propane,241.26,None,100,Thursday,Thursday,Yes
+UTL0810,HH0810,558 Blue Heron Way,Numi Park Water Dept,9168,47.59,Green Ridge Electric,2084,74.47,Electric,86.65,VT Fiber,200,Thursday,Wednesday,Yes
+UTL0811,HH0811,838 Blue Heron Way,Numi Park Water Dept,10124,63.17,Green Ridge Electric,1763,73.45,Wood Pellet,240.03,None,200,Thursday,Thursday,No
+UTL0812,HH0812,376 Blue Heron Way,Numi Park Water Dept,11987,30.31,Green Ridge Electric,1018,220.25,Oil,126.19,VT Fiber,25,Thursday,Thursday,No
+UTL0813,HH0813,146 Blue Heron Way,Numi Park Water Dept,11465,112.34,Green Ridge Electric,1140,246.02,Wood Pellet,123.99,VT Fiber,0,Wednesday,Thursday,No
+UTL0814,HH0814,524 Blue Heron Way,Numi Park Water Dept,11409,76.92,Green Ridge Electric,1703,246.72,Propane,233.61,VT Fiber,1000,Tuesday,Friday,No
+UTL0815,HH0815,538 Blue Heron Way,Numi Park Water Dept,2517,114.11,Green Ridge Electric,1021,140.39,Propane,221.05,VT Fiber,0,Thursday,Tuesday,No
+UTL0816,HH0816,438 Blue Heron Way,Numi Park Water Dept,9145,109.48,Green Ridge Electric,2141,241.65,Natural Gas,200.57,VT Fiber,1000,Wednesday,Tuesday,No
+UTL0817,HH0817,220 Blue Heron Way,Numi Park Water Dept,7222,49.42,Green Ridge Electric,1373,260.16,Propane,216.23,Spectrum,500,Monday,Thursday,No
+UTL0818,HH0818,940 Blue Heron Way,Numi Park Water Dept,8809,30.79,Green Ridge Electric,1269,190.34,Natural Gas,175.46,Satellite,25,Wednesday,Tuesday,Yes
+UTL0819,HH0819,758 Blue Heron Way,Numi Park Water Dept,6446,33.6,Green Ridge Electric,1406,85.15,Propane,72.65,VT Fiber,25,Wednesday,Monday,Yes
+UTL0820,HH0820,662 Blue Heron Way,Numi Park Water Dept,9031,40.49,Green Ridge Electric,1266,155.0,Oil,205.17,VT Fiber,0,Monday,Monday,No
+UTL0821,HH0821,248 Blue Heron Way,Numi Park Water Dept,10042,60.81,Green Ridge Electric,2162,166.77,Wood Pellet,288.63,VT Fiber,1000,Wednesday,Tuesday,Yes
+UTL0822,HH0822,884 Blue Heron Way,Numi Park Water Dept,10746,110.4,Green Ridge Electric,1263,249.5,Oil,294.44,Satellite,0,Thursday,Wednesday,No
+UTL0823,HH0823,982 Blue Heron Way,Numi Park Water Dept,5626,83.27,Green Ridge Electric,788,103.36,Oil,211.24,None,25,Wednesday,Tuesday,No
+UTL0824,HH0824,932 Blue Heron Way,Numi Park Water Dept,6473,49.09,Green Ridge Electric,1735,72.47,Wood Pellet,157.45,Satellite,1000,Wednesday,Wednesday,Yes
+UTL0825,HH0825,996 Blue Heron Way,Numi Park Water Dept,8067,104.15,Green Ridge Electric,863,96.87,Propane,206.36,None,100,Friday,Wednesday,No
+UTL0826,HH0826,350 Blue Heron Way,Numi Park Water Dept,7167,36.0,Green Ridge Electric,2122,63.22,Electric,280.22,None,200,Wednesday,Friday,No
+UTL0827,HH0827,566 Blue Heron Way,Numi Park Water Dept,4185,36.51,Green Ridge Electric,1332,253.33,Natural Gas,143.5,Satellite,500,Monday,Monday,No
+UTL0828,HH0828,478 Blue Heron Way,Numi Park Water Dept,10962,44.28,Green Ridge Electric,1274,105.61,Natural Gas,253.0,Spectrum,100,Wednesday,Wednesday,Yes
+UTL0829,HH0829,614 Blue Heron Way,Numi Park Water Dept,2364,70.14,Green Ridge Electric,1807,82.11,Wood Pellet,51.12,Satellite,100,Tuesday,Friday,No
+UTL0830,HH0830,146 Blue Heron Way,Numi Park Water Dept,10159,94.11,Green Ridge Electric,1081,72.46,Electric,288.01,Satellite,200,Monday,Thursday,No
+UTL0831,HH0831,162 Blue Heron Way,Numi Park Water Dept,8024,41.55,Green Ridge Electric,1674,177.66,Electric,244.76,VT Fiber,200,Tuesday,Monday,No
+UTL0832,HH0832,86 Blue Heron Way,Numi Park Water Dept,6314,106.75,Green Ridge Electric,426,215.71,Wood Pellet,131.11,VT Fiber,500,Friday,Friday,No
+UTL0833,HH0833,892 Blue Heron Way,Numi Park Water Dept,4543,119.52,Green Ridge Electric,2122,62.38,Electric,214.25,Satellite,0,Thursday,Wednesday,No
+UTL0834,HH0834,984 Blue Heron Way,Numi Park Water Dept,9381,38.81,Green Ridge Electric,1229,206.42,Wood Pellet,159.66,None,0,Wednesday,Wednesday,No
+UTL0835,HH0835,838 Blue Heron Way,Numi Park Water Dept,8489,85.24,Green Ridge Electric,1862,235.59,Electric,159.92,Spectrum,500,Friday,Monday,Yes
+UTL0836,HH0836,724 Blue Heron Way,Numi Park Water Dept,6204,75.1,Green Ridge Electric,692,160.07,Electric,310.37,Spectrum,0,Monday,Monday,Yes
+UTL0837,HH0837,114 Blue Heron Way,Numi Park Water Dept,6063,95.86,Green Ridge Electric,809,109.93,Natural Gas,233.55,None,1000,Monday,Monday,Yes
+UTL0838,HH0838,220 Blue Heron Way,Numi Park Water Dept,7912,41.14,Green Ridge Electric,1889,127.41,Oil,83.85,VT Fiber,1000,Friday,Tuesday,No
+UTL0839,HH0839,496 Blue Heron Way,Numi Park Water Dept,6444,38.7,Green Ridge Electric,629,139.37,Propane,166.32,VT Fiber,25,Thursday,Friday,Yes
+UTL0840,HH0840,516 Blue Heron Way,Numi Park Water Dept,7287,28.25,Green Ridge Electric,984,265.63,Natural Gas,224.38,Satellite,0,Tuesday,Monday,Yes
+UTL0841,HH0841,202 Blue Heron Way,Numi Park Water Dept,9461,55.35,Green Ridge Electric,1106,240.23,Oil,263.9,Satellite,200,Monday,Wednesday,No
+UTL0842,HH0842,44 Blue Heron Way,Numi Park Water Dept,2054,39.89,Green Ridge Electric,1621,212.39,Propane,248.76,Satellite,0,Thursday,Monday,No
+UTL0843,HH0843,286 Numi Park Boulevard,Numi Park Water Dept,11060,39.53,Green Ridge Electric,1943,208.27,Oil,236.96,VT Fiber,500,Wednesday,Friday,No
+UTL0844,HH0844,118 Numi Park Boulevard,Numi Park Water Dept,4838,60.41,Green Ridge Electric,1914,63.25,Electric,185.48,VT Fiber,1000,Monday,Thursday,No
+UTL0845,HH0845,370 Numi Park Boulevard,Numi Park Water Dept,11943,36.79,Green Ridge Electric,2153,164.24,Natural Gas,130.3,Spectrum,500,Friday,Monday,No
+UTL0846,HH0846,82 Numi Park Boulevard,Numi Park Water Dept,11888,106.82,Green Ridge Electric,879,269.77,Propane,83.44,Satellite,500,Tuesday,Monday,No
+UTL0847,HH0847,526 Numi Park Boulevard,Numi Park Water Dept,3142,41.84,Green Ridge Electric,2175,103.15,Oil,119.47,Spectrum,100,Wednesday,Friday,No
+UTL0848,HH0848,128 Numi Park Boulevard,Numi Park Water Dept,7116,84.89,Green Ridge Electric,1290,132.55,Propane,55.1,Spectrum,500,Tuesday,Monday,Yes
+UTL0849,HH0849,194 Numi Park Boulevard,Numi Park Water Dept,8726,38.65,Green Ridge Electric,1380,237.56,Wood Pellet,184.3,None,1000,Friday,Wednesday,No
+UTL0850,HH0850,252 Numi Park Boulevard,Numi Park Water Dept,7858,28.86,Green Ridge Electric,984,244.05,Wood Pellet,116.2,None,500,Thursday,Tuesday,No
+UTL0851,HH0851,326 Numi Park Boulevard,Numi Park Water Dept,3895,82.4,Green Ridge Electric,712,150.78,Natural Gas,271.71,Satellite,0,Wednesday,Friday,No
+UTL0852,HH0852,502 Numi Park Boulevard,Numi Park Water Dept,11723,33.65,Green Ridge Electric,1298,136.64,Oil,243.05,Satellite,100,Thursday,Tuesday,No
+UTL0853,HH0853,522 Numi Park Boulevard,Numi Park Water Dept,4163,64.77,Green Ridge Electric,1482,232.51,Propane,135.59,None,1000,Wednesday,Wednesday,No
+UTL0854,HH0854,436 Numi Park Boulevard,Numi Park Water Dept,11656,29.51,Green Ridge Electric,405,267.91,Propane,149.76,VT Fiber,100,Monday,Friday,No
+UTL0855,HH0855,824 Numi Park Boulevard,Numi Park Water Dept,5636,80.48,Green Ridge Electric,505,258.41,Electric,61.37,None,100,Friday,Friday,Yes
+UTL0856,HH0856,700 Numi Park Boulevard,Numi Park Water Dept,4848,52.7,Green Ridge Electric,1786,172.08,Natural Gas,283.27,Satellite,0,Thursday,Wednesday,No
+UTL0857,HH0857,424 Numi Park Boulevard,Numi Park Water Dept,6067,70.82,Green Ridge Electric,1154,146.43,Wood Pellet,153.42,VT Fiber,200,Friday,Friday,Yes
+UTL0858,HH0858,738 Numi Park Boulevard,Numi Park Water Dept,11053,54.09,Green Ridge Electric,1379,86.95,Oil,84.57,Spectrum,200,Friday,Friday,No
+UTL0859,HH0859,568 Numi Park Boulevard,Numi Park Water Dept,4150,79.0,Green Ridge Electric,726,248.74,Electric,75.49,Spectrum,0,Thursday,Friday,No
+UTL0860,HH0860,444 Numi Park Boulevard,Numi Park Water Dept,5959,29.26,Green Ridge Electric,1926,238.91,Wood Pellet,157.94,Spectrum,25,Tuesday,Monday,No
+UTL0861,HH0861,770 Numi Park Boulevard,Numi Park Water Dept,7216,64.57,Green Ridge Electric,1960,173.8,Electric,272.36,Spectrum,1000,Tuesday,Friday,No
+UTL0862,HH0862,564 Numi Park Boulevard,Numi Park Water Dept,8429,73.95,Green Ridge Electric,1906,140.4,Electric,154.05,Satellite,200,Tuesday,Thursday,No
+UTL0863,HH0863,160 Numi Park Boulevard,Numi Park Water Dept,5454,98.0,Green Ridge Electric,1588,128.68,Electric,232.16,Satellite,200,Tuesday,Thursday,No
+UTL0864,HH0864,144 Numi Park Boulevard,Numi Park Water Dept,11331,42.73,Green Ridge Electric,2030,237.63,Natural Gas,228.81,Spectrum,1000,Wednesday,Thursday,Yes
+UTL0865,HH0865,174 Numi Park Boulevard,Numi Park Water Dept,11326,53.5,Green Ridge Electric,1014,227.95,Propane,258.48,Satellite,25,Friday,Tuesday,No
+UTL0866,HH0866,76 Numi Park Boulevard,Numi Park Water Dept,4693,31.96,Green Ridge Electric,419,103.38,Electric,118.59,None,0,Friday,Tuesday,No
+UTL0867,HH0867,98 Numi Park Boulevard,Numi Park Water Dept,6075,107.56,Green Ridge Electric,1598,84.79,Oil,160.31,Spectrum,1000,Wednesday,Tuesday,Yes
+UTL0868,HH0868,836 Numi Park Boulevard,Numi Park Water Dept,10501,115.34,Green Ridge Electric,1183,107.7,Propane,100.74,VT Fiber,0,Wednesday,Thursday,No
+UTL0869,HH0869,606 Numi Park Boulevard,Numi Park Water Dept,7995,38.25,Green Ridge Electric,1265,246.9,Propane,207.71,VT Fiber,25,Wednesday,Monday,No
+UTL0870,HH0870,934 Numi Park Boulevard,Numi Park Water Dept,4277,49.54,Green Ridge Electric,1736,153.21,Propane,79.41,VT Fiber,200,Monday,Thursday,Yes
+UTL0871,HH0871,502 Numi Park Boulevard,Numi Park Water Dept,11087,111.73,Green Ridge Electric,1770,91.61,Wood Pellet,287.08,Satellite,0,Monday,Wednesday,No
+UTL0872,HH0872,724 Numi Park Boulevard,Numi Park Water Dept,4965,45.16,Green Ridge Electric,2177,251.97,Propane,226.1,Satellite,100,Wednesday,Tuesday,No
+UTL0873,HH0873,860 Numi Park Boulevard,Numi Park Water Dept,3094,56.61,Green Ridge Electric,1856,178.11,Natural Gas,148.86,VT Fiber,0,Tuesday,Thursday,No
+UTL0874,HH0874,460 Numi Park Boulevard,Numi Park Water Dept,8896,25.51,Green Ridge Electric,621,258.46,Propane,198.01,Satellite,0,Wednesday,Friday,Yes
+UTL0875,HH0875,302 Numi Park Boulevard,Numi Park Water Dept,8803,79.06,Green Ridge Electric,528,156.38,Oil,82.46,VT Fiber,100,Tuesday,Thursday,No
+UTL0876,HH0876,534 Numi Park Boulevard,Numi Park Water Dept,5521,36.8,Green Ridge Electric,1786,201.58,Electric,55.38,Spectrum,0,Monday,Friday,No
+UTL0877,HH0877,262 Numi Park Boulevard,Numi Park Water Dept,5698,54.72,Green Ridge Electric,2104,106.1,Propane,191.38,None,100,Thursday,Thursday,Yes
+UTL0878,HH0878,946 Numi Park Boulevard,Numi Park Water Dept,9123,31.81,Green Ridge Electric,737,77.03,Electric,254.05,None,25,Friday,Tuesday,No
+UTL0879,HH0879,364 Numi Park Boulevard,Numi Park Water Dept,10031,27.93,Green Ridge Electric,1823,209.03,Wood Pellet,269.96,VT Fiber,200,Wednesday,Wednesday,No
+UTL0880,HH0880,908 Numi Park Boulevard,Numi Park Water Dept,2793,60.79,Green Ridge Electric,438,124.69,Propane,117.41,None,100,Wednesday,Wednesday,No
+UTL0881,HH0881,486 Numi Park Boulevard,Numi Park Water Dept,9915,63.05,Green Ridge Electric,413,236.84,Electric,288.48,Spectrum,500,Wednesday,Monday,Yes
+UTL0882,HH0882,290 Numi Park Boulevard,Numi Park Water Dept,9584,90.33,Green Ridge Electric,765,261.85,Propane,99.49,None,1000,Tuesday,Thursday,No
+UTL0883,HH0883,418 Numi Park Boulevard,Numi Park Water Dept,3967,100.57,Green Ridge Electric,1136,152.07,Natural Gas,157.32,VT Fiber,0,Friday,Tuesday,No
+UTL0884,HH0884,92 Numi Park Boulevard,Numi Park Water Dept,2527,60.75,Green Ridge Electric,2084,62.21,Wood Pellet,122.48,Satellite,200,Thursday,Friday,No
+UTL0885,HH0885,370 Numi Park Boulevard,Numi Park Water Dept,4080,72.12,Green Ridge Electric,675,211.46,Wood Pellet,73.33,Satellite,100,Wednesday,Friday,Yes
+UTL0886,HH0886,728 Numi Park Boulevard,Numi Park Water Dept,4550,61.43,Green Ridge Electric,582,152.3,Natural Gas,211.53,Spectrum,200,Monday,Monday,No
+UTL0887,HH0887,544 Numi Park Boulevard,Numi Park Water Dept,7273,67.21,Green Ridge Electric,1572,170.44,Oil,280.67,Spectrum,200,Wednesday,Friday,No
+UTL0888,HH0888,216 Numi Park Boulevard,Numi Park Water Dept,7859,43.75,Green Ridge Electric,793,198.62,Electric,281.96,Satellite,500,Wednesday,Tuesday,No
+UTL0889,HH0889,870 Numi Park Boulevard,Numi Park Water Dept,6763,41.3,Green Ridge Electric,419,151.18,Natural Gas,158.41,VT Fiber,500,Thursday,Friday,No
+UTL0890,HH0890,314 Town Center Drive,Numi Park Water Dept,6755,48.51,Green Ridge Electric,1080,265.53,Wood Pellet,106.09,None,100,Tuesday,Thursday,No
+UTL0891,HH0891,896 Town Center Drive,Numi Park Water Dept,8619,94.37,Green Ridge Electric,2163,122.37,Natural Gas,296.01,None,0,Tuesday,Thursday,No
+UTL0892,HH0892,954 Town Center Drive,Numi Park Water Dept,11254,33.03,Green Ridge Electric,1418,258.05,Oil,190.83,Spectrum,100,Monday,Wednesday,No
+UTL0893,HH0893,832 Town Center Drive,Numi Park Water Dept,6415,63.47,Green Ridge Electric,1097,225.5,Propane,113.07,VT Fiber,500,Thursday,Friday,Yes
+UTL0894,HH0894,450 Town Center Drive,Numi Park Water Dept,6546,38.29,Green Ridge Electric,411,157.61,Wood Pellet,190.47,Spectrum,1000,Thursday,Monday,No
+UTL0895,HH0895,62 Town Center Drive,Numi Park Water Dept,6297,113.84,Green Ridge Electric,1843,217.24,Wood Pellet,98.23,None,500,Tuesday,Monday,Yes
+UTL0896,HH0896,392 Town Center Drive,Numi Park Water Dept,8282,87.4,Green Ridge Electric,1726,167.71,Electric,97.22,None,1000,Monday,Monday,No
+UTL0897,HH0897,142 Town Center Drive,Numi Park Water Dept,11617,48.64,Green Ridge Electric,707,98.32,Propane,142.37,Satellite,0,Thursday,Tuesday,No
+UTL0898,HH0898,374 Town Center Drive,Numi Park Water Dept,6316,106.4,Green Ridge Electric,526,139.46,Electric,166.82,Satellite,0,Tuesday,Thursday,No
+UTL0899,HH0899,984 Town Center Drive,Numi Park Water Dept,6990,72.32,Green Ridge Electric,1746,265.41,Propane,201.14,VT Fiber,200,Friday,Monday,No
+UTL0900,HH0900,798 Town Center Drive,Numi Park Water Dept,4397,72.6,Green Ridge Electric,534,222.85,Propane,299.85,None,0,Friday,Thursday,No
+UTL0901,HH0901,198 Town Center Drive,Numi Park Water Dept,5012,53.8,Green Ridge Electric,467,71.9,Wood Pellet,54.91,None,100,Friday,Friday,No
+UTL0902,HH0902,552 Town Center Drive,Numi Park Water Dept,6631,72.26,Green Ridge Electric,1874,102.86,Wood Pellet,187.31,Spectrum,200,Wednesday,Wednesday,Yes
+UTL0903,HH0903,650 Town Center Drive,Numi Park Water Dept,8886,118.24,Green Ridge Electric,1743,272.51,Propane,269.11,Spectrum,100,Tuesday,Friday,No
+UTL0904,HH0904,172 Town Center Drive,Numi Park Water Dept,10112,73.47,Green Ridge Electric,1959,242.85,Electric,177.06,VT Fiber,200,Monday,Tuesday,Yes
+UTL0905,HH0905,566 Town Center Drive,Numi Park Water Dept,8694,67.41,Green Ridge Electric,1907,111.98,Natural Gas,82.44,None,25,Friday,Monday,No
+UTL0906,HH0906,972 Town Center Drive,Numi Park Water Dept,9540,44.88,Green Ridge Electric,822,63.27,Oil,242.67,None,100,Thursday,Tuesday,Yes
+UTL0907,HH0907,590 Town Center Drive,Numi Park Water Dept,11891,36.58,Green Ridge Electric,947,196.55,Wood Pellet,313.31,None,200,Thursday,Tuesday,No
+UTL0908,HH0908,448 Mill Pond Road,Numi Park Water Dept,11133,80.22,Green Ridge Electric,2016,103.87,Natural Gas,85.81,Spectrum,500,Thursday,Tuesday,No
+UTL0909,HH0909,436 Mill Pond Road,Numi Park Water Dept,11283,89.21,Green Ridge Electric,2082,126.08,Oil,101.24,None,500,Wednesday,Wednesday,No
+UTL0910,HH0910,308 Mill Pond Road,Numi Park Water Dept,4199,60.51,Green Ridge Electric,2054,241.84,Wood Pellet,129.67,Satellite,500,Wednesday,Tuesday,No
+UTL0911,HH0911,228 Mill Pond Road,Numi Park Water Dept,8543,69.44,Green Ridge Electric,2191,278.82,Natural Gas,252.55,Satellite,25,Monday,Tuesday,No
+UTL0912,HH0912,40 Mill Pond Road,Numi Park Water Dept,2994,116.95,Green Ridge Electric,1093,62.36,Electric,317.76,VT Fiber,25,Friday,Wednesday,No
+UTL0913,HH0913,370 Mill Pond Road,Numi Park Water Dept,10592,79.83,Green Ridge Electric,1227,151.88,Propane,149.04,VT Fiber,200,Tuesday,Wednesday,No
+UTL0914,HH0914,700 Mill Pond Road,Numi Park Water Dept,5758,36.02,Green Ridge Electric,803,73.26,Propane,168.5,Spectrum,0,Thursday,Thursday,No
+UTL0915,HH0915,66 Mill Pond Road,Numi Park Water Dept,3226,60.33,Green Ridge Electric,1984,242.83,Natural Gas,128.38,Satellite,200,Wednesday,Monday,No
+UTL0916,HH0916,628 Mill Pond Road,Numi Park Water Dept,6839,33.58,Green Ridge Electric,965,158.18,Wood Pellet,265.19,Spectrum,0,Thursday,Monday,No
+UTL0917,HH0917,850 Mill Pond Road,Numi Park Water Dept,11554,116.11,Green Ridge Electric,655,224.21,Oil,223.98,Satellite,100,Monday,Friday,No
+UTL0918,HH0918,568 Mill Pond Road,Numi Park Water Dept,5929,102.01,Green Ridge Electric,1340,93.62,Electric,145.48,VT Fiber,200,Friday,Monday,No
+UTL0919,HH0919,670 Mill Pond Road,Numi Park Water Dept,6581,27.75,Green Ridge Electric,1450,99.66,Oil,219.62,Spectrum,500,Monday,Friday,No
+UTL0920,HH0920,588 Mill Pond Road,Numi Park Water Dept,6274,81.03,Green Ridge Electric,488,179.35,Electric,201.94,Satellite,200,Tuesday,Thursday,No
+UTL0921,HH0921,318 Mill Pond Road,Numi Park Water Dept,7701,25.44,Green Ridge Electric,2100,260.63,Electric,118.56,VT Fiber,0,Thursday,Friday,No
+UTL0922,HH0922,796 Mill Pond Road,Numi Park Water Dept,10513,27.75,Green Ridge Electric,1861,109.21,Oil,62.66,None,200,Wednesday,Monday,No
+UTL0923,HH0923,570 Mill Pond Road,Numi Park Water Dept,11954,89.81,Green Ridge Electric,1997,267.59,Electric,294.1,Spectrum,25,Thursday,Thursday,No
+UTL0924,HH0924,150 Mill Pond Road,Numi Park Water Dept,9990,41.99,Green Ridge Electric,2080,133.33,Wood Pellet,171.6,VT Fiber,200,Tuesday,Tuesday,No
+UTL0925,HH0925,960 Mill Pond Road,Numi Park Water Dept,10882,74.59,Green Ridge Electric,1450,187.57,Wood Pellet,54.3,None,200,Tuesday,Wednesday,No
+UTL0926,HH0926,236 Mill Pond Road,Numi Park Water Dept,8954,67.13,Green Ridge Electric,1298,63.6,Electric,59.97,VT Fiber,200,Monday,Wednesday,No
+UTL0927,HH0927,210 Mill Pond Road,Numi Park Water Dept,6894,55.62,Green Ridge Electric,1934,192.1,Wood Pellet,127.31,Satellite,1000,Monday,Tuesday,No
+UTL0928,HH0928,484 Mill Pond Road,Numi Park Water Dept,9461,47.76,Green Ridge Electric,612,207.89,Wood Pellet,290.05,VT Fiber,200,Wednesday,Tuesday,Yes
+UTL0929,HH0929,516 Mill Pond Road,Numi Park Water Dept,3405,55.28,Green Ridge Electric,1211,259.6,Electric,233.21,VT Fiber,200,Friday,Thursday,No
+UTL0930,HH0930,158 Mill Pond Road,Numi Park Water Dept,2896,116.07,Green Ridge Electric,624,225.68,Propane,293.0,VT Fiber,25,Monday,Monday,No
+UTL0931,HH0931,460 Mill Pond Road,Numi Park Water Dept,3904,78.39,Green Ridge Electric,2028,257.31,Electric,226.86,Spectrum,500,Tuesday,Thursday,No
+UTL0932,HH0932,750 Mill Pond Road,Numi Park Water Dept,3810,62.89,Green Ridge Electric,819,161.58,Natural Gas,280.13,Spectrum,200,Friday,Tuesday,Yes
+UTL0933,HH0933,422 Mill Pond Road,Numi Park Water Dept,9766,107.84,Green Ridge Electric,1166,207.57,Wood Pellet,194.29,None,1000,Tuesday,Monday,Yes
+UTL0934,HH0934,118 Mill Pond Road,Numi Park Water Dept,5640,109.05,Green Ridge Electric,1260,251.41,Propane,110.01,None,1000,Friday,Tuesday,No
+UTL0935,HH0935,330 Mill Pond Road,Numi Park Water Dept,9957,104.05,Green Ridge Electric,2077,261.69,Oil,49.52,Satellite,25,Wednesday,Wednesday,No
+UTL0936,HH0936,410 Mill Pond Road,Numi Park Water Dept,11427,53.15,Green Ridge Electric,2067,173.36,Oil,298.54,None,500,Friday,Thursday,Yes
+UTL0937,HH0937,340 Mill Pond Road,Numi Park Water Dept,6920,70.96,Green Ridge Electric,439,75.95,Natural Gas,233.48,Spectrum,25,Thursday,Thursday,No
+UTL0938,HH0938,244 Mill Pond Road,Numi Park Water Dept,7509,44.64,Green Ridge Electric,487,169.64,Natural Gas,235.25,Satellite,200,Wednesday,Monday,Yes
+UTL0939,HH0939,732 Mill Pond Road,Numi Park Water Dept,7072,115.31,Green Ridge Electric,1543,91.78,Wood Pellet,111.81,VT Fiber,1000,Friday,Monday,No
+UTL0940,HH0940,572 Mill Pond Road,Numi Park Water Dept,3089,33.04,Green Ridge Electric,1778,228.65,Wood Pellet,164.42,VT Fiber,200,Tuesday,Thursday,Yes
+UTL0941,HH0941,94 Mill Pond Road,Numi Park Water Dept,3541,115.51,Green Ridge Electric,1632,266.03,Wood Pellet,65.68,Satellite,200,Monday,Wednesday,No
+UTL0942,HH0942,908 Mill Pond Road,Numi Park Water Dept,6701,58.64,Green Ridge Electric,1815,190.43,Natural Gas,314.19,Spectrum,1000,Friday,Wednesday,Yes
+UTL0943,HH0943,720 Mill Pond Road,Numi Park Water Dept,5320,67.59,Green Ridge Electric,1230,155.49,Propane,68.48,Spectrum,200,Monday,Friday,Yes
+UTL0944,HH0944,576 Mill Pond Road,Numi Park Water Dept,7830,65.8,Green Ridge Electric,1862,87.96,Electric,192.42,VT Fiber,0,Tuesday,Friday,No
+UTL0945,HH0945,220 Mill Pond Road,Numi Park Water Dept,2581,105.41,Green Ridge Electric,1440,123.99,Propane,157.74,VT Fiber,0,Tuesday,Tuesday,No
+UTL0946,HH0946,548 Mill Pond Road,Numi Park Water Dept,10651,87.2,Green Ridge Electric,1906,117.94,Electric,133.65,VT Fiber,500,Tuesday,Tuesday,No
+UTL0947,HH0947,356 Mill Pond Road,Numi Park Water Dept,7921,102.35,Green Ridge Electric,2037,197.53,Electric,299.45,None,100,Friday,Tuesday,No
+UTL0948,HH0948,392 Mill Pond Road,Numi Park Water Dept,2135,55.71,Green Ridge Electric,1663,189.11,Oil,259.86,VT Fiber,0,Monday,Friday,No
+UTL0949,HH0949,872 Mill Pond Road,Numi Park Water Dept,4969,35.04,Green Ridge Electric,979,210.1,Natural Gas,97.51,None,500,Friday,Monday,Yes
+UTL0950,HH0950,180 Mill Pond Road,Numi Park Water Dept,7752,36.14,Green Ridge Electric,1788,234.99,Electric,109.23,Spectrum,25,Wednesday,Friday,No
+UTL0951,HH0951,996 Mill Pond Road,Numi Park Water Dept,10569,57.37,Green Ridge Electric,1008,225.59,Electric,297.82,Spectrum,500,Wednesday,Friday,No
+UTL0952,HH0952,322 Old Post Road,Numi Park Water Dept,3654,97.35,Green Ridge Electric,1882,193.23,Oil,162.44,VT Fiber,200,Monday,Thursday,No
+UTL0953,HH0953,216 Old Post Road,Numi Park Water Dept,11775,35.95,Green Ridge Electric,435,178.86,Oil,244.18,Spectrum,500,Wednesday,Tuesday,No
+UTL0954,HH0954,424 Old Post Road,Numi Park Water Dept,9405,91.38,Green Ridge Electric,1631,108.44,Propane,141.47,None,200,Thursday,Thursday,No
+UTL0955,HH0955,174 Old Post Road,Numi Park Water Dept,8934,34.73,Green Ridge Electric,1249,205.82,Wood Pellet,157.48,Satellite,1000,Friday,Monday,No
+UTL0956,HH0956,620 Old Post Road,Numi Park Water Dept,10125,106.76,Green Ridge Electric,880,202.17,Oil,89.98,None,1000,Thursday,Monday,No
+UTL0957,HH0957,632 Old Post Road,Numi Park Water Dept,10348,38.43,Green Ridge Electric,2029,204.72,Natural Gas,275.05,None,500,Thursday,Friday,No
+UTL0958,HH0958,708 Old Post Road,Numi Park Water Dept,10084,98.3,Green Ridge Electric,728,66.01,Propane,43.76,VT Fiber,500,Monday,Friday,No
+UTL0959,HH0959,882 Old Post Road,Numi Park Water Dept,10907,26.74,Green Ridge Electric,1498,237.36,Natural Gas,67.32,VT Fiber,100,Wednesday,Monday,No
+UTL0960,HH0960,700 Old Post Road,Numi Park Water Dept,3228,81.15,Green Ridge Electric,821,66.46,Oil,212.67,Spectrum,500,Tuesday,Tuesday,No
+UTL0961,HH0961,786 Old Post Road,Numi Park Water Dept,10780,55.6,Green Ridge Electric,1163,255.37,Wood Pellet,96.23,None,500,Wednesday,Thursday,No
+UTL0962,HH0962,374 Old Post Road,Numi Park Water Dept,9774,114.54,Green Ridge Electric,1202,273.07,Wood Pellet,132.73,VT Fiber,25,Friday,Thursday,No
+UTL0963,HH0963,518 Old Post Road,Numi Park Water Dept,3480,28.75,Green Ridge Electric,2065,62.07,Electric,50.31,None,0,Monday,Tuesday,No
+UTL0964,HH0964,228 Old Post Road,Numi Park Water Dept,11774,53.71,Green Ridge Electric,544,187.31,Oil,199.27,None,1000,Monday,Friday,No
+UTL0965,HH0965,110 Old Post Road,Numi Park Water Dept,5582,74.03,Green Ridge Electric,1045,103.3,Wood Pellet,145.2,Spectrum,25,Friday,Friday,No
+UTL0966,HH0966,280 Old Post Road,Numi Park Water Dept,2068,105.16,Green Ridge Electric,806,71.45,Electric,40.3,VT Fiber,25,Wednesday,Tuesday,No
+UTL0967,HH0967,442 Old Post Road,Numi Park Water Dept,9183,27.21,Green Ridge Electric,1053,112.79,Electric,232.01,Satellite,100,Friday,Tuesday,No
+UTL0968,HH0968,420 Old Post Road,Numi Park Water Dept,2539,81.56,Green Ridge Electric,1805,226.52,Electric,181.13,None,25,Wednesday,Wednesday,No
+UTL0969,HH0969,978 Old Post Road,Numi Park Water Dept,4258,114.58,Green Ridge Electric,1559,126.54,Oil,278.74,Spectrum,100,Wednesday,Friday,No
+UTL0970,HH0970,986 Old Post Road,Numi Park Water Dept,7083,48.55,Green Ridge Electric,2050,181.78,Natural Gas,153.04,VT Fiber,500,Tuesday,Monday,No
+UTL0971,HH0971,458 Old Post Road,Numi Park Water Dept,9721,61.29,Green Ridge Electric,1745,203.59,Natural Gas,98.91,Spectrum,25,Thursday,Monday,No
+UTL0972,HH0972,966 Old Post Road,Numi Park Water Dept,8014,119.43,Green Ridge Electric,634,232.1,Natural Gas,281.8,Spectrum,100,Monday,Friday,No
+UTL0973,HH0973,156 Old Post Road,Numi Park Water Dept,6437,82.05,Green Ridge Electric,2184,230.73,Oil,262.83,None,1000,Friday,Friday,No
+UTL0974,HH0974,430 Old Post Road,Numi Park Water Dept,4375,50.88,Green Ridge Electric,1923,225.0,Natural Gas,96.46,Spectrum,500,Tuesday,Wednesday,No
+UTL0975,HH0975,928 Old Post Road,Numi Park Water Dept,2742,52.97,Green Ridge Electric,402,173.6,Electric,64.51,VT Fiber,1000,Wednesday,Monday,Yes
+UTL0976,HH0976,514 Old Post Road,Numi Park Water Dept,8243,66.12,Green Ridge Electric,1930,74.7,Propane,282.22,VT Fiber,1000,Thursday,Wednesday,No
+UTL0977,HH0977,662 Old Post Road,Numi Park Water Dept,10140,100.91,Green Ridge Electric,723,247.31,Propane,298.51,VT Fiber,25,Wednesday,Tuesday,No
+UTL0978,HH0978,200 Old Post Road,Numi Park Water Dept,6566,55.83,Green Ridge Electric,1709,68.55,Electric,76.6,Spectrum,25,Friday,Thursday,No
+UTL0979,HH0979,976 Old Post Road,Numi Park Water Dept,5525,97.9,Green Ridge Electric,1216,117.2,Propane,78.18,None,1000,Monday,Wednesday,No
+UTL0980,HH0980,970 Old Post Road,Numi Park Water Dept,11001,82.1,Green Ridge Electric,1099,225.15,Oil,167.93,VT Fiber,200,Wednesday,Thursday,No
+UTL0981,HH0981,238 Old Post Road,Numi Park Water Dept,5804,54.12,Green Ridge Electric,837,108.54,Natural Gas,68.74,VT Fiber,1000,Friday,Wednesday,Yes
+UTL0982,HH0982,274 Old Post Road,Numi Park Water Dept,4279,73.75,Green Ridge Electric,1723,184.23,Natural Gas,297.1,Satellite,100,Wednesday,Tuesday,Yes
+UTL0983,HH0983,570 Old Post Road,Numi Park Water Dept,7051,59.66,Green Ridge Electric,1458,259.62,Electric,148.55,VT Fiber,0,Thursday,Monday,No
+UTL0984,HH0984,132 Old Post Road,Numi Park Water Dept,9542,85.5,Green Ridge Electric,782,108.69,Wood Pellet,150.7,VT Fiber,200,Monday,Tuesday,No
+UTL0985,HH0985,934 Old Post Road,Numi Park Water Dept,7340,53.7,Green Ridge Electric,1316,77.4,Wood Pellet,319.69,Spectrum,0,Thursday,Tuesday,Yes
+UTL0986,HH0986,474 Old Post Road,Numi Park Water Dept,7425,97.88,Green Ridge Electric,862,88.54,Electric,125.4,VT Fiber,0,Friday,Friday,No
+UTL0987,HH0987,802 Old Post Road,Numi Park Water Dept,4808,32.92,Green Ridge Electric,2187,68.25,Propane,313.75,VT Fiber,25,Monday,Friday,Yes
+UTL0988,HH0988,166 Old Post Road,Numi Park Water Dept,3078,78.94,Green Ridge Electric,850,250.63,Wood Pellet,160.39,Satellite,100,Monday,Thursday,No

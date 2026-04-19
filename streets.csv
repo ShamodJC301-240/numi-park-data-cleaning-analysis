@@ -1,0 +1,29 @@
+street_id,name,type,neighborhood,length_miles,speed_limit_mph,lanes,has_sidewalk,has_bike_lane,paved,last_paved,streetlights
+ST01,Maple Avenue,Avenue,Millpond District,0.33,15,1,Yes,No,Partial,2012,No
+ST02,Cedar Street,Street,Millpond District,2.15,35,2,No,No,Partial,2022,Yes
+ST03,Lakeview Drive,Drive,Pine Ridge,1.76,35,2,No,No,Yes,2007,Yes
+ST04,Pine Ridge Road,Road,Old Town,2.2,15,4,No,Yes,Yes,2016,No
+ST05,Birchwood Lane,Lane,Valley Commons,1.86,25,2,No,No,Partial,2013,No
+ST06,Summit Court,Court,The Summit,1.24,25,2,Yes,No,Yes,2012,Yes
+ST07,Valley Road,Road,Valley Commons,1.47,35,2,Yes,No,Yes,2012,No
+ST08,Elm Street,Street,Birchwood Estates,2.38,35,2,Yes,No,Yes,2019,Yes
+ST09,Orchard Way,Way,Valley Commons,1.3,25,1,No,Yes,Partial,2010,No
+ST10,River Bend Road,Road,Pine Ridge,2.66,25,4,No,Yes,Yes,2005,Yes
+ST11,Hilltop Circle,Circle,Meadowbrook,2.49,35,2,Yes,No,Yes,2019,Yes
+ST12,Meadow Lane,Lane,Meadowbrook,0.37,25,2,Yes,No,Partial,2006,Yes
+ST13,Forest Path,Street,Valley Commons,1.88,35,1,No,No,Yes,2007,Yes
+ST14,Cobblestone Way,Way,Birchwood Estates,0.6,35,1,No,No,Partial,2010,Yes
+ST15,Willow Creek Drive,Drive,Birchwood Estates,1.56,25,2,Yes,No,Partial,2023,No
+ST16,Sunrise Blvd,Boulevard,Pine Ridge,2.26,25,1,Yes,No,Partial,2017,No
+ST17,Autumn Ridge Road,Road,Birchwood Estates,0.83,35,2,Yes,No,Partial,2007,Yes
+ST18,Ironwood Street,Street,Lakeside,1.15,45,4,No,No,Yes,2015,Yes
+ST19,Clover Field Lane,Lane,The Summit,1.11,25,2,Yes,No,Yes,2020,Yes
+ST20,Misty Hollow,Street,Pine Ridge,2.41,25,1,Yes,Yes,Yes,2013,Yes
+ST21,Harbor View Road,Road,The Summit,0.78,35,2,No,No,Partial,2019,No
+ST22,Stonegate Drive,Drive,Lakeside,1.26,25,2,Yes,Yes,Yes,2015,Yes
+ST23,Fernwood Circle,Circle,Valley Commons,1.26,25,1,No,No,Yes,2007,Yes
+ST24,Blue Heron Way,Way,Meadowbrook,1.63,35,2,Yes,Yes,Yes,2008,Yes
+ST25,Numi Park Boulevard,Boulevard,Valley Commons,2.69,25,2,Yes,Yes,Partial,2017,Yes
+ST26,Town Center Drive,Drive,Meadowbrook,0.47,25,1,Yes,No,Yes,2017,Yes
+ST27,Mill Pond Road,Road,Pine Ridge,1.04,25,4,Yes,No,Yes,2017,Yes
+ST28,Old Post Road,Road,Lakeside,2.37,35,2,Yes,No,Yes,2009,Yes

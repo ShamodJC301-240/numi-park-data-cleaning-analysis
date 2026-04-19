@@ -1,0 +1,989 @@
+household_id,address,street,neighborhood,town,state,zip_code,housing_type,bedrooms,year_built,monthly_rent_or_mortgage,owns_or_rents
+HH0001,614 Maple Avenue,Maple Avenue,Pine Ridge,Numi Park,VT,05742,Single Family,2,1943,1120.0,Owns
+HH0002,394 Maple Avenue,Maple Avenue,Lakeside,Numi Park,VT,05742,Single Family,5,2005,1279.0,Owns
+HH0003,808 Maple Avenue,Maple Avenue,The Summit,Numi Park,VT,05742,Duplex,4,1934,1165.0,Owns
+HH0004,348 Maple Avenue,Maple Avenue,Lakeside,Numi Park,VT,05742,Duplex,5,1902,1926.0,Rents
+HH0005,572 Maple Avenue,Maple Avenue,Old Town,Numi Park,VT,05742,Single Family,4,1932,1670.0,Owns
+HH0006,922 Maple Avenue,Maple Avenue,Valley Commons,Numi Park,VT,05742,Single Family,5,1998,3144.0,Owns
+HH0007,976 Maple Avenue,Maple Avenue,Pine Ridge,Numi Park,VT,05742,Single Family,4,1925,3065.0,Owns
+HH0008,24 Maple Avenue,Maple Avenue,Pine Ridge,Numi Park,VT,05742,Single Family,4,1987,995.0,Rents
+HH0009,148 Maple Avenue,Maple Avenue,Birchwood Estates,Numi Park,VT,05742,Apartment,5,1881,1715.0,Owns
+HH0010,206 Maple Avenue,Maple Avenue,Old Town,Numi Park,VT,05742,Apartment,2,1993,1418.0,Rents
+HH0011,130 Maple Avenue,Maple Avenue,The Summit,Numi Park,VT,05742,Duplex,4,1894,1114.0,Owns
+HH0012,420 Maple Avenue,Maple Avenue,Lakeside,Numi Park,VT,05742,Apartment,1,1910,1145.0,Owns
+HH0013,420 Maple Avenue,Maple Avenue,Pine Ridge,Numi Park,VT,05742,Mobile Home,2,1961,2649.0,Owns
+HH0014,122 Maple Avenue,Maple Avenue,The Summit,Numi Park,VT,05742,Duplex,2,1898,2003.0,Owns
+HH0015,50 Maple Avenue,Maple Avenue,The Summit,Numi Park,VT,05742,Apartment,2,1976,1758.0,Rents
+HH0016,834 Maple Avenue,Maple Avenue,The Summit,Numi Park,VT,05742,Single Family,5,1903,1235.0,Owns
+HH0017,740 Maple Avenue,Maple Avenue,Meadowbrook,Numi Park,VT,05742,Condo,4,1938,1547.0,Owns
+HH0018,320 Maple Avenue,Maple Avenue,Lakeside,Numi Park,VT,05742,Apartment,3,1935,2634.0,Owns
+HH0019,450 Maple Avenue,Maple Avenue,Lakeside,Numi Park,VT,05742,Single Family,4,1987,3113.0,Owns
+HH0020,302 Maple Avenue,Maple Avenue,The Summit,Numi Park,VT,05742,Single Family,4,2016,1105.0,Owns
+HH0021,298 Maple Avenue,Maple Avenue,Meadowbrook,Numi Park,VT,05742,Single Family,5,1920,1477.0,Rents
+HH0022,346 Maple Avenue,Maple Avenue,Valley Commons,Numi Park,VT,05742,Single Family,3,1881,2401.0,Owns
+HH0023,198 Maple Avenue,Maple Avenue,Pine Ridge,Numi Park,VT,05742,Condo,3,1986,2583.0,Owns
+HH0024,884 Maple Avenue,Maple Avenue,The Summit,Numi Park,VT,05742,Single Family,4,1880,1070.0,Owns
+HH0025,318 Maple Avenue,Maple Avenue,Pine Ridge,Numi Park,VT,05742,Single Family,5,1993,3039.0,Owns
+HH0026,758 Maple Avenue,Maple Avenue,Meadowbrook,Numi Park,VT,05742,Apartment,4,2015,2302.0,Owns
+HH0027,22 Maple Avenue,Maple Avenue,Lakeside,Numi Park,VT,05742,Single Family,3,1899,2193.0,Owns
+HH0028,380 Maple Avenue,Maple Avenue,Birchwood Estates,Numi Park,VT,05742,Single Family,2,1905,3180.0,Rents
+HH0029,178 Maple Avenue,Maple Avenue,Birchwood Estates,Numi Park,VT,05742,Single Family,4,1964,1108.0,Owns
+HH0030,890 Maple Avenue,Maple Avenue,Meadowbrook,Numi Park,VT,05742,Condo,4,1925,1664.0,Owns
+HH0031,588 Maple Avenue,Maple Avenue,Meadowbrook,Numi Park,VT,05742,Single Family,2,2002,2175.0,Rents
+HH0032,78 Maple Avenue,Maple Avenue,Valley Commons,Numi Park,VT,05742,Apartment,4,2013,837.0,Owns
+HH0033,74 Maple Avenue,Maple Avenue,The Summit,Numi Park,VT,05742,Duplex,1,2016,1461.0,Owns
+HH0034,424 Maple Avenue,Maple Avenue,Birchwood Estates,Numi Park,VT,05742,Apartment,2,1914,2212.0,Owns
+HH0035,50 Maple Avenue,Maple Avenue,The Summit,Numi Park,VT,05742,Single Family,5,1938,2133.0,Owns
+HH0036,450 Maple Avenue,Maple Avenue,Old Town,Numi Park,VT,05742,Single Family,4,1938,2733.0,Owns
+HH0037,280 Maple Avenue,Maple Avenue,Birchwood Estates,Numi Park,VT,05742,Single Family,3,1898,2143.0,Owns
+HH0038,178 Maple Avenue,Maple Avenue,The Summit,Numi Park,VT,05742,Duplex,5,1900,2584.0,Owns
+HH0039,846 Maple Avenue,Maple Avenue,Pine Ridge,Numi Park,VT,05742,Apartment,2,2019,1008.0,Rents
+HH0040,892 Maple Avenue,Maple Avenue,Valley Commons,Numi Park,VT,05742,Single Family,5,1921,1616.0,Owns
+HH0041,830 Maple Avenue,Maple Avenue,Meadowbrook,Numi Park,VT,05742,Condo,2,1958,1231.0,Owns
+HH0042,660 Maple Avenue,Maple Avenue,Old Town,Numi Park,VT,05742,Single Family,2,1976,3000.0,Owns
+HH0043,242 Maple Avenue,Maple Avenue,Millpond District,Numi Park,VT,05742,Duplex,5,1900,2903.0,Owns
+HH0044,384 Cedar Street,Cedar Street,Birchwood Estates,Numi Park,VT,05742,Duplex,3,1891,2202.0,Owns
+HH0045,164 Cedar Street,Cedar Street,Pine Ridge,Numi Park,VT,05742,Single Family,1,1953,2743.0,Owns
+HH0046,506 Cedar Street,Cedar Street,Meadowbrook,Numi Park,VT,05742,Single Family,1,1890,1649.0,Owns
+HH0047,680 Cedar Street,Cedar Street,The Summit,Numi Park,VT,05742,Duplex,1,1976,2753.0,Owns
+HH0048,712 Cedar Street,Cedar Street,Old Town,Numi Park,VT,05742,Apartment,3,1982,1806.0,Owns
+HH0049,418 Cedar Street,Cedar Street,Old Town,Numi Park,VT,05742,Single Family,2,1941,2355.0,Owns
+HH0050,98 Cedar Street,Cedar Street,Meadowbrook,Numi Park,VT,05742,Duplex,1,1887,2810.0,Owns
+HH0051,186 Cedar Street,Cedar Street,Birchwood Estates,Numi Park,VT,05742,Condo,1,1945,1240.0,Rents
+HH0052,956 Cedar Street,Cedar Street,Old Town,Numi Park,VT,05742,Single Family,5,1981,3049.0,Rents
+HH0053,604 Cedar Street,Cedar Street,Valley Commons,Numi Park,VT,05742,Single Family,3,1991,1117.0,Owns
+HH0054,164 Cedar Street,Cedar Street,Valley Commons,Numi Park,VT,05742,Single Family,5,2004,1300.0,Owns
+HH0055,208 Cedar Street,Cedar Street,Pine Ridge,Numi Park,VT,05742,Single Family,2,2001,2572.0,Owns
+HH0056,704 Cedar Street,Cedar Street,Birchwood Estates,Numi Park,VT,05742,Single Family,2,2012,2413.0,Owns
+HH0057,538 Cedar Street,Cedar Street,Valley Commons,Numi Park,VT,05742,Single Family,4,1981,2058.0,Owns
+HH0058,332 Cedar Street,Cedar Street,The Summit,Numi Park,VT,05742,Single Family,4,1928,1033.0,Owns
+HH0059,448 Cedar Street,Cedar Street,Old Town,Numi Park,VT,05742,Condo,3,1928,3021.0,Owns
+HH0060,922 Cedar Street,Cedar Street,Birchwood Estates,Numi Park,VT,05742,Single Family,1,2015,1509.0,Owns
+HH0061,354 Cedar Street,Cedar Street,Meadowbrook,Numi Park,VT,05742,Single Family,2,1958,2074.0,Owns
+HH0062,968 Cedar Street,Cedar Street,Old Town,Numi Park,VT,05742,Single Family,3,1939,1139.0,Owns
+HH0063,390 Cedar Street,Cedar Street,Old Town,Numi Park,VT,05742,Duplex,3,1961,2936.0,Owns
+HH0064,800 Cedar Street,Cedar Street,Lakeside,Numi Park,VT,05742,Apartment,1,1887,1222.0,Owns
+HH0065,264 Cedar Street,Cedar Street,Lakeside,Numi Park,VT,05742,Single Family,1,1991,1074.0,Rents
+HH0066,866 Cedar Street,Cedar Street,The Summit,Numi Park,VT,05742,Single Family,4,1988,2140.0,Rents
+HH0067,928 Cedar Street,Cedar Street,Birchwood Estates,Numi Park,VT,05742,Duplex,3,1968,2740.0,Owns
+HH0068,66 Cedar Street,Cedar Street,Old Town,Numi Park,VT,05742,Apartment,2,1948,1583.0,Owns
+HH0069,316 Cedar Street,Cedar Street,Valley Commons,Numi Park,VT,05742,Single Family,2,1993,2396.0,Owns
+HH0070,270 Cedar Street,Cedar Street,Lakeside,Numi Park,VT,05742,Apartment,4,1911,2570.0,Owns
+HH0071,966 Cedar Street,Cedar Street,Millpond District,Numi Park,VT,05742,Single Family,4,1962,2023.0,Owns
+HH0072,888 Lakeview Drive,Lakeview Drive,Lakeside,Numi Park,VT,05742,Condo,3,1981,2660.0,Owns
+HH0073,288 Lakeview Drive,Lakeview Drive,Millpond District,Numi Park,VT,05742,Apartment,4,1966,3191.0,Owns
+HH0074,50 Lakeview Drive,Lakeview Drive,Lakeside,Numi Park,VT,05742,Apartment,2,1984,1262.0,Owns
+HH0075,820 Lakeview Drive,Lakeview Drive,The Summit,Numi Park,VT,05742,Single Family,2,1932,2403.0,Owns
+HH0076,442 Lakeview Drive,Lakeview Drive,Birchwood Estates,Numi Park,VT,05742,Single Family,2,1914,2765.0,Owns
+HH0077,724 Lakeview Drive,Lakeview Drive,Meadowbrook,Numi Park,VT,05742,Mobile Home,1,1959,2821.0,Rents
+HH0078,100 Lakeview Drive,Lakeview Drive,Lakeside,Numi Park,VT,05742,Single Family,3,2014,1529.0,Owns
+HH0079,746 Lakeview Drive,Lakeview Drive,Lakeside,Numi Park,VT,05742,Duplex,1,1897,1402.0,Rents
+HH0080,298 Lakeview Drive,Lakeview Drive,Millpond District,Numi Park,VT,05742,Single Family,2,2008,1536.0,Rents
+HH0081,260 Lakeview Drive,Lakeview Drive,Pine Ridge,Numi Park,VT,05742,Single Family,4,1952,1158.0,Owns
+HH0082,822 Lakeview Drive,Lakeview Drive,Valley Commons,Numi Park,VT,05742,Apartment,5,1970,2244.0,Owns
+HH0083,446 Lakeview Drive,Lakeview Drive,Pine Ridge,Numi Park,VT,05742,Single Family,5,1880,1611.0,Rents
+HH0084,86 Lakeview Drive,Lakeview Drive,Old Town,Numi Park,VT,05742,Apartment,4,1902,1822.0,Owns
+HH0085,200 Lakeview Drive,Lakeview Drive,Lakeside,Numi Park,VT,05742,Single Family,2,1956,1260.0,Owns
+HH0086,726 Lakeview Drive,Lakeview Drive,Birchwood Estates,Numi Park,VT,05742,Apartment,2,2022,2424.0,Owns
+HH0087,116 Lakeview Drive,Lakeview Drive,The Summit,Numi Park,VT,05742,Single Family,1,1935,1515.0,Owns
+HH0088,454 Lakeview Drive,Lakeview Drive,Birchwood Estates,Numi Park,VT,05742,Apartment,4,2018,2280.0,Owns
+HH0089,46 Lakeview Drive,Lakeview Drive,The Summit,Numi Park,VT,05742,Single Family,5,1939,2842.0,Rents
+HH0090,984 Lakeview Drive,Lakeview Drive,Pine Ridge,Numi Park,VT,05742,Apartment,5,1968,2138.0,Owns
+HH0091,622 Lakeview Drive,Lakeview Drive,The Summit,Numi Park,VT,05742,Single Family,2,1912,1847.0,Owns
+HH0092,978 Lakeview Drive,Lakeview Drive,Birchwood Estates,Numi Park,VT,05742,Apartment,3,1924,2129.0,Owns
+HH0093,304 Lakeview Drive,Lakeview Drive,Old Town,Numi Park,VT,05742,Apartment,3,1988,1277.0,Owns
+HH0094,644 Lakeview Drive,Lakeview Drive,Lakeside,Numi Park,VT,05742,Single Family,4,1980,1829.0,Rents
+HH0095,658 Lakeview Drive,Lakeview Drive,Meadowbrook,Numi Park,VT,05742,Single Family,3,1906,3004.0,Owns
+HH0096,270 Lakeview Drive,Lakeview Drive,Lakeside,Numi Park,VT,05742,Single Family,1,1974,1737.0,Owns
+HH0097,620 Lakeview Drive,Lakeview Drive,Birchwood Estates,Numi Park,VT,05742,Apartment,3,1984,2948.0,Owns
+HH0098,862 Lakeview Drive,Lakeview Drive,Pine Ridge,Numi Park,VT,05742,Apartment,3,1886,2115.0,Owns
+HH0099,422 Lakeview Drive,Lakeview Drive,Pine Ridge,Numi Park,VT,05742,Single Family,3,1957,1842.0,Rents
+HH0100,988 Lakeview Drive,Lakeview Drive,The Summit,Numi Park,VT,05742,Single Family,1,2005,1348.0,Owns
+HH0101,310 Lakeview Drive,Lakeview Drive,Valley Commons,Numi Park,VT,05742,Single Family,5,1889,1104.0,Owns
+HH0102,576 Lakeview Drive,Lakeview Drive,Pine Ridge,Numi Park,VT,05742,Condo,3,2017,3145.0,Owns
+HH0103,222 Lakeview Drive,Lakeview Drive,Old Town,Numi Park,VT,05742,Single Family,4,1931,2344.0,Rents
+HH0104,736 Lakeview Drive,Lakeview Drive,Old Town,Numi Park,VT,05742,Single Family,2,1891,2257.0,Owns
+HH0105,442 Lakeview Drive,Lakeview Drive,Pine Ridge,Numi Park,VT,05742,Mobile Home,2,2020,1898.0,Owns
+HH0106,740 Lakeview Drive,Lakeview Drive,Old Town,Numi Park,VT,05742,Duplex,3,1894,2300.0,Owns
+HH0107,870 Lakeview Drive,Lakeview Drive,The Summit,Numi Park,VT,05742,Apartment,4,1914,1482.0,Owns
+HH0108,154 Lakeview Drive,Lakeview Drive,Old Town,Numi Park,VT,05742,Apartment,3,1975,2087.0,Owns
+HH0109,980 Lakeview Drive,Lakeview Drive,Birchwood Estates,Numi Park,VT,05742,Apartment,2,2011,1410.0,Owns
+HH0110,424 Lakeview Drive,Lakeview Drive,Birchwood Estates,Numi Park,VT,05742,Single Family,5,1957,1951.0,Owns
+HH0111,32 Lakeview Drive,Lakeview Drive,Birchwood Estates,Numi Park,VT,05742,Duplex,2,1924,2970.0,Owns
+HH0112,884 Lakeview Drive,Lakeview Drive,Valley Commons,Numi Park,VT,05742,Single Family,3,1945,1572.0,Owns
+HH0113,906 Lakeview Drive,Lakeview Drive,Birchwood Estates,Numi Park,VT,05742,Single Family,3,1922,815.0,Rents
+HH0114,754 Lakeview Drive,Lakeview Drive,Millpond District,Numi Park,VT,05742,Single Family,3,1925,1587.0,Owns
+HH0115,50 Lakeview Drive,Lakeview Drive,Meadowbrook,Numi Park,VT,05742,Apartment,5,1919,2709.0,Rents
+HH0116,122 Lakeview Drive,Lakeview Drive,Meadowbrook,Numi Park,VT,05742,Single Family,3,1988,2077.0,Owns
+HH0117,722 Lakeview Drive,Lakeview Drive,Lakeside,Numi Park,VT,05742,Mobile Home,1,1937,3138.0,Owns
+HH0118,396 Lakeview Drive,Lakeview Drive,Pine Ridge,Numi Park,VT,05742,Duplex,2,1984,3102.0,Owns
+HH0119,190 Lakeview Drive,Lakeview Drive,Old Town,Numi Park,VT,05742,Single Family,1,1902,2313.0,Rents
+HH0120,270 Lakeview Drive,Lakeview Drive,Millpond District,Numi Park,VT,05742,Single Family,3,2009,817.0,Owns
+HH0121,654 Lakeview Drive,Lakeview Drive,Meadowbrook,Numi Park,VT,05742,Apartment,5,1991,1566.0,Owns
+HH0122,148 Lakeview Drive,Lakeview Drive,Millpond District,Numi Park,VT,05742,Apartment,5,1975,2459.0,Owns
+HH0123,456 Lakeview Drive,Lakeview Drive,Millpond District,Numi Park,VT,05742,Condo,2,1996,2448.0,Rents
+HH0124,630 Pine Ridge Road,Pine Ridge Road,Millpond District,Numi Park,VT,05742,Apartment,1,2003,880.0,Rents
+HH0125,354 Pine Ridge Road,Pine Ridge Road,Millpond District,Numi Park,VT,05742,Single Family,1,1977,1846.0,Owns
+HH0126,748 Pine Ridge Road,Pine Ridge Road,Valley Commons,Numi Park,VT,05742,Duplex,2,1911,3039.0,Rents
+HH0127,954 Pine Ridge Road,Pine Ridge Road,Old Town,Numi Park,VT,05742,Condo,1,1912,2213.0,Owns
+HH0128,226 Pine Ridge Road,Pine Ridge Road,Birchwood Estates,Numi Park,VT,05742,Single Family,1,1968,2493.0,Owns
+HH0129,786 Pine Ridge Road,Pine Ridge Road,Valley Commons,Numi Park,VT,05742,Condo,1,1929,1327.0,Owns
+HH0130,772 Pine Ridge Road,Pine Ridge Road,Old Town,Numi Park,VT,05742,Single Family,2,1998,1434.0,Owns
+HH0131,356 Pine Ridge Road,Pine Ridge Road,The Summit,Numi Park,VT,05742,Duplex,2,1954,842.0,Rents
+HH0132,596 Pine Ridge Road,Pine Ridge Road,Old Town,Numi Park,VT,05742,Single Family,2,1982,2994.0,Owns
+HH0133,858 Pine Ridge Road,Pine Ridge Road,The Summit,Numi Park,VT,05742,Duplex,3,1927,2498.0,Rents
+HH0134,310 Pine Ridge Road,Pine Ridge Road,Millpond District,Numi Park,VT,05742,Single Family,4,1883,1927.0,Owns
+HH0135,94 Pine Ridge Road,Pine Ridge Road,The Summit,Numi Park,VT,05742,Apartment,1,1887,3085.0,Owns
+HH0136,950 Pine Ridge Road,Pine Ridge Road,Old Town,Numi Park,VT,05742,Apartment,2,1975,1661.0,Owns
+HH0137,984 Pine Ridge Road,Pine Ridge Road,The Summit,Numi Park,VT,05742,Apartment,3,1979,1202.0,Owns
+HH0138,856 Pine Ridge Road,Pine Ridge Road,Lakeside,Numi Park,VT,05742,Apartment,1,2003,973.0,Owns
+HH0139,116 Pine Ridge Road,Pine Ridge Road,The Summit,Numi Park,VT,05742,Apartment,4,1962,3145.0,Owns
+HH0140,136 Pine Ridge Road,Pine Ridge Road,Birchwood Estates,Numi Park,VT,05742,Single Family,5,1981,1203.0,Owns
+HH0141,322 Pine Ridge Road,Pine Ridge Road,Valley Commons,Numi Park,VT,05742,Condo,4,1948,1994.0,Owns
+HH0142,728 Pine Ridge Road,Pine Ridge Road,Old Town,Numi Park,VT,05742,Single Family,1,1919,879.0,Owns
+HH0143,62 Pine Ridge Road,Pine Ridge Road,Pine Ridge,Numi Park,VT,05742,Single Family,3,1970,2188.0,Owns
+HH0144,246 Pine Ridge Road,Pine Ridge Road,Old Town,Numi Park,VT,05742,Single Family,2,1944,1836.0,Owns
+HH0145,86 Pine Ridge Road,Pine Ridge Road,Pine Ridge,Numi Park,VT,05742,Duplex,1,1929,1560.0,Rents
+HH0146,632 Pine Ridge Road,Pine Ridge Road,Valley Commons,Numi Park,VT,05742,Single Family,2,1989,2756.0,Rents
+HH0147,988 Pine Ridge Road,Pine Ridge Road,Valley Commons,Numi Park,VT,05742,Single Family,4,1938,2933.0,Owns
+HH0148,734 Pine Ridge Road,Pine Ridge Road,Valley Commons,Numi Park,VT,05742,Apartment,3,1999,2684.0,Owns
+HH0149,722 Pine Ridge Road,Pine Ridge Road,Old Town,Numi Park,VT,05742,Single Family,2,1888,3174.0,Owns
+HH0150,448 Pine Ridge Road,Pine Ridge Road,Old Town,Numi Park,VT,05742,Duplex,1,1902,1208.0,Owns
+HH0151,78 Pine Ridge Road,Pine Ridge Road,Lakeside,Numi Park,VT,05742,Single Family,1,1884,2536.0,Owns
+HH0152,838 Pine Ridge Road,Pine Ridge Road,The Summit,Numi Park,VT,05742,Duplex,3,1924,1868.0,Owns
+HH0153,482 Pine Ridge Road,Pine Ridge Road,Valley Commons,Numi Park,VT,05742,Single Family,5,1998,1570.0,Owns
+HH0154,706 Pine Ridge Road,Pine Ridge Road,Birchwood Estates,Numi Park,VT,05742,Single Family,3,1890,2331.0,Owns
+HH0155,566 Pine Ridge Road,Pine Ridge Road,The Summit,Numi Park,VT,05742,Single Family,2,1999,1066.0,Rents
+HH0156,128 Pine Ridge Road,Pine Ridge Road,Old Town,Numi Park,VT,05742,Apartment,2,2003,2728.0,Owns
+HH0157,176 Pine Ridge Road,Pine Ridge Road,Meadowbrook,Numi Park,VT,05742,Single Family,1,1947,993.0,Owns
+HH0158,530 Pine Ridge Road,Pine Ridge Road,Old Town,Numi Park,VT,05742,Single Family,5,1992,2428.0,Rents
+HH0159,762 Pine Ridge Road,Pine Ridge Road,Birchwood Estates,Numi Park,VT,05742,Apartment,5,1992,1112.0,Rents
+HH0160,958 Pine Ridge Road,Pine Ridge Road,Millpond District,Numi Park,VT,05742,Apartment,2,2011,2259.0,Owns
+HH0161,926 Birchwood Lane,Birchwood Lane,Lakeside,Numi Park,VT,05742,Single Family,2,1940,2921.0,Owns
+HH0162,430 Birchwood Lane,Birchwood Lane,Birchwood Estates,Numi Park,VT,05742,Apartment,1,1952,1724.0,Owns
+HH0163,614 Birchwood Lane,Birchwood Lane,Old Town,Numi Park,VT,05742,Condo,1,1930,2609.0,Owns
+HH0164,974 Birchwood Lane,Birchwood Lane,Pine Ridge,Numi Park,VT,05742,Single Family,4,1969,2165.0,Rents
+HH0165,352 Birchwood Lane,Birchwood Lane,The Summit,Numi Park,VT,05742,Condo,2,1933,2403.0,Owns
+HH0166,520 Birchwood Lane,Birchwood Lane,Lakeside,Numi Park,VT,05742,Single Family,4,1912,1942.0,Owns
+HH0167,886 Birchwood Lane,Birchwood Lane,Pine Ridge,Numi Park,VT,05742,Single Family,2,1957,2604.0,Rents
+HH0168,872 Birchwood Lane,Birchwood Lane,The Summit,Numi Park,VT,05742,Single Family,1,1976,2608.0,Owns
+HH0169,144 Birchwood Lane,Birchwood Lane,Meadowbrook,Numi Park,VT,05742,Apartment,5,1926,2089.0,Owns
+HH0170,26 Birchwood Lane,Birchwood Lane,Lakeside,Numi Park,VT,05742,Single Family,4,1906,2255.0,Rents
+HH0171,518 Birchwood Lane,Birchwood Lane,Meadowbrook,Numi Park,VT,05742,Single Family,5,2013,2581.0,Owns
+HH0172,466 Birchwood Lane,Birchwood Lane,The Summit,Numi Park,VT,05742,Apartment,2,1968,1577.0,Owns
+HH0173,124 Birchwood Lane,Birchwood Lane,Pine Ridge,Numi Park,VT,05742,Apartment,2,1952,2952.0,Owns
+HH0174,580 Birchwood Lane,Birchwood Lane,Millpond District,Numi Park,VT,05742,Duplex,1,1959,1324.0,Rents
+HH0175,938 Birchwood Lane,Birchwood Lane,Old Town,Numi Park,VT,05742,Duplex,2,1932,2215.0,Owns
+HH0176,546 Birchwood Lane,Birchwood Lane,Meadowbrook,Numi Park,VT,05742,Single Family,5,1917,1302.0,Rents
+HH0177,830 Birchwood Lane,Birchwood Lane,Lakeside,Numi Park,VT,05742,Condo,1,1897,2788.0,Rents
+HH0178,848 Birchwood Lane,Birchwood Lane,Lakeside,Numi Park,VT,05742,Single Family,1,1982,1393.0,Owns
+HH0179,886 Birchwood Lane,Birchwood Lane,The Summit,Numi Park,VT,05742,Single Family,5,1990,2953.0,Owns
+HH0180,460 Birchwood Lane,Birchwood Lane,Pine Ridge,Numi Park,VT,05742,Apartment,2,1916,1779.0,Rents
+HH0181,384 Birchwood Lane,Birchwood Lane,Meadowbrook,Numi Park,VT,05742,Single Family,3,1899,2290.0,Owns
+HH0182,534 Birchwood Lane,Birchwood Lane,Old Town,Numi Park,VT,05742,Single Family,4,1989,2076.0,Owns
+HH0183,454 Birchwood Lane,Birchwood Lane,Meadowbrook,Numi Park,VT,05742,Condo,4,1884,1250.0,Owns
+HH0184,664 Birchwood Lane,Birchwood Lane,Meadowbrook,Numi Park,VT,05742,Single Family,2,1915,2357.0,Owns
+HH0185,860 Birchwood Lane,Birchwood Lane,The Summit,Numi Park,VT,05742,Single Family,1,2002,877.0,Owns
+HH0186,414 Birchwood Lane,Birchwood Lane,Pine Ridge,Numi Park,VT,05742,Single Family,1,1960,2088.0,Owns
+HH0187,254 Summit Court,Summit Court,Millpond District,Numi Park,VT,05742,Single Family,3,1997,1686.0,Rents
+HH0188,694 Summit Court,Summit Court,Pine Ridge,Numi Park,VT,05742,Condo,1,1898,2777.0,Owns
+HH0189,930 Summit Court,Summit Court,The Summit,Numi Park,VT,05742,Apartment,5,1954,1912.0,Owns
+HH0190,162 Summit Court,Summit Court,Birchwood Estates,Numi Park,VT,05742,Single Family,4,1964,888.0,Owns
+HH0191,584 Summit Court,Summit Court,Meadowbrook,Numi Park,VT,05742,Apartment,1,1931,2235.0,Owns
+HH0192,158 Summit Court,Summit Court,Valley Commons,Numi Park,VT,05742,Single Family,2,2001,1593.0,Rents
+HH0193,464 Summit Court,Summit Court,Pine Ridge,Numi Park,VT,05742,Apartment,1,2015,1170.0,Owns
+HH0194,262 Summit Court,Summit Court,Pine Ridge,Numi Park,VT,05742,Duplex,2,1885,1418.0,Owns
+HH0195,204 Summit Court,Summit Court,Meadowbrook,Numi Park,VT,05742,Single Family,4,1959,1031.0,Rents
+HH0196,952 Summit Court,Summit Court,Old Town,Numi Park,VT,05742,Condo,3,1938,2350.0,Owns
+HH0197,2 Summit Court,Summit Court,Pine Ridge,Numi Park,VT,05742,Single Family,4,2011,820.0,Rents
+HH0198,914 Summit Court,Summit Court,Meadowbrook,Numi Park,VT,05742,Duplex,3,1938,2643.0,Owns
+HH0199,728 Summit Court,Summit Court,Pine Ridge,Numi Park,VT,05742,Single Family,5,1916,2630.0,Owns
+HH0200,412 Summit Court,Summit Court,Old Town,Numi Park,VT,05742,Apartment,3,1954,2929.0,Owns
+HH0201,252 Summit Court,Summit Court,Old Town,Numi Park,VT,05742,Apartment,3,1904,2077.0,Rents
+HH0202,310 Summit Court,Summit Court,Lakeside,Numi Park,VT,05742,Apartment,4,1937,1172.0,Owns
+HH0203,370 Summit Court,Summit Court,Lakeside,Numi Park,VT,05742,Duplex,3,2010,1421.0,Rents
+HH0204,902 Summit Court,Summit Court,Millpond District,Numi Park,VT,05742,Single Family,2,1968,2342.0,Owns
+HH0205,792 Summit Court,Summit Court,Millpond District,Numi Park,VT,05742,Condo,1,1883,1188.0,Owns
+HH0206,236 Summit Court,Summit Court,The Summit,Numi Park,VT,05742,Single Family,5,1994,2061.0,Rents
+HH0207,182 Summit Court,Summit Court,Valley Commons,Numi Park,VT,05742,Apartment,4,1966,1541.0,Rents
+HH0208,2 Summit Court,Summit Court,Old Town,Numi Park,VT,05742,Duplex,3,1980,1409.0,Owns
+HH0209,744 Summit Court,Summit Court,Lakeside,Numi Park,VT,05742,Single Family,2,1893,969.0,Owns
+HH0210,200 Summit Court,Summit Court,Pine Ridge,Numi Park,VT,05742,Apartment,2,1990,3088.0,Owns
+HH0211,48 Summit Court,Summit Court,Old Town,Numi Park,VT,05742,Single Family,3,1887,3094.0,Rents
+HH0212,380 Summit Court,Summit Court,Valley Commons,Numi Park,VT,05742,Single Family,5,1937,2667.0,Owns
+HH0213,596 Summit Court,Summit Court,Birchwood Estates,Numi Park,VT,05742,Apartment,2,1907,1608.0,Owns
+HH0214,86 Summit Court,Summit Court,Lakeside,Numi Park,VT,05742,Single Family,5,1892,3001.0,Rents
+HH0215,554 Summit Court,Summit Court,Lakeside,Numi Park,VT,05742,Single Family,5,1943,1638.0,Rents
+HH0216,414 Summit Court,Summit Court,Valley Commons,Numi Park,VT,05742,Single Family,4,1958,1719.0,Owns
+HH0217,874 Summit Court,Summit Court,Valley Commons,Numi Park,VT,05742,Single Family,4,2021,1134.0,Owns
+HH0218,948 Summit Court,Summit Court,Meadowbrook,Numi Park,VT,05742,Apartment,3,1992,2052.0,Owns
+HH0219,368 Summit Court,Summit Court,Valley Commons,Numi Park,VT,05742,Duplex,3,1924,1491.0,Owns
+HH0220,980 Summit Court,Summit Court,Meadowbrook,Numi Park,VT,05742,Single Family,5,1929,2638.0,Owns
+HH0221,402 Summit Court,Summit Court,Lakeside,Numi Park,VT,05742,Single Family,4,1997,1356.0,Owns
+HH0222,558 Valley Road,Valley Road,Valley Commons,Numi Park,VT,05742,Single Family,1,1907,941.0,Rents
+HH0223,608 Valley Road,Valley Road,Birchwood Estates,Numi Park,VT,05742,Apartment,2,1946,2486.0,Owns
+HH0224,404 Valley Road,Valley Road,Lakeside,Numi Park,VT,05742,Apartment,1,1910,1906.0,Owns
+HH0225,674 Valley Road,Valley Road,Old Town,Numi Park,VT,05742,Apartment,2,2021,2078.0,Owns
+HH0226,354 Valley Road,Valley Road,Pine Ridge,Numi Park,VT,05742,Apartment,3,1927,2785.0,Owns
+HH0227,272 Valley Road,Valley Road,Lakeside,Numi Park,VT,05742,Single Family,1,1929,2074.0,Owns
+HH0228,900 Valley Road,Valley Road,Valley Commons,Numi Park,VT,05742,Single Family,3,1953,1721.0,Owns
+HH0229,660 Valley Road,Valley Road,Lakeside,Numi Park,VT,05742,Apartment,3,1880,1998.0,Owns
+HH0230,144 Valley Road,Valley Road,Pine Ridge,Numi Park,VT,05742,Duplex,4,1999,1636.0,Rents
+HH0231,486 Valley Road,Valley Road,Meadowbrook,Numi Park,VT,05742,Single Family,3,1995,2263.0,Rents
+HH0232,496 Valley Road,Valley Road,Birchwood Estates,Numi Park,VT,05742,Single Family,1,1910,2201.0,Owns
+HH0233,940 Valley Road,Valley Road,Birchwood Estates,Numi Park,VT,05742,Single Family,2,1993,2091.0,Owns
+HH0234,946 Valley Road,Valley Road,Birchwood Estates,Numi Park,VT,05742,Single Family,1,1880,3158.0,Owns
+HH0235,386 Valley Road,Valley Road,Birchwood Estates,Numi Park,VT,05742,Single Family,5,1963,2380.0,Owns
+HH0236,150 Valley Road,Valley Road,Millpond District,Numi Park,VT,05742,Apartment,1,1989,1885.0,Owns
+HH0237,808 Valley Road,Valley Road,Millpond District,Numi Park,VT,05742,Apartment,1,1946,891.0,Owns
+HH0238,180 Valley Road,Valley Road,Old Town,Numi Park,VT,05742,Single Family,4,1896,1575.0,Owns
+HH0239,678 Valley Road,Valley Road,Birchwood Estates,Numi Park,VT,05742,Apartment,5,1910,2038.0,Owns
+HH0240,994 Valley Road,Valley Road,Pine Ridge,Numi Park,VT,05742,Single Family,3,1881,1872.0,Owns
+HH0241,116 Valley Road,Valley Road,Old Town,Numi Park,VT,05742,Single Family,4,1948,2732.0,Owns
+HH0242,920 Valley Road,Valley Road,Millpond District,Numi Park,VT,05742,Condo,4,1928,3163.0,Owns
+HH0243,28 Valley Road,Valley Road,Pine Ridge,Numi Park,VT,05742,Duplex,3,1943,2169.0,Rents
+HH0244,60 Valley Road,Valley Road,Lakeside,Numi Park,VT,05742,Duplex,5,1960,2326.0,Owns
+HH0245,158 Valley Road,Valley Road,The Summit,Numi Park,VT,05742,Condo,3,1953,1216.0,Owns
+HH0246,140 Valley Road,Valley Road,Meadowbrook,Numi Park,VT,05742,Single Family,3,1931,2438.0,Owns
+HH0247,498 Valley Road,Valley Road,Old Town,Numi Park,VT,05742,Condo,2,1919,1794.0,Owns
+HH0248,572 Valley Road,Valley Road,Pine Ridge,Numi Park,VT,05742,Single Family,5,1976,1747.0,Owns
+HH0249,302 Valley Road,Valley Road,Meadowbrook,Numi Park,VT,05742,Single Family,5,1985,2043.0,Owns
+HH0250,412 Valley Road,Valley Road,Old Town,Numi Park,VT,05742,Single Family,1,1954,1347.0,Owns
+HH0251,620 Valley Road,Valley Road,Millpond District,Numi Park,VT,05742,Apartment,5,1987,846.0,Owns
+HH0252,856 Valley Road,Valley Road,Old Town,Numi Park,VT,05742,Single Family,1,1926,882.0,Owns
+HH0253,930 Valley Road,Valley Road,Valley Commons,Numi Park,VT,05742,Single Family,3,1984,1255.0,Owns
+HH0254,666 Valley Road,Valley Road,Pine Ridge,Numi Park,VT,05742,Single Family,4,1904,3073.0,Owns
+HH0255,250 Valley Road,Valley Road,Meadowbrook,Numi Park,VT,05742,Single Family,3,2008,1801.0,Owns
+HH0256,932 Valley Road,Valley Road,Pine Ridge,Numi Park,VT,05742,Apartment,1,1952,1975.0,Owns
+HH0257,248 Valley Road,Valley Road,Birchwood Estates,Numi Park,VT,05742,Single Family,1,2020,2771.0,Owns
+HH0258,760 Valley Road,Valley Road,Lakeside,Numi Park,VT,05742,Single Family,4,1931,2074.0,Owns
+HH0259,732 Valley Road,Valley Road,Millpond District,Numi Park,VT,05742,Single Family,1,1976,1294.0,Owns
+HH0260,116 Valley Road,Valley Road,Lakeside,Numi Park,VT,05742,Single Family,2,1964,1577.0,Rents
+HH0261,238 Valley Road,Valley Road,Meadowbrook,Numi Park,VT,05742,Single Family,2,1992,1806.0,Owns
+HH0262,550 Valley Road,Valley Road,Lakeside,Numi Park,VT,05742,Single Family,2,1898,958.0,Owns
+HH0263,328 Valley Road,Valley Road,The Summit,Numi Park,VT,05742,Single Family,1,1967,983.0,Owns
+HH0264,44 Valley Road,Valley Road,Birchwood Estates,Numi Park,VT,05742,Single Family,4,1985,1195.0,Rents
+HH0265,196 Valley Road,Valley Road,Birchwood Estates,Numi Park,VT,05742,Duplex,3,1898,928.0,Owns
+HH0266,456 Valley Road,Valley Road,Millpond District,Numi Park,VT,05742,Single Family,5,1960,840.0,Rents
+HH0267,26 Valley Road,Valley Road,Birchwood Estates,Numi Park,VT,05742,Duplex,3,1890,2626.0,Rents
+HH0268,432 Valley Road,Valley Road,The Summit,Numi Park,VT,05742,Single Family,1,1927,2726.0,Owns
+HH0269,410 Valley Road,Valley Road,Meadowbrook,Numi Park,VT,05742,Apartment,2,1930,1794.0,Rents
+HH0270,446 Valley Road,Valley Road,Millpond District,Numi Park,VT,05742,Single Family,2,2017,3061.0,Owns
+HH0271,740 Valley Road,Valley Road,Old Town,Numi Park,VT,05742,Single Family,2,1888,3008.0,Owns
+HH0272,842 Valley Road,Valley Road,Valley Commons,Numi Park,VT,05742,Duplex,4,1908,2717.0,Owns
+HH0273,70 Valley Road,Valley Road,Old Town,Numi Park,VT,05742,Single Family,3,1917,3198.0,Owns
+HH0274,268 Valley Road,Valley Road,Millpond District,Numi Park,VT,05742,Mobile Home,1,1994,2195.0,Owns
+HH0275,12 Elm Street,Elm Street,Pine Ridge,Numi Park,VT,05742,Single Family,1,1968,1977.0,Owns
+HH0276,494 Elm Street,Elm Street,Old Town,Numi Park,VT,05742,Single Family,5,1926,2213.0,Owns
+HH0277,562 Elm Street,Elm Street,Lakeside,Numi Park,VT,05742,Apartment,1,1904,2915.0,Owns
+HH0278,174 Elm Street,Elm Street,Valley Commons,Numi Park,VT,05742,Duplex,3,1924,2681.0,Owns
+HH0279,850 Elm Street,Elm Street,Old Town,Numi Park,VT,05742,Single Family,2,2008,2676.0,Owns
+HH0280,848 Elm Street,Elm Street,Old Town,Numi Park,VT,05742,Single Family,2,1903,1810.0,Owns
+HH0281,398 Elm Street,Elm Street,Old Town,Numi Park,VT,05742,Single Family,4,1901,1519.0,Owns
+HH0282,838 Elm Street,Elm Street,Millpond District,Numi Park,VT,05742,Single Family,2,1936,2816.0,Owns
+HH0283,912 Elm Street,Elm Street,Old Town,Numi Park,VT,05742,Single Family,3,2013,1341.0,Owns
+HH0284,890 Elm Street,Elm Street,Millpond District,Numi Park,VT,05742,Condo,5,2000,2015.0,Owns
+HH0285,658 Elm Street,Elm Street,Lakeside,Numi Park,VT,05742,Apartment,5,1969,2138.0,Owns
+HH0286,444 Elm Street,Elm Street,Valley Commons,Numi Park,VT,05742,Single Family,1,1880,2037.0,Owns
+HH0287,846 Elm Street,Elm Street,Pine Ridge,Numi Park,VT,05742,Single Family,5,1975,2387.0,Owns
+HH0288,672 Elm Street,Elm Street,Old Town,Numi Park,VT,05742,Duplex,2,1936,929.0,Owns
+HH0289,692 Elm Street,Elm Street,The Summit,Numi Park,VT,05742,Apartment,2,2020,1042.0,Owns
+HH0290,842 Elm Street,Elm Street,Millpond District,Numi Park,VT,05742,Single Family,3,2009,2735.0,Owns
+HH0291,266 Elm Street,Elm Street,Meadowbrook,Numi Park,VT,05742,Single Family,4,2019,1615.0,Owns
+HH0292,904 Elm Street,Elm Street,Valley Commons,Numi Park,VT,05742,Apartment,3,1990,916.0,Owns
+HH0293,992 Elm Street,Elm Street,Millpond District,Numi Park,VT,05742,Single Family,1,1912,1927.0,Rents
+HH0294,700 Elm Street,Elm Street,Millpond District,Numi Park,VT,05742,Apartment,5,1945,1681.0,Rents
+HH0295,980 Elm Street,Elm Street,Birchwood Estates,Numi Park,VT,05742,Condo,3,1915,1266.0,Owns
+HH0296,820 Elm Street,Elm Street,Meadowbrook,Numi Park,VT,05742,Condo,5,1999,2294.0,Owns
+HH0297,120 Elm Street,Elm Street,Pine Ridge,Numi Park,VT,05742,Single Family,5,1993,1512.0,Owns
+HH0298,986 Elm Street,Elm Street,Meadowbrook,Numi Park,VT,05742,Single Family,5,1992,2058.0,Rents
+HH0299,580 Elm Street,Elm Street,Pine Ridge,Numi Park,VT,05742,Single Family,3,1897,2223.0,Owns
+HH0300,260 Elm Street,Elm Street,The Summit,Numi Park,VT,05742,Single Family,2,1885,3051.0,Owns
+HH0301,422 Elm Street,Elm Street,Valley Commons,Numi Park,VT,05742,Apartment,5,1968,3139.0,Rents
+HH0302,910 Elm Street,Elm Street,Pine Ridge,Numi Park,VT,05742,Condo,5,1911,977.0,Rents
+HH0303,138 Elm Street,Elm Street,Old Town,Numi Park,VT,05742,Single Family,4,1964,1340.0,Owns
+HH0304,20 Elm Street,Elm Street,Birchwood Estates,Numi Park,VT,05742,Single Family,2,2014,1990.0,Owns
+HH0305,122 Elm Street,Elm Street,Millpond District,Numi Park,VT,05742,Single Family,2,2022,1237.0,Rents
+HH0306,188 Orchard Way,Orchard Way,Lakeside,Numi Park,VT,05742,Duplex,4,1899,1156.0,Owns
+HH0307,884 Orchard Way,Orchard Way,Birchwood Estates,Numi Park,VT,05742,Apartment,5,2016,2692.0,Rents
+HH0308,964 Orchard Way,Orchard Way,Meadowbrook,Numi Park,VT,05742,Single Family,2,1906,1150.0,Owns
+HH0309,620 Orchard Way,Orchard Way,Valley Commons,Numi Park,VT,05742,Single Family,3,1956,2859.0,Rents
+HH0310,738 Orchard Way,Orchard Way,Pine Ridge,Numi Park,VT,05742,Mobile Home,3,1939,2931.0,Rents
+HH0311,328 Orchard Way,Orchard Way,Old Town,Numi Park,VT,05742,Single Family,3,1943,1071.0,Owns
+HH0312,644 Orchard Way,Orchard Way,Pine Ridge,Numi Park,VT,05742,Condo,4,1906,3077.0,Rents
+HH0313,892 Orchard Way,Orchard Way,Birchwood Estates,Numi Park,VT,05742,Single Family,1,1933,1930.0,Owns
+HH0314,536 Orchard Way,Orchard Way,Valley Commons,Numi Park,VT,05742,Single Family,2,1947,3071.0,Owns
+HH0315,336 Orchard Way,Orchard Way,Old Town,Numi Park,VT,05742,Apartment,4,2022,1441.0,Rents
+HH0316,670 Orchard Way,Orchard Way,Millpond District,Numi Park,VT,05742,Condo,2,1925,2877.0,Owns
+HH0317,780 Orchard Way,Orchard Way,Lakeside,Numi Park,VT,05742,Apartment,4,2016,2691.0,Owns
+HH0318,302 Orchard Way,Orchard Way,Birchwood Estates,Numi Park,VT,05742,Single Family,5,1941,2287.0,Rents
+HH0319,710 Orchard Way,Orchard Way,Valley Commons,Numi Park,VT,05742,Single Family,1,1943,913.0,Owns
+HH0320,848 Orchard Way,Orchard Way,Lakeside,Numi Park,VT,05742,Duplex,4,1931,1787.0,Rents
+HH0321,70 Orchard Way,Orchard Way,Lakeside,Numi Park,VT,05742,Apartment,1,1906,952.0,Owns
+HH0322,500 Orchard Way,Orchard Way,Birchwood Estates,Numi Park,VT,05742,Single Family,3,1979,2116.0,Rents
+HH0323,880 Orchard Way,Orchard Way,Old Town,Numi Park,VT,05742,Single Family,1,1893,2960.0,Owns
+HH0324,588 Orchard Way,Orchard Way,Lakeside,Numi Park,VT,05742,Apartment,4,2019,2241.0,Owns
+HH0325,558 Orchard Way,Orchard Way,Lakeside,Numi Park,VT,05742,Apartment,2,1987,2076.0,Owns
+HH0326,356 Orchard Way,Orchard Way,Millpond District,Numi Park,VT,05742,Condo,1,1914,2619.0,Owns
+HH0327,840 Orchard Way,Orchard Way,The Summit,Numi Park,VT,05742,Duplex,1,1976,2321.0,Owns
+HH0328,542 Orchard Way,Orchard Way,Valley Commons,Numi Park,VT,05742,Single Family,4,1890,2976.0,Owns
+HH0329,74 Orchard Way,Orchard Way,Pine Ridge,Numi Park,VT,05742,Single Family,2,1885,1785.0,Owns
+HH0330,512 Orchard Way,Orchard Way,Lakeside,Numi Park,VT,05742,Single Family,2,1904,2473.0,Rents
+HH0331,978 Orchard Way,Orchard Way,The Summit,Numi Park,VT,05742,Apartment,2,1970,2795.0,Owns
+HH0332,362 Orchard Way,Orchard Way,The Summit,Numi Park,VT,05742,Apartment,3,1924,2696.0,Rents
+HH0333,640 Orchard Way,Orchard Way,Pine Ridge,Numi Park,VT,05742,Single Family,4,2022,3184.0,Owns
+HH0334,736 Orchard Way,Orchard Way,Valley Commons,Numi Park,VT,05742,Apartment,4,1904,896.0,Owns
+HH0335,848 Orchard Way,Orchard Way,Birchwood Estates,Numi Park,VT,05742,Single Family,1,1936,1074.0,Rents
+HH0336,96 Orchard Way,Orchard Way,Meadowbrook,Numi Park,VT,05742,Single Family,2,1889,1029.0,Owns
+HH0337,574 Orchard Way,Orchard Way,Old Town,Numi Park,VT,05742,Apartment,4,1881,973.0,Owns
+HH0338,588 Orchard Way,Orchard Way,Old Town,Numi Park,VT,05742,Duplex,4,1890,2270.0,Rents
+HH0339,238 Orchard Way,Orchard Way,Old Town,Numi Park,VT,05742,Single Family,1,1881,2962.0,Owns
+HH0340,472 Orchard Way,Orchard Way,Millpond District,Numi Park,VT,05742,Single Family,4,1940,1558.0,Owns
+HH0341,700 Orchard Way,Orchard Way,Millpond District,Numi Park,VT,05742,Condo,2,1896,1940.0,Owns
+HH0342,776 Orchard Way,Orchard Way,Birchwood Estates,Numi Park,VT,05742,Apartment,2,1969,2169.0,Owns
+HH0343,406 Orchard Way,Orchard Way,Pine Ridge,Numi Park,VT,05742,Single Family,3,1934,1499.0,Owns
+HH0344,712 Orchard Way,Orchard Way,Millpond District,Numi Park,VT,05742,Single Family,1,1886,980.0,Owns
+HH0345,464 Orchard Way,Orchard Way,Lakeside,Numi Park,VT,05742,Single Family,3,1951,1145.0,Owns
+HH0346,536 Orchard Way,Orchard Way,Millpond District,Numi Park,VT,05742,Apartment,5,1918,2632.0,Owns
+HH0347,310 Orchard Way,Orchard Way,Old Town,Numi Park,VT,05742,Single Family,5,1947,1237.0,Owns
+HH0348,272 Orchard Way,Orchard Way,Meadowbrook,Numi Park,VT,05742,Duplex,5,1963,2451.0,Rents
+HH0349,498 River Bend Road,River Bend Road,Valley Commons,Numi Park,VT,05742,Single Family,1,1963,1858.0,Rents
+HH0350,44 River Bend Road,River Bend Road,Millpond District,Numi Park,VT,05742,Single Family,2,1937,1383.0,Owns
+HH0351,184 River Bend Road,River Bend Road,Valley Commons,Numi Park,VT,05742,Apartment,4,2000,2092.0,Owns
+HH0352,630 River Bend Road,River Bend Road,Valley Commons,Numi Park,VT,05742,Condo,3,2020,1073.0,Owns
+HH0353,956 River Bend Road,River Bend Road,Meadowbrook,Numi Park,VT,05742,Single Family,5,1985,2947.0,Owns
+HH0354,732 River Bend Road,River Bend Road,The Summit,Numi Park,VT,05742,Duplex,1,2015,999.0,Owns
+HH0355,428 River Bend Road,River Bend Road,Lakeside,Numi Park,VT,05742,Mobile Home,5,1960,2007.0,Owns
+HH0356,796 River Bend Road,River Bend Road,Millpond District,Numi Park,VT,05742,Single Family,3,1955,1480.0,Rents
+HH0357,962 River Bend Road,River Bend Road,Valley Commons,Numi Park,VT,05742,Single Family,2,1975,954.0,Owns
+HH0358,742 River Bend Road,River Bend Road,Meadowbrook,Numi Park,VT,05742,Duplex,1,1895,2106.0,Rents
+HH0359,10 River Bend Road,River Bend Road,The Summit,Numi Park,VT,05742,Single Family,3,2007,3059.0,Rents
+HH0360,20 River Bend Road,River Bend Road,Meadowbrook,Numi Park,VT,05742,Condo,3,1935,1369.0,Owns
+HH0361,332 River Bend Road,River Bend Road,The Summit,Numi Park,VT,05742,Duplex,2,1910,849.0,Owns
+HH0362,194 River Bend Road,River Bend Road,Birchwood Estates,Numi Park,VT,05742,Single Family,5,1988,1210.0,Owns
+HH0363,702 River Bend Road,River Bend Road,The Summit,Numi Park,VT,05742,Condo,5,1992,1950.0,Owns
+HH0364,4 River Bend Road,River Bend Road,Millpond District,Numi Park,VT,05742,Condo,2,1997,1754.0,Owns
+HH0365,548 River Bend Road,River Bend Road,Old Town,Numi Park,VT,05742,Mobile Home,1,2006,2517.0,Owns
+HH0366,414 River Bend Road,River Bend Road,Birchwood Estates,Numi Park,VT,05742,Apartment,1,2012,2179.0,Owns
+HH0367,234 River Bend Road,River Bend Road,Pine Ridge,Numi Park,VT,05742,Duplex,2,1970,1318.0,Owns
+HH0368,548 River Bend Road,River Bend Road,Birchwood Estates,Numi Park,VT,05742,Single Family,3,1972,1394.0,Owns
+HH0369,22 River Bend Road,River Bend Road,Millpond District,Numi Park,VT,05742,Condo,4,1982,1703.0,Owns
+HH0370,886 River Bend Road,River Bend Road,Lakeside,Numi Park,VT,05742,Apartment,4,1951,2214.0,Owns
+HH0371,326 Hilltop Circle,Hilltop Circle,The Summit,Numi Park,VT,05742,Apartment,4,1954,2566.0,Rents
+HH0372,678 Hilltop Circle,Hilltop Circle,The Summit,Numi Park,VT,05742,Single Family,1,1884,1082.0,Owns
+HH0373,60 Hilltop Circle,Hilltop Circle,Meadowbrook,Numi Park,VT,05742,Single Family,4,2004,1840.0,Rents
+HH0374,130 Hilltop Circle,Hilltop Circle,Millpond District,Numi Park,VT,05742,Single Family,4,1940,1171.0,Owns
+HH0375,798 Hilltop Circle,Hilltop Circle,Meadowbrook,Numi Park,VT,05742,Apartment,2,1925,2241.0,Owns
+HH0376,208 Hilltop Circle,Hilltop Circle,Birchwood Estates,Numi Park,VT,05742,Condo,3,1988,2181.0,Owns
+HH0377,686 Hilltop Circle,Hilltop Circle,The Summit,Numi Park,VT,05742,Condo,5,1931,2800.0,Rents
+HH0378,434 Hilltop Circle,Hilltop Circle,Valley Commons,Numi Park,VT,05742,Condo,5,1941,1596.0,Owns
+HH0379,988 Hilltop Circle,Hilltop Circle,Lakeside,Numi Park,VT,05742,Single Family,1,1989,2880.0,Owns
+HH0380,388 Hilltop Circle,Hilltop Circle,Birchwood Estates,Numi Park,VT,05742,Apartment,3,1907,2515.0,Owns
+HH0381,810 Hilltop Circle,Hilltop Circle,Lakeside,Numi Park,VT,05742,Duplex,2,1951,1189.0,Rents
+HH0382,412 Hilltop Circle,Hilltop Circle,Millpond District,Numi Park,VT,05742,Apartment,5,1919,2114.0,Owns
+HH0383,972 Hilltop Circle,Hilltop Circle,Millpond District,Numi Park,VT,05742,Single Family,2,1954,2191.0,Owns
+HH0384,874 Hilltop Circle,Hilltop Circle,Millpond District,Numi Park,VT,05742,Single Family,1,1933,1679.0,Owns
+HH0385,180 Hilltop Circle,Hilltop Circle,Millpond District,Numi Park,VT,05742,Single Family,5,1941,2127.0,Rents
+HH0386,634 Hilltop Circle,Hilltop Circle,Birchwood Estates,Numi Park,VT,05742,Apartment,2,1924,1086.0,Owns
+HH0387,982 Hilltop Circle,Hilltop Circle,Old Town,Numi Park,VT,05742,Single Family,3,1980,2185.0,Owns
+HH0388,126 Hilltop Circle,Hilltop Circle,Lakeside,Numi Park,VT,05742,Duplex,5,2011,1121.0,Owns
+HH0389,652 Hilltop Circle,Hilltop Circle,Pine Ridge,Numi Park,VT,05742,Condo,2,2013,1487.0,Owns
+HH0390,394 Hilltop Circle,Hilltop Circle,Birchwood Estates,Numi Park,VT,05742,Single Family,1,2010,2412.0,Owns
+HH0391,982 Hilltop Circle,Hilltop Circle,Birchwood Estates,Numi Park,VT,05742,Single Family,1,1952,821.0,Rents
+HH0392,924 Hilltop Circle,Hilltop Circle,Lakeside,Numi Park,VT,05742,Condo,3,1955,1151.0,Owns
+HH0393,860 Hilltop Circle,Hilltop Circle,Old Town,Numi Park,VT,05742,Single Family,4,1923,2654.0,Owns
+HH0394,850 Hilltop Circle,Hilltop Circle,Birchwood Estates,Numi Park,VT,05742,Condo,3,1928,1006.0,Owns
+HH0395,136 Hilltop Circle,Hilltop Circle,Lakeside,Numi Park,VT,05742,Single Family,5,2009,2006.0,Owns
+HH0396,706 Hilltop Circle,Hilltop Circle,Millpond District,Numi Park,VT,05742,Duplex,4,1946,1054.0,Owns
+HH0397,602 Hilltop Circle,Hilltop Circle,Pine Ridge,Numi Park,VT,05742,Apartment,5,1976,1722.0,Owns
+HH0398,402 Hilltop Circle,Hilltop Circle,Valley Commons,Numi Park,VT,05742,Apartment,1,1973,1650.0,Owns
+HH0399,430 Hilltop Circle,Hilltop Circle,Pine Ridge,Numi Park,VT,05742,Single Family,5,1890,1553.0,Owns
+HH0400,714 Hilltop Circle,Hilltop Circle,Meadowbrook,Numi Park,VT,05742,Single Family,5,1992,826.0,Owns
+HH0401,684 Hilltop Circle,Hilltop Circle,Millpond District,Numi Park,VT,05742,Single Family,5,1974,1557.0,Owns
+HH0402,456 Hilltop Circle,Hilltop Circle,Lakeside,Numi Park,VT,05742,Apartment,1,1893,882.0,Rents
+HH0403,314 Hilltop Circle,Hilltop Circle,The Summit,Numi Park,VT,05742,Single Family,1,1898,1350.0,Owns
+HH0404,584 Hilltop Circle,Hilltop Circle,The Summit,Numi Park,VT,05742,Single Family,4,1972,1861.0,Owns
+HH0405,590 Hilltop Circle,Hilltop Circle,Meadowbrook,Numi Park,VT,05742,Single Family,3,1968,1929.0,Owns
+HH0406,644 Hilltop Circle,Hilltop Circle,Meadowbrook,Numi Park,VT,05742,Apartment,2,2013,1989.0,Owns
+HH0407,480 Hilltop Circle,Hilltop Circle,Meadowbrook,Numi Park,VT,05742,Single Family,3,1893,1425.0,Owns
+HH0408,306 Hilltop Circle,Hilltop Circle,Millpond District,Numi Park,VT,05742,Duplex,2,2016,1784.0,Owns
+HH0409,38 Hilltop Circle,Hilltop Circle,Old Town,Numi Park,VT,05742,Single Family,1,1931,2326.0,Rents
+HH0410,772 Hilltop Circle,Hilltop Circle,Meadowbrook,Numi Park,VT,05742,Single Family,4,1966,2961.0,Owns
+HH0411,406 Hilltop Circle,Hilltop Circle,Old Town,Numi Park,VT,05742,Single Family,4,2004,872.0,Owns
+HH0412,340 Hilltop Circle,Hilltop Circle,Old Town,Numi Park,VT,05742,Apartment,3,1943,932.0,Rents
+HH0413,950 Meadow Lane,Meadow Lane,Birchwood Estates,Numi Park,VT,05742,Single Family,2,1895,2828.0,Owns
+HH0414,120 Meadow Lane,Meadow Lane,Pine Ridge,Numi Park,VT,05742,Mobile Home,4,1974,2549.0,Owns
+HH0415,88 Meadow Lane,Meadow Lane,Meadowbrook,Numi Park,VT,05742,Single Family,5,1910,1077.0,Owns
+HH0416,714 Meadow Lane,Meadow Lane,Birchwood Estates,Numi Park,VT,05742,Single Family,4,2010,1276.0,Owns
+HH0417,488 Meadow Lane,Meadow Lane,Millpond District,Numi Park,VT,05742,Single Family,1,1907,2170.0,Owns
+HH0418,220 Meadow Lane,Meadow Lane,Birchwood Estates,Numi Park,VT,05742,Duplex,3,1900,2066.0,Owns
+HH0419,420 Meadow Lane,Meadow Lane,Old Town,Numi Park,VT,05742,Single Family,3,1890,2780.0,Rents
+HH0420,356 Meadow Lane,Meadow Lane,Birchwood Estates,Numi Park,VT,05742,Apartment,5,1946,1067.0,Owns
+HH0421,288 Meadow Lane,Meadow Lane,The Summit,Numi Park,VT,05742,Apartment,4,1896,1055.0,Owns
+HH0422,460 Meadow Lane,Meadow Lane,Pine Ridge,Numi Park,VT,05742,Apartment,5,1972,2778.0,Owns
+HH0423,248 Meadow Lane,Meadow Lane,Lakeside,Numi Park,VT,05742,Single Family,3,1990,2509.0,Rents
+HH0424,64 Meadow Lane,Meadow Lane,Millpond District,Numi Park,VT,05742,Single Family,2,1985,1250.0,Owns
+HH0425,150 Meadow Lane,Meadow Lane,Millpond District,Numi Park,VT,05742,Apartment,1,1947,2691.0,Rents
+HH0426,918 Meadow Lane,Meadow Lane,Lakeside,Numi Park,VT,05742,Single Family,2,1981,3014.0,Owns
+HH0427,890 Meadow Lane,Meadow Lane,Valley Commons,Numi Park,VT,05742,Apartment,3,1982,1152.0,Owns
+HH0428,58 Meadow Lane,Meadow Lane,The Summit,Numi Park,VT,05742,Single Family,2,1960,3122.0,Owns
+HH0429,182 Meadow Lane,Meadow Lane,Millpond District,Numi Park,VT,05742,Single Family,5,1949,2879.0,Owns
+HH0430,218 Meadow Lane,Meadow Lane,Meadowbrook,Numi Park,VT,05742,Apartment,4,1947,1023.0,Owns
+HH0431,762 Meadow Lane,Meadow Lane,Meadowbrook,Numi Park,VT,05742,Single Family,1,1961,2114.0,Owns
+HH0432,260 Meadow Lane,Meadow Lane,Millpond District,Numi Park,VT,05742,Condo,1,1969,1048.0,Owns
+HH0433,264 Meadow Lane,Meadow Lane,Birchwood Estates,Numi Park,VT,05742,Duplex,5,1974,2938.0,Rents
+HH0434,264 Meadow Lane,Meadow Lane,Birchwood Estates,Numi Park,VT,05742,Single Family,5,1960,1627.0,Owns
+HH0435,230 Meadow Lane,Meadow Lane,The Summit,Numi Park,VT,05742,Single Family,5,1988,1478.0,Owns
+HH0436,266 Meadow Lane,Meadow Lane,Millpond District,Numi Park,VT,05742,Single Family,2,1989,883.0,Owns
+HH0437,224 Meadow Lane,Meadow Lane,Meadowbrook,Numi Park,VT,05742,Apartment,3,1956,1232.0,Owns
+HH0438,198 Meadow Lane,Meadow Lane,Millpond District,Numi Park,VT,05742,Apartment,1,2011,1835.0,Owns
+HH0439,968 Meadow Lane,Meadow Lane,Pine Ridge,Numi Park,VT,05742,Apartment,3,1897,3137.0,Rents
+HH0440,698 Meadow Lane,Meadow Lane,Millpond District,Numi Park,VT,05742,Single Family,2,1885,2058.0,Owns
+HH0441,704 Meadow Lane,Meadow Lane,Lakeside,Numi Park,VT,05742,Single Family,1,1890,2701.0,Rents
+HH0442,530 Meadow Lane,Meadow Lane,Millpond District,Numi Park,VT,05742,Apartment,4,1952,1853.0,Owns
+HH0443,946 Meadow Lane,Meadow Lane,Millpond District,Numi Park,VT,05742,Apartment,5,1996,1082.0,Owns
+HH0444,396 Meadow Lane,Meadow Lane,Birchwood Estates,Numi Park,VT,05742,Apartment,5,1992,2286.0,Owns
+HH0445,932 Meadow Lane,Meadow Lane,Meadowbrook,Numi Park,VT,05742,Single Family,3,1887,1310.0,Owns
+HH0446,182 Meadow Lane,Meadow Lane,Meadowbrook,Numi Park,VT,05742,Single Family,2,2019,2151.0,Owns
+HH0447,884 Meadow Lane,Meadow Lane,Lakeside,Numi Park,VT,05742,Single Family,5,1930,1326.0,Owns
+HH0448,778 Meadow Lane,Meadow Lane,Birchwood Estates,Numi Park,VT,05742,Condo,2,1951,1228.0,Owns
+HH0449,676 Meadow Lane,Meadow Lane,Old Town,Numi Park,VT,05742,Apartment,2,2012,2109.0,Owns
+HH0450,718 Meadow Lane,Meadow Lane,Birchwood Estates,Numi Park,VT,05742,Single Family,3,1893,2048.0,Owns
+HH0451,402 Meadow Lane,Meadow Lane,Meadowbrook,Numi Park,VT,05742,Apartment,5,1903,906.0,Owns
+HH0452,682 Meadow Lane,Meadow Lane,Pine Ridge,Numi Park,VT,05742,Apartment,2,2003,1460.0,Owns
+HH0453,374 Meadow Lane,Meadow Lane,The Summit,Numi Park,VT,05742,Apartment,3,1923,2626.0,Rents
+HH0454,328 Meadow Lane,Meadow Lane,Valley Commons,Numi Park,VT,05742,Duplex,2,1895,2403.0,Owns
+HH0455,984 Meadow Lane,Meadow Lane,The Summit,Numi Park,VT,05742,Single Family,5,1942,2978.0,Rents
+HH0456,888 Forest Path,Forest Path,Birchwood Estates,Numi Park,VT,05742,Single Family,2,1975,1043.0,Owns
+HH0457,474 Forest Path,Forest Path,Millpond District,Numi Park,VT,05742,Duplex,4,2003,2710.0,Owns
+HH0458,678 Forest Path,Forest Path,Pine Ridge,Numi Park,VT,05742,Apartment,5,1963,2485.0,Owns
+HH0459,24 Forest Path,Forest Path,Valley Commons,Numi Park,VT,05742,Single Family,5,2016,1714.0,Owns
+HH0460,70 Forest Path,Forest Path,Millpond District,Numi Park,VT,05742,Single Family,5,2003,2266.0,Rents
+HH0461,738 Forest Path,Forest Path,Pine Ridge,Numi Park,VT,05742,Apartment,3,1885,1166.0,Rents
+HH0462,158 Forest Path,Forest Path,Pine Ridge,Numi Park,VT,05742,Single Family,5,1923,1599.0,Owns
+HH0463,900 Forest Path,Forest Path,Old Town,Numi Park,VT,05742,Apartment,5,1918,2307.0,Rents
+HH0464,814 Forest Path,Forest Path,The Summit,Numi Park,VT,05742,Single Family,3,2013,2987.0,Owns
+HH0465,926 Forest Path,Forest Path,Meadowbrook,Numi Park,VT,05742,Duplex,1,1886,3035.0,Rents
+HH0466,330 Forest Path,Forest Path,Old Town,Numi Park,VT,05742,Duplex,3,1936,3076.0,Owns
+HH0467,658 Forest Path,Forest Path,Millpond District,Numi Park,VT,05742,Single Family,2,2005,1048.0,Rents
+HH0468,366 Forest Path,Forest Path,Meadowbrook,Numi Park,VT,05742,Condo,4,1900,1262.0,Owns
+HH0469,8 Forest Path,Forest Path,Old Town,Numi Park,VT,05742,Single Family,5,1906,3015.0,Rents
+HH0470,228 Forest Path,Forest Path,Valley Commons,Numi Park,VT,05742,Single Family,1,1900,1937.0,Owns
+HH0471,518 Forest Path,Forest Path,Lakeside,Numi Park,VT,05742,Single Family,2,1987,2757.0,Owns
+HH0472,706 Forest Path,Forest Path,The Summit,Numi Park,VT,05742,Condo,1,1972,1306.0,Owns
+HH0473,584 Forest Path,Forest Path,Valley Commons,Numi Park,VT,05742,Apartment,3,1983,2661.0,Owns
+HH0474,882 Forest Path,Forest Path,Valley Commons,Numi Park,VT,05742,Single Family,2,1912,993.0,Owns
+HH0475,412 Forest Path,Forest Path,Valley Commons,Numi Park,VT,05742,Apartment,4,1951,1262.0,Owns
+HH0476,974 Forest Path,Forest Path,Birchwood Estates,Numi Park,VT,05742,Condo,2,1890,3072.0,Rents
+HH0477,662 Forest Path,Forest Path,Old Town,Numi Park,VT,05742,Apartment,4,1927,1542.0,Rents
+HH0478,672 Forest Path,Forest Path,Lakeside,Numi Park,VT,05742,Duplex,5,1882,2815.0,Owns
+HH0479,20 Forest Path,Forest Path,Lakeside,Numi Park,VT,05742,Single Family,1,2007,2382.0,Owns
+HH0480,218 Forest Path,Forest Path,Meadowbrook,Numi Park,VT,05742,Single Family,1,1921,1880.0,Owns
+HH0481,630 Forest Path,Forest Path,Birchwood Estates,Numi Park,VT,05742,Apartment,1,1894,2320.0,Owns
+HH0482,900 Forest Path,Forest Path,Meadowbrook,Numi Park,VT,05742,Mobile Home,5,1992,2638.0,Owns
+HH0483,372 Forest Path,Forest Path,Birchwood Estates,Numi Park,VT,05742,Single Family,1,1910,1365.0,Owns
+HH0484,744 Forest Path,Forest Path,The Summit,Numi Park,VT,05742,Single Family,3,1953,1902.0,Rents
+HH0485,278 Forest Path,Forest Path,Pine Ridge,Numi Park,VT,05742,Single Family,2,1884,3156.0,Owns
+HH0486,936 Forest Path,Forest Path,Meadowbrook,Numi Park,VT,05742,Single Family,5,1974,2927.0,Rents
+HH0487,450 Forest Path,Forest Path,Pine Ridge,Numi Park,VT,05742,Single Family,2,1883,934.0,Owns
+HH0488,744 Forest Path,Forest Path,Valley Commons,Numi Park,VT,05742,Single Family,4,1901,1198.0,Owns
+HH0489,144 Forest Path,Forest Path,The Summit,Numi Park,VT,05742,Single Family,2,1932,3071.0,Rents
+HH0490,842 Forest Path,Forest Path,Valley Commons,Numi Park,VT,05742,Single Family,4,1906,2219.0,Owns
+HH0491,808 Forest Path,Forest Path,The Summit,Numi Park,VT,05742,Apartment,5,1935,3168.0,Owns
+HH0492,686 Forest Path,Forest Path,Lakeside,Numi Park,VT,05742,Single Family,2,2021,2395.0,Owns
+HH0493,306 Forest Path,Forest Path,Meadowbrook,Numi Park,VT,05742,Apartment,4,1920,1744.0,Rents
+HH0494,914 Forest Path,Forest Path,Millpond District,Numi Park,VT,05742,Apartment,2,2001,2507.0,Owns
+HH0495,440 Forest Path,Forest Path,Pine Ridge,Numi Park,VT,05742,Apartment,2,1951,2885.0,Rents
+HH0496,668 Forest Path,Forest Path,Valley Commons,Numi Park,VT,05742,Apartment,1,1950,2845.0,Owns
+HH0497,644 Forest Path,Forest Path,Pine Ridge,Numi Park,VT,05742,Single Family,4,2002,1861.0,Owns
+HH0498,114 Forest Path,Forest Path,Valley Commons,Numi Park,VT,05742,Mobile Home,3,1926,3195.0,Rents
+HH0499,492 Forest Path,Forest Path,Millpond District,Numi Park,VT,05742,Single Family,5,1945,2310.0,Owns
+HH0500,424 Forest Path,Forest Path,Pine Ridge,Numi Park,VT,05742,Single Family,3,2013,1786.0,Owns
+HH0501,888 Forest Path,Forest Path,Lakeside,Numi Park,VT,05742,Single Family,1,1954,3105.0,Rents
+HH0502,44 Forest Path,Forest Path,Meadowbrook,Numi Park,VT,05742,Single Family,2,1888,1248.0,Owns
+HH0503,620 Cobblestone Way,Cobblestone Way,The Summit,Numi Park,VT,05742,Single Family,4,1920,1281.0,Owns
+HH0504,694 Cobblestone Way,Cobblestone Way,The Summit,Numi Park,VT,05742,Condo,1,1934,1950.0,Owns
+HH0505,50 Cobblestone Way,Cobblestone Way,Pine Ridge,Numi Park,VT,05742,Apartment,3,1961,1611.0,Rents
+HH0506,896 Cobblestone Way,Cobblestone Way,Birchwood Estates,Numi Park,VT,05742,Single Family,1,1988,1032.0,Owns
+HH0507,336 Cobblestone Way,Cobblestone Way,Meadowbrook,Numi Park,VT,05742,Apartment,4,1918,1877.0,Owns
+HH0508,926 Cobblestone Way,Cobblestone Way,Millpond District,Numi Park,VT,05742,Condo,5,1948,1527.0,Rents
+HH0509,348 Cobblestone Way,Cobblestone Way,Millpond District,Numi Park,VT,05742,Single Family,3,1961,2376.0,Owns
+HH0510,244 Cobblestone Way,Cobblestone Way,Valley Commons,Numi Park,VT,05742,Duplex,4,1978,1539.0,Owns
+HH0511,630 Cobblestone Way,Cobblestone Way,Birchwood Estates,Numi Park,VT,05742,Duplex,4,1951,1188.0,Owns
+HH0512,104 Cobblestone Way,Cobblestone Way,Birchwood Estates,Numi Park,VT,05742,Single Family,1,1932,2658.0,Rents
+HH0513,94 Cobblestone Way,Cobblestone Way,Pine Ridge,Numi Park,VT,05742,Duplex,2,1880,2603.0,Owns
+HH0514,76 Cobblestone Way,Cobblestone Way,Lakeside,Numi Park,VT,05742,Single Family,4,1896,1656.0,Rents
+HH0515,774 Cobblestone Way,Cobblestone Way,Lakeside,Numi Park,VT,05742,Apartment,2,1930,1730.0,Owns
+HH0516,48 Cobblestone Way,Cobblestone Way,Birchwood Estates,Numi Park,VT,05742,Single Family,2,1946,1931.0,Rents
+HH0517,590 Cobblestone Way,Cobblestone Way,Lakeside,Numi Park,VT,05742,Condo,4,1991,2213.0,Rents
+HH0518,986 Cobblestone Way,Cobblestone Way,Millpond District,Numi Park,VT,05742,Apartment,2,1970,1237.0,Owns
+HH0519,240 Cobblestone Way,Cobblestone Way,Meadowbrook,Numi Park,VT,05742,Single Family,4,1923,1014.0,Owns
+HH0520,18 Cobblestone Way,Cobblestone Way,Birchwood Estates,Numi Park,VT,05742,Apartment,3,1936,1632.0,Owns
+HH0521,984 Willow Creek Drive,Willow Creek Drive,Valley Commons,Numi Park,VT,05742,Apartment,2,1961,2943.0,Owns
+HH0522,362 Willow Creek Drive,Willow Creek Drive,Valley Commons,Numi Park,VT,05742,Single Family,3,1882,1195.0,Owns
+HH0523,176 Willow Creek Drive,Willow Creek Drive,The Summit,Numi Park,VT,05742,Single Family,2,1912,1480.0,Owns
+HH0524,676 Willow Creek Drive,Willow Creek Drive,Valley Commons,Numi Park,VT,05742,Apartment,3,1952,2382.0,Owns
+HH0525,468 Willow Creek Drive,Willow Creek Drive,Meadowbrook,Numi Park,VT,05742,Single Family,5,1990,1039.0,Owns
+HH0526,390 Willow Creek Drive,Willow Creek Drive,Valley Commons,Numi Park,VT,05742,Single Family,3,1922,1056.0,Rents
+HH0527,690 Willow Creek Drive,Willow Creek Drive,Lakeside,Numi Park,VT,05742,Apartment,3,1942,1013.0,Owns
+HH0528,266 Willow Creek Drive,Willow Creek Drive,Valley Commons,Numi Park,VT,05742,Duplex,4,1925,1688.0,Owns
+HH0529,456 Willow Creek Drive,Willow Creek Drive,Pine Ridge,Numi Park,VT,05742,Mobile Home,1,1950,1345.0,Owns
+HH0530,132 Willow Creek Drive,Willow Creek Drive,Valley Commons,Numi Park,VT,05742,Apartment,5,1880,1305.0,Owns
+HH0531,828 Willow Creek Drive,Willow Creek Drive,Lakeside,Numi Park,VT,05742,Single Family,5,1990,1459.0,Rents
+HH0532,462 Willow Creek Drive,Willow Creek Drive,Millpond District,Numi Park,VT,05742,Mobile Home,5,1976,2534.0,Owns
+HH0533,100 Willow Creek Drive,Willow Creek Drive,Birchwood Estates,Numi Park,VT,05742,Duplex,2,1913,1261.0,Owns
+HH0534,510 Willow Creek Drive,Willow Creek Drive,Old Town,Numi Park,VT,05742,Duplex,3,1928,1132.0,Owns
+HH0535,146 Willow Creek Drive,Willow Creek Drive,Pine Ridge,Numi Park,VT,05742,Single Family,1,1928,3167.0,Owns
+HH0536,326 Willow Creek Drive,Willow Creek Drive,Pine Ridge,Numi Park,VT,05742,Condo,5,1967,1582.0,Owns
+HH0537,788 Willow Creek Drive,Willow Creek Drive,Pine Ridge,Numi Park,VT,05742,Single Family,1,1908,1103.0,Rents
+HH0538,106 Willow Creek Drive,Willow Creek Drive,The Summit,Numi Park,VT,05742,Single Family,3,1965,951.0,Owns
+HH0539,194 Willow Creek Drive,Willow Creek Drive,Pine Ridge,Numi Park,VT,05742,Single Family,4,1946,922.0,Owns
+HH0540,270 Willow Creek Drive,Willow Creek Drive,Millpond District,Numi Park,VT,05742,Single Family,1,1940,1128.0,Owns
+HH0541,572 Willow Creek Drive,Willow Creek Drive,The Summit,Numi Park,VT,05742,Condo,2,2013,2308.0,Owns
+HH0542,940 Willow Creek Drive,Willow Creek Drive,Millpond District,Numi Park,VT,05742,Apartment,3,2022,2187.0,Rents
+HH0543,334 Willow Creek Drive,Willow Creek Drive,Birchwood Estates,Numi Park,VT,05742,Single Family,3,1983,2813.0,Owns
+HH0544,806 Willow Creek Drive,Willow Creek Drive,The Summit,Numi Park,VT,05742,Single Family,4,1998,3037.0,Owns
+HH0545,292 Willow Creek Drive,Willow Creek Drive,Pine Ridge,Numi Park,VT,05742,Apartment,4,1954,2532.0,Owns
+HH0546,342 Willow Creek Drive,Willow Creek Drive,Old Town,Numi Park,VT,05742,Mobile Home,2,1974,1665.0,Owns
+HH0547,808 Willow Creek Drive,Willow Creek Drive,Pine Ridge,Numi Park,VT,05742,Apartment,2,1903,1474.0,Owns
+HH0548,648 Willow Creek Drive,Willow Creek Drive,Pine Ridge,Numi Park,VT,05742,Single Family,5,1982,1863.0,Rents
+HH0549,174 Willow Creek Drive,Willow Creek Drive,Pine Ridge,Numi Park,VT,05742,Apartment,2,1950,1516.0,Owns
+HH0550,210 Willow Creek Drive,Willow Creek Drive,Birchwood Estates,Numi Park,VT,05742,Duplex,5,2015,1874.0,Owns
+HH0551,796 Willow Creek Drive,Willow Creek Drive,Birchwood Estates,Numi Park,VT,05742,Duplex,1,1992,2458.0,Rents
+HH0552,600 Willow Creek Drive,Willow Creek Drive,The Summit,Numi Park,VT,05742,Single Family,5,1940,2582.0,Rents
+HH0553,214 Willow Creek Drive,Willow Creek Drive,Valley Commons,Numi Park,VT,05742,Single Family,4,2019,3009.0,Owns
+HH0554,678 Willow Creek Drive,Willow Creek Drive,Meadowbrook,Numi Park,VT,05742,Single Family,2,1923,980.0,Owns
+HH0555,110 Willow Creek Drive,Willow Creek Drive,Birchwood Estates,Numi Park,VT,05742,Single Family,5,1985,2491.0,Owns
+HH0556,122 Willow Creek Drive,Willow Creek Drive,Meadowbrook,Numi Park,VT,05742,Single Family,5,1922,860.0,Owns
+HH0557,956 Willow Creek Drive,Willow Creek Drive,Millpond District,Numi Park,VT,05742,Apartment,2,1970,2376.0,Owns
+HH0558,748 Willow Creek Drive,Willow Creek Drive,Pine Ridge,Numi Park,VT,05742,Duplex,2,1990,2489.0,Rents
+HH0559,728 Willow Creek Drive,Willow Creek Drive,Meadowbrook,Numi Park,VT,05742,Single Family,3,1896,2631.0,Owns
+HH0560,594 Willow Creek Drive,Willow Creek Drive,The Summit,Numi Park,VT,05742,Condo,3,2019,1292.0,Owns
+HH0561,364 Willow Creek Drive,Willow Creek Drive,Lakeside,Numi Park,VT,05742,Single Family,4,1969,851.0,Owns
+HH0562,396 Willow Creek Drive,Willow Creek Drive,Lakeside,Numi Park,VT,05742,Single Family,5,1933,873.0,Owns
+HH0563,360 Willow Creek Drive,Willow Creek Drive,Valley Commons,Numi Park,VT,05742,Condo,1,1999,1535.0,Owns
+HH0564,822 Willow Creek Drive,Willow Creek Drive,Meadowbrook,Numi Park,VT,05742,Single Family,3,2018,1046.0,Owns
+HH0565,280 Willow Creek Drive,Willow Creek Drive,Pine Ridge,Numi Park,VT,05742,Single Family,4,1945,1135.0,Owns
+HH0566,880 Willow Creek Drive,Willow Creek Drive,Meadowbrook,Numi Park,VT,05742,Single Family,4,1932,2630.0,Owns
+HH0567,556 Willow Creek Drive,Willow Creek Drive,Millpond District,Numi Park,VT,05742,Single Family,5,1897,1103.0,Owns
+HH0568,534 Willow Creek Drive,Willow Creek Drive,Millpond District,Numi Park,VT,05742,Single Family,5,1937,2973.0,Rents
+HH0569,374 Willow Creek Drive,Willow Creek Drive,Birchwood Estates,Numi Park,VT,05742,Duplex,1,1936,2411.0,Owns
+HH0570,24 Willow Creek Drive,Willow Creek Drive,Old Town,Numi Park,VT,05742,Single Family,1,1950,2712.0,Rents
+HH0571,818 Willow Creek Drive,Willow Creek Drive,The Summit,Numi Park,VT,05742,Condo,2,2005,1100.0,Rents
+HH0572,348 Sunrise Blvd,Sunrise Blvd,Pine Ridge,Numi Park,VT,05742,Duplex,1,1910,1414.0,Rents
+HH0573,908 Sunrise Blvd,Sunrise Blvd,Valley Commons,Numi Park,VT,05742,Single Family,2,1902,2688.0,Owns
+HH0574,450 Sunrise Blvd,Sunrise Blvd,Millpond District,Numi Park,VT,05742,Single Family,3,1962,1234.0,Rents
+HH0575,588 Sunrise Blvd,Sunrise Blvd,Valley Commons,Numi Park,VT,05742,Single Family,3,1995,2535.0,Owns
+HH0576,826 Sunrise Blvd,Sunrise Blvd,Old Town,Numi Park,VT,05742,Apartment,3,1932,2162.0,Owns
+HH0577,682 Sunrise Blvd,Sunrise Blvd,Meadowbrook,Numi Park,VT,05742,Single Family,4,1926,831.0,Owns
+HH0578,756 Sunrise Blvd,Sunrise Blvd,Pine Ridge,Numi Park,VT,05742,Condo,5,1959,2885.0,Owns
+HH0579,186 Sunrise Blvd,Sunrise Blvd,Valley Commons,Numi Park,VT,05742,Apartment,4,1950,1013.0,Rents
+HH0580,144 Sunrise Blvd,Sunrise Blvd,Birchwood Estates,Numi Park,VT,05742,Single Family,2,1933,2994.0,Owns
+HH0581,802 Sunrise Blvd,Sunrise Blvd,Lakeside,Numi Park,VT,05742,Single Family,3,1998,1428.0,Owns
+HH0582,408 Sunrise Blvd,Sunrise Blvd,Meadowbrook,Numi Park,VT,05742,Single Family,1,1922,1431.0,Owns
+HH0583,150 Sunrise Blvd,Sunrise Blvd,Pine Ridge,Numi Park,VT,05742,Single Family,2,1918,1474.0,Owns
+HH0584,552 Sunrise Blvd,Sunrise Blvd,Lakeside,Numi Park,VT,05742,Condo,5,1884,2037.0,Owns
+HH0585,214 Sunrise Blvd,Sunrise Blvd,The Summit,Numi Park,VT,05742,Single Family,1,1893,1191.0,Rents
+HH0586,498 Sunrise Blvd,Sunrise Blvd,Lakeside,Numi Park,VT,05742,Single Family,5,1901,1884.0,Owns
+HH0587,824 Sunrise Blvd,Sunrise Blvd,Meadowbrook,Numi Park,VT,05742,Apartment,2,1950,1550.0,Owns
+HH0588,790 Sunrise Blvd,Sunrise Blvd,Valley Commons,Numi Park,VT,05742,Condo,2,1885,860.0,Owns
+HH0589,930 Sunrise Blvd,Sunrise Blvd,Lakeside,Numi Park,VT,05742,Apartment,5,1881,1546.0,Owns
+HH0590,930 Sunrise Blvd,Sunrise Blvd,Lakeside,Numi Park,VT,05742,Single Family,5,2022,2157.0,Owns
+HH0591,176 Sunrise Blvd,Sunrise Blvd,Meadowbrook,Numi Park,VT,05742,Single Family,5,2017,2277.0,Owns
+HH0592,944 Autumn Ridge Road,Autumn Ridge Road,Millpond District,Numi Park,VT,05742,Single Family,3,1914,2586.0,Rents
+HH0593,742 Autumn Ridge Road,Autumn Ridge Road,Lakeside,Numi Park,VT,05742,Single Family,4,1947,1584.0,Owns
+HH0594,374 Autumn Ridge Road,Autumn Ridge Road,Valley Commons,Numi Park,VT,05742,Condo,2,1941,839.0,Owns
+HH0595,704 Autumn Ridge Road,Autumn Ridge Road,Valley Commons,Numi Park,VT,05742,Apartment,1,2001,2830.0,Owns
+HH0596,208 Autumn Ridge Road,Autumn Ridge Road,Millpond District,Numi Park,VT,05742,Single Family,3,1941,2975.0,Owns
+HH0597,422 Autumn Ridge Road,Autumn Ridge Road,Valley Commons,Numi Park,VT,05742,Duplex,5,1953,1456.0,Owns
+HH0598,188 Autumn Ridge Road,Autumn Ridge Road,Birchwood Estates,Numi Park,VT,05742,Condo,5,1924,1137.0,Rents
+HH0599,106 Autumn Ridge Road,Autumn Ridge Road,Valley Commons,Numi Park,VT,05742,Single Family,4,1941,1611.0,Rents
+HH0600,176 Autumn Ridge Road,Autumn Ridge Road,Lakeside,Numi Park,VT,05742,Single Family,3,1906,2640.0,Owns
+HH0601,438 Autumn Ridge Road,Autumn Ridge Road,Lakeside,Numi Park,VT,05742,Single Family,3,1889,1533.0,Owns
+HH0602,154 Autumn Ridge Road,Autumn Ridge Road,The Summit,Numi Park,VT,05742,Single Family,2,1909,2233.0,Owns
+HH0603,678 Autumn Ridge Road,Autumn Ridge Road,Lakeside,Numi Park,VT,05742,Single Family,3,1899,2418.0,Rents
+HH0604,910 Autumn Ridge Road,Autumn Ridge Road,Lakeside,Numi Park,VT,05742,Single Family,2,1969,3066.0,Owns
+HH0605,618 Autumn Ridge Road,Autumn Ridge Road,Valley Commons,Numi Park,VT,05742,Apartment,5,2005,1617.0,Rents
+HH0606,852 Autumn Ridge Road,Autumn Ridge Road,Valley Commons,Numi Park,VT,05742,Single Family,5,1981,803.0,Owns
+HH0607,658 Autumn Ridge Road,Autumn Ridge Road,Lakeside,Numi Park,VT,05742,Single Family,4,1960,1110.0,Owns
+HH0608,862 Autumn Ridge Road,Autumn Ridge Road,Valley Commons,Numi Park,VT,05742,Apartment,3,1988,3087.0,Owns
+HH0609,942 Autumn Ridge Road,Autumn Ridge Road,Valley Commons,Numi Park,VT,05742,Apartment,3,1887,2865.0,Rents
+HH0610,418 Autumn Ridge Road,Autumn Ridge Road,The Summit,Numi Park,VT,05742,Single Family,3,1987,1139.0,Rents
+HH0611,142 Autumn Ridge Road,Autumn Ridge Road,Pine Ridge,Numi Park,VT,05742,Single Family,4,1975,2376.0,Rents
+HH0612,374 Autumn Ridge Road,Autumn Ridge Road,Old Town,Numi Park,VT,05742,Single Family,1,1941,3192.0,Owns
+HH0613,296 Autumn Ridge Road,Autumn Ridge Road,Valley Commons,Numi Park,VT,05742,Apartment,3,1986,2058.0,Owns
+HH0614,316 Autumn Ridge Road,Autumn Ridge Road,Millpond District,Numi Park,VT,05742,Apartment,1,2014,3025.0,Owns
+HH0615,410 Autumn Ridge Road,Autumn Ridge Road,Lakeside,Numi Park,VT,05742,Single Family,4,1971,1060.0,Owns
+HH0616,494 Autumn Ridge Road,Autumn Ridge Road,The Summit,Numi Park,VT,05742,Single Family,5,1965,1399.0,Owns
+HH0617,6 Autumn Ridge Road,Autumn Ridge Road,Pine Ridge,Numi Park,VT,05742,Apartment,3,1971,2709.0,Owns
+HH0618,822 Autumn Ridge Road,Autumn Ridge Road,Millpond District,Numi Park,VT,05742,Single Family,4,1919,1146.0,Owns
+HH0619,282 Autumn Ridge Road,Autumn Ridge Road,Valley Commons,Numi Park,VT,05742,Condo,5,1966,913.0,Owns
+HH0620,810 Autumn Ridge Road,Autumn Ridge Road,The Summit,Numi Park,VT,05742,Single Family,3,2010,1628.0,Owns
+HH0621,134 Autumn Ridge Road,Autumn Ridge Road,Pine Ridge,Numi Park,VT,05742,Single Family,3,1892,2935.0,Owns
+HH0622,532 Autumn Ridge Road,Autumn Ridge Road,Old Town,Numi Park,VT,05742,Apartment,1,1953,1028.0,Owns
+HH0623,566 Autumn Ridge Road,Autumn Ridge Road,The Summit,Numi Park,VT,05742,Single Family,4,1997,1932.0,Owns
+HH0624,970 Autumn Ridge Road,Autumn Ridge Road,Millpond District,Numi Park,VT,05742,Single Family,3,2019,3158.0,Rents
+HH0625,86 Autumn Ridge Road,Autumn Ridge Road,Meadowbrook,Numi Park,VT,05742,Duplex,5,1950,1698.0,Owns
+HH0626,98 Autumn Ridge Road,Autumn Ridge Road,Meadowbrook,Numi Park,VT,05742,Duplex,1,1920,1484.0,Owns
+HH0627,254 Autumn Ridge Road,Autumn Ridge Road,Lakeside,Numi Park,VT,05742,Single Family,2,2006,1828.0,Owns
+HH0628,840 Autumn Ridge Road,Autumn Ridge Road,Birchwood Estates,Numi Park,VT,05742,Single Family,3,1982,2676.0,Owns
+HH0629,464 Autumn Ridge Road,Autumn Ridge Road,Birchwood Estates,Numi Park,VT,05742,Single Family,2,1976,2880.0,Owns
+HH0630,792 Autumn Ridge Road,Autumn Ridge Road,Valley Commons,Numi Park,VT,05742,Apartment,3,1947,2442.0,Owns
+HH0631,832 Autumn Ridge Road,Autumn Ridge Road,Birchwood Estates,Numi Park,VT,05742,Apartment,1,1887,3047.0,Owns
+HH0632,686 Autumn Ridge Road,Autumn Ridge Road,Birchwood Estates,Numi Park,VT,05742,Single Family,3,1939,2874.0,Owns
+HH0633,526 Autumn Ridge Road,Autumn Ridge Road,Old Town,Numi Park,VT,05742,Condo,4,2000,1104.0,Rents
+HH0634,426 Autumn Ridge Road,Autumn Ridge Road,Valley Commons,Numi Park,VT,05742,Apartment,2,1919,1561.0,Owns
+HH0635,872 Autumn Ridge Road,Autumn Ridge Road,Lakeside,Numi Park,VT,05742,Single Family,5,1966,1345.0,Owns
+HH0636,780 Autumn Ridge Road,Autumn Ridge Road,Old Town,Numi Park,VT,05742,Apartment,4,1951,3015.0,Owns
+HH0637,818 Autumn Ridge Road,Autumn Ridge Road,Meadowbrook,Numi Park,VT,05742,Duplex,1,1922,1991.0,Owns
+HH0638,446 Autumn Ridge Road,Autumn Ridge Road,The Summit,Numi Park,VT,05742,Single Family,4,1883,2334.0,Owns
+HH0639,306 Autumn Ridge Road,Autumn Ridge Road,Millpond District,Numi Park,VT,05742,Apartment,5,1973,808.0,Rents
+HH0640,648 Ironwood Street,Ironwood Street,The Summit,Numi Park,VT,05742,Duplex,5,1938,957.0,Owns
+HH0641,878 Ironwood Street,Ironwood Street,Pine Ridge,Numi Park,VT,05742,Apartment,4,2013,2492.0,Owns
+HH0642,374 Ironwood Street,Ironwood Street,Millpond District,Numi Park,VT,05742,Apartment,4,1913,2938.0,Rents
+HH0643,158 Ironwood Street,Ironwood Street,Pine Ridge,Numi Park,VT,05742,Apartment,3,1933,1298.0,Owns
+HH0644,400 Ironwood Street,Ironwood Street,Lakeside,Numi Park,VT,05742,Single Family,1,1889,1268.0,Owns
+HH0645,416 Ironwood Street,Ironwood Street,Valley Commons,Numi Park,VT,05742,Single Family,1,1962,2022.0,Owns
+HH0646,498 Ironwood Street,Ironwood Street,Meadowbrook,Numi Park,VT,05742,Single Family,3,1903,934.0,Owns
+HH0647,890 Ironwood Street,Ironwood Street,Valley Commons,Numi Park,VT,05742,Apartment,2,1891,1792.0,Owns
+HH0648,922 Ironwood Street,Ironwood Street,Old Town,Numi Park,VT,05742,Single Family,2,1951,2076.0,Owns
+HH0649,308 Ironwood Street,Ironwood Street,Birchwood Estates,Numi Park,VT,05742,Single Family,5,1999,1921.0,Owns
+HH0650,660 Ironwood Street,Ironwood Street,Birchwood Estates,Numi Park,VT,05742,Single Family,3,1941,1449.0,Owns
+HH0651,278 Ironwood Street,Ironwood Street,The Summit,Numi Park,VT,05742,Single Family,3,1943,2832.0,Owns
+HH0652,166 Ironwood Street,Ironwood Street,Pine Ridge,Numi Park,VT,05742,Single Family,2,1908,2460.0,Owns
+HH0653,588 Ironwood Street,Ironwood Street,Millpond District,Numi Park,VT,05742,Single Family,3,1926,2530.0,Owns
+HH0654,26 Ironwood Street,Ironwood Street,Meadowbrook,Numi Park,VT,05742,Single Family,3,1885,2888.0,Rents
+HH0655,330 Ironwood Street,Ironwood Street,Old Town,Numi Park,VT,05742,Apartment,3,1960,2643.0,Owns
+HH0656,846 Ironwood Street,Ironwood Street,Lakeside,Numi Park,VT,05742,Single Family,5,1964,3117.0,Owns
+HH0657,252 Ironwood Street,Ironwood Street,Birchwood Estates,Numi Park,VT,05742,Single Family,4,1939,1831.0,Rents
+HH0658,778 Ironwood Street,Ironwood Street,Lakeside,Numi Park,VT,05742,Single Family,1,1882,877.0,Owns
+HH0659,536 Ironwood Street,Ironwood Street,The Summit,Numi Park,VT,05742,Single Family,1,1947,1820.0,Owns
+HH0660,718 Ironwood Street,Ironwood Street,Millpond District,Numi Park,VT,05742,Apartment,3,1928,2916.0,Owns
+HH0661,658 Clover Field Lane,Clover Field Lane,Meadowbrook,Numi Park,VT,05742,Single Family,3,1920,3161.0,Rents
+HH0662,678 Clover Field Lane,Clover Field Lane,Lakeside,Numi Park,VT,05742,Single Family,1,1975,1591.0,Rents
+HH0663,88 Clover Field Lane,Clover Field Lane,Pine Ridge,Numi Park,VT,05742,Apartment,4,1926,1495.0,Rents
+HH0664,776 Clover Field Lane,Clover Field Lane,Pine Ridge,Numi Park,VT,05742,Single Family,4,1923,1580.0,Rents
+HH0665,806 Clover Field Lane,Clover Field Lane,Pine Ridge,Numi Park,VT,05742,Single Family,2,2017,2957.0,Rents
+HH0666,144 Clover Field Lane,Clover Field Lane,Meadowbrook,Numi Park,VT,05742,Single Family,1,2018,2900.0,Rents
+HH0667,354 Clover Field Lane,Clover Field Lane,Millpond District,Numi Park,VT,05742,Single Family,2,1947,2269.0,Owns
+HH0668,648 Clover Field Lane,Clover Field Lane,Birchwood Estates,Numi Park,VT,05742,Duplex,2,1916,2824.0,Owns
+HH0669,232 Clover Field Lane,Clover Field Lane,Birchwood Estates,Numi Park,VT,05742,Single Family,2,2013,825.0,Owns
+HH0670,472 Clover Field Lane,Clover Field Lane,Birchwood Estates,Numi Park,VT,05742,Single Family,2,1993,2369.0,Owns
+HH0671,714 Clover Field Lane,Clover Field Lane,Lakeside,Numi Park,VT,05742,Single Family,3,1980,2986.0,Owns
+HH0672,794 Clover Field Lane,Clover Field Lane,Old Town,Numi Park,VT,05742,Apartment,2,1882,2776.0,Rents
+HH0673,244 Clover Field Lane,Clover Field Lane,Meadowbrook,Numi Park,VT,05742,Apartment,5,1976,1024.0,Owns
+HH0674,120 Clover Field Lane,Clover Field Lane,Old Town,Numi Park,VT,05742,Single Family,3,1961,2262.0,Owns
+HH0675,374 Clover Field Lane,Clover Field Lane,Old Town,Numi Park,VT,05742,Apartment,4,1969,3004.0,Owns
+HH0676,788 Clover Field Lane,Clover Field Lane,Old Town,Numi Park,VT,05742,Apartment,3,1965,2941.0,Rents
+HH0677,978 Clover Field Lane,Clover Field Lane,Millpond District,Numi Park,VT,05742,Single Family,1,1885,1189.0,Owns
+HH0678,800 Clover Field Lane,Clover Field Lane,Birchwood Estates,Numi Park,VT,05742,Single Family,5,1962,909.0,Owns
+HH0679,784 Clover Field Lane,Clover Field Lane,Millpond District,Numi Park,VT,05742,Single Family,3,1940,1690.0,Owns
+HH0680,512 Clover Field Lane,Clover Field Lane,Pine Ridge,Numi Park,VT,05742,Duplex,5,1993,2399.0,Owns
+HH0681,144 Clover Field Lane,Clover Field Lane,The Summit,Numi Park,VT,05742,Apartment,1,1883,1756.0,Owns
+HH0682,826 Clover Field Lane,Clover Field Lane,Birchwood Estates,Numi Park,VT,05742,Single Family,4,1891,866.0,Rents
+HH0683,864 Misty Hollow,Misty Hollow,Lakeside,Numi Park,VT,05742,Single Family,4,1888,1754.0,Owns
+HH0684,294 Misty Hollow,Misty Hollow,The Summit,Numi Park,VT,05742,Condo,1,1936,1383.0,Owns
+HH0685,808 Misty Hollow,Misty Hollow,Valley Commons,Numi Park,VT,05742,Condo,1,1973,1639.0,Owns
+HH0686,382 Misty Hollow,Misty Hollow,Meadowbrook,Numi Park,VT,05742,Single Family,1,1950,3027.0,Rents
+HH0687,480 Misty Hollow,Misty Hollow,Lakeside,Numi Park,VT,05742,Single Family,1,2005,2487.0,Owns
+HH0688,994 Misty Hollow,Misty Hollow,Old Town,Numi Park,VT,05742,Single Family,3,1940,2186.0,Owns
+HH0689,790 Misty Hollow,Misty Hollow,Pine Ridge,Numi Park,VT,05742,Single Family,1,1946,1803.0,Owns
+HH0690,382 Misty Hollow,Misty Hollow,Birchwood Estates,Numi Park,VT,05742,Single Family,5,1943,1118.0,Owns
+HH0691,370 Misty Hollow,Misty Hollow,Valley Commons,Numi Park,VT,05742,Single Family,4,1895,2651.0,Owns
+HH0692,564 Misty Hollow,Misty Hollow,The Summit,Numi Park,VT,05742,Single Family,2,1888,1175.0,Rents
+HH0693,540 Misty Hollow,Misty Hollow,The Summit,Numi Park,VT,05742,Single Family,5,2007,3172.0,Owns
+HH0694,352 Misty Hollow,Misty Hollow,Meadowbrook,Numi Park,VT,05742,Condo,1,1965,1900.0,Owns
+HH0695,340 Misty Hollow,Misty Hollow,Pine Ridge,Numi Park,VT,05742,Apartment,5,2019,1753.0,Owns
+HH0696,882 Misty Hollow,Misty Hollow,Valley Commons,Numi Park,VT,05742,Apartment,2,1984,2625.0,Owns
+HH0697,402 Misty Hollow,Misty Hollow,Valley Commons,Numi Park,VT,05742,Duplex,5,1949,3191.0,Owns
+HH0698,660 Misty Hollow,Misty Hollow,Pine Ridge,Numi Park,VT,05742,Condo,1,1991,1380.0,Owns
+HH0699,616 Misty Hollow,Misty Hollow,Millpond District,Numi Park,VT,05742,Duplex,2,1921,2841.0,Rents
+HH0700,718 Misty Hollow,Misty Hollow,Old Town,Numi Park,VT,05742,Condo,5,1945,2720.0,Rents
+HH0701,472 Misty Hollow,Misty Hollow,Lakeside,Numi Park,VT,05742,Single Family,5,1887,880.0,Owns
+HH0702,632 Misty Hollow,Misty Hollow,Lakeside,Numi Park,VT,05742,Apartment,4,1939,1187.0,Rents
+HH0703,36 Misty Hollow,Misty Hollow,Old Town,Numi Park,VT,05742,Single Family,1,1961,1020.0,Rents
+HH0704,768 Misty Hollow,Misty Hollow,Millpond District,Numi Park,VT,05742,Single Family,2,2007,1636.0,Owns
+HH0705,368 Misty Hollow,Misty Hollow,Millpond District,Numi Park,VT,05742,Apartment,2,1992,1145.0,Owns
+HH0706,398 Misty Hollow,Misty Hollow,Old Town,Numi Park,VT,05742,Single Family,3,2016,2825.0,Owns
+HH0707,616 Misty Hollow,Misty Hollow,Old Town,Numi Park,VT,05742,Single Family,3,1919,1134.0,Owns
+HH0708,844 Misty Hollow,Misty Hollow,Pine Ridge,Numi Park,VT,05742,Single Family,2,2021,1846.0,Rents
+HH0709,112 Misty Hollow,Misty Hollow,Millpond District,Numi Park,VT,05742,Single Family,5,2004,3178.0,Rents
+HH0710,418 Misty Hollow,Misty Hollow,Valley Commons,Numi Park,VT,05742,Apartment,1,1979,2006.0,Owns
+HH0711,214 Misty Hollow,Misty Hollow,Millpond District,Numi Park,VT,05742,Single Family,2,1961,1007.0,Owns
+HH0712,182 Harbor View Road,Harbor View Road,Old Town,Numi Park,VT,05742,Single Family,3,1906,2991.0,Owns
+HH0713,306 Harbor View Road,Harbor View Road,Pine Ridge,Numi Park,VT,05742,Apartment,2,1996,2789.0,Owns
+HH0714,596 Harbor View Road,Harbor View Road,Meadowbrook,Numi Park,VT,05742,Apartment,4,1972,2413.0,Rents
+HH0715,808 Harbor View Road,Harbor View Road,Birchwood Estates,Numi Park,VT,05742,Apartment,1,2021,2549.0,Owns
+HH0716,24 Harbor View Road,Harbor View Road,Lakeside,Numi Park,VT,05742,Single Family,3,1945,1900.0,Owns
+HH0717,582 Harbor View Road,Harbor View Road,Meadowbrook,Numi Park,VT,05742,Single Family,4,1936,2281.0,Owns
+HH0718,794 Harbor View Road,Harbor View Road,The Summit,Numi Park,VT,05742,Single Family,1,1886,1450.0,Owns
+HH0719,890 Harbor View Road,Harbor View Road,Lakeside,Numi Park,VT,05742,Single Family,2,1960,2344.0,Owns
+HH0720,466 Harbor View Road,Harbor View Road,Millpond District,Numi Park,VT,05742,Mobile Home,3,1985,1373.0,Owns
+HH0721,990 Harbor View Road,Harbor View Road,Birchwood Estates,Numi Park,VT,05742,Single Family,3,1949,916.0,Owns
+HH0722,394 Harbor View Road,Harbor View Road,Valley Commons,Numi Park,VT,05742,Apartment,2,1991,911.0,Rents
+HH0723,230 Harbor View Road,Harbor View Road,Meadowbrook,Numi Park,VT,05742,Mobile Home,5,2020,1165.0,Rents
+HH0724,610 Harbor View Road,Harbor View Road,Millpond District,Numi Park,VT,05742,Apartment,5,1950,3036.0,Owns
+HH0725,886 Harbor View Road,Harbor View Road,Lakeside,Numi Park,VT,05742,Single Family,5,1951,1735.0,Owns
+HH0726,66 Harbor View Road,Harbor View Road,Birchwood Estates,Numi Park,VT,05742,Condo,5,1904,1297.0,Rents
+HH0727,630 Harbor View Road,Harbor View Road,Millpond District,Numi Park,VT,05742,Single Family,5,1970,2599.0,Owns
+HH0728,76 Harbor View Road,Harbor View Road,Old Town,Numi Park,VT,05742,Single Family,5,1992,1358.0,Rents
+HH0729,450 Harbor View Road,Harbor View Road,Lakeside,Numi Park,VT,05742,Single Family,3,1929,869.0,Owns
+HH0730,754 Harbor View Road,Harbor View Road,Pine Ridge,Numi Park,VT,05742,Single Family,2,1923,1235.0,Owns
+HH0731,248 Harbor View Road,Harbor View Road,Millpond District,Numi Park,VT,05742,Condo,5,1929,1031.0,Rents
+HH0732,886 Harbor View Road,Harbor View Road,Lakeside,Numi Park,VT,05742,Single Family,5,1994,3061.0,Owns
+HH0733,292 Harbor View Road,Harbor View Road,Meadowbrook,Numi Park,VT,05742,Single Family,2,1884,2660.0,Owns
+HH0734,790 Harbor View Road,Harbor View Road,Birchwood Estates,Numi Park,VT,05742,Duplex,5,1918,2211.0,Owns
+HH0735,794 Harbor View Road,Harbor View Road,Lakeside,Numi Park,VT,05742,Condo,5,1963,2580.0,Owns
+HH0736,194 Harbor View Road,Harbor View Road,Lakeside,Numi Park,VT,05742,Apartment,4,1912,2949.0,Owns
+HH0737,324 Harbor View Road,Harbor View Road,Lakeside,Numi Park,VT,05742,Single Family,2,1926,2354.0,Owns
+HH0738,462 Stonegate Drive,Stonegate Drive,Pine Ridge,Numi Park,VT,05742,Apartment,5,1880,976.0,Owns
+HH0739,934 Stonegate Drive,Stonegate Drive,Millpond District,Numi Park,VT,05742,Single Family,5,1927,1558.0,Owns
+HH0740,256 Stonegate Drive,Stonegate Drive,Old Town,Numi Park,VT,05742,Apartment,1,2004,1347.0,Owns
+HH0741,620 Stonegate Drive,Stonegate Drive,Pine Ridge,Numi Park,VT,05742,Single Family,3,1958,1910.0,Owns
+HH0742,530 Stonegate Drive,Stonegate Drive,Lakeside,Numi Park,VT,05742,Single Family,2,1894,3068.0,Owns
+HH0743,668 Stonegate Drive,Stonegate Drive,Millpond District,Numi Park,VT,05742,Apartment,2,2017,1783.0,Rents
+HH0744,716 Stonegate Drive,Stonegate Drive,Meadowbrook,Numi Park,VT,05742,Mobile Home,3,2005,1857.0,Rents
+HH0745,410 Stonegate Drive,Stonegate Drive,Pine Ridge,Numi Park,VT,05742,Single Family,4,1963,1448.0,Rents
+HH0746,688 Stonegate Drive,Stonegate Drive,Birchwood Estates,Numi Park,VT,05742,Single Family,2,1903,2495.0,Rents
+HH0747,754 Stonegate Drive,Stonegate Drive,Old Town,Numi Park,VT,05742,Single Family,2,1915,3057.0,Owns
+HH0748,984 Stonegate Drive,Stonegate Drive,Millpond District,Numi Park,VT,05742,Single Family,3,1962,2882.0,Owns
+HH0749,654 Stonegate Drive,Stonegate Drive,The Summit,Numi Park,VT,05742,Single Family,2,1899,2138.0,Owns
+HH0750,966 Stonegate Drive,Stonegate Drive,Valley Commons,Numi Park,VT,05742,Single Family,5,1964,1907.0,Rents
+HH0751,888 Stonegate Drive,Stonegate Drive,Meadowbrook,Numi Park,VT,05742,Single Family,4,1976,3072.0,Owns
+HH0752,990 Stonegate Drive,Stonegate Drive,Old Town,Numi Park,VT,05742,Single Family,1,2017,2143.0,Owns
+HH0753,920 Stonegate Drive,Stonegate Drive,Birchwood Estates,Numi Park,VT,05742,Single Family,5,1898,1449.0,Owns
+HH0754,18 Stonegate Drive,Stonegate Drive,Meadowbrook,Numi Park,VT,05742,Single Family,1,1905,2856.0,Owns
+HH0755,626 Stonegate Drive,Stonegate Drive,Old Town,Numi Park,VT,05742,Apartment,3,2004,953.0,Owns
+HH0756,534 Stonegate Drive,Stonegate Drive,Meadowbrook,Numi Park,VT,05742,Single Family,5,1977,2792.0,Rents
+HH0757,984 Stonegate Drive,Stonegate Drive,Millpond District,Numi Park,VT,05742,Condo,4,1918,2275.0,Owns
+HH0758,930 Stonegate Drive,Stonegate Drive,Pine Ridge,Numi Park,VT,05742,Condo,5,1938,2790.0,Owns
+HH0759,10 Fernwood Circle,Fernwood Circle,Birchwood Estates,Numi Park,VT,05742,Single Family,4,1903,1528.0,Owns
+HH0760,290 Fernwood Circle,Fernwood Circle,Meadowbrook,Numi Park,VT,05742,Single Family,3,1935,1148.0,Rents
+HH0761,872 Fernwood Circle,Fernwood Circle,The Summit,Numi Park,VT,05742,Apartment,2,1963,1148.0,Owns
+HH0762,878 Fernwood Circle,Fernwood Circle,The Summit,Numi Park,VT,05742,Duplex,3,1960,1549.0,Rents
+HH0763,772 Fernwood Circle,Fernwood Circle,Valley Commons,Numi Park,VT,05742,Condo,2,1984,2812.0,Rents
+HH0764,620 Fernwood Circle,Fernwood Circle,Lakeside,Numi Park,VT,05742,Condo,3,1883,1253.0,Rents
+HH0765,20 Fernwood Circle,Fernwood Circle,Old Town,Numi Park,VT,05742,Single Family,5,1985,2424.0,Owns
+HH0766,962 Fernwood Circle,Fernwood Circle,Birchwood Estates,Numi Park,VT,05742,Single Family,1,1994,1688.0,Owns
+HH0767,534 Fernwood Circle,Fernwood Circle,Birchwood Estates,Numi Park,VT,05742,Duplex,4,1989,1223.0,Owns
+HH0768,888 Fernwood Circle,Fernwood Circle,Lakeside,Numi Park,VT,05742,Single Family,4,1933,2791.0,Owns
+HH0769,544 Fernwood Circle,Fernwood Circle,Lakeside,Numi Park,VT,05742,Single Family,5,1897,1713.0,Owns
+HH0770,486 Fernwood Circle,Fernwood Circle,Old Town,Numi Park,VT,05742,Apartment,4,1914,2052.0,Owns
+HH0771,572 Fernwood Circle,Fernwood Circle,Valley Commons,Numi Park,VT,05742,Apartment,4,1946,2481.0,Owns
+HH0772,890 Fernwood Circle,Fernwood Circle,Old Town,Numi Park,VT,05742,Single Family,5,1885,2987.0,Owns
+HH0773,328 Fernwood Circle,Fernwood Circle,The Summit,Numi Park,VT,05742,Apartment,5,1948,1491.0,Owns
+HH0774,856 Fernwood Circle,Fernwood Circle,Valley Commons,Numi Park,VT,05742,Single Family,1,1954,1245.0,Owns
+HH0775,978 Fernwood Circle,Fernwood Circle,Birchwood Estates,Numi Park,VT,05742,Apartment,1,1973,1668.0,Rents
+HH0776,346 Fernwood Circle,Fernwood Circle,Valley Commons,Numi Park,VT,05742,Single Family,4,2006,2541.0,Owns
+HH0777,18 Fernwood Circle,Fernwood Circle,Birchwood Estates,Numi Park,VT,05742,Single Family,5,1951,979.0,Owns
+HH0778,582 Fernwood Circle,Fernwood Circle,Pine Ridge,Numi Park,VT,05742,Apartment,3,1907,2076.0,Rents
+HH0779,210 Fernwood Circle,Fernwood Circle,The Summit,Numi Park,VT,05742,Single Family,4,1889,1249.0,Owns
+HH0780,318 Fernwood Circle,Fernwood Circle,Lakeside,Numi Park,VT,05742,Single Family,1,1994,1876.0,Owns
+HH0781,350 Fernwood Circle,Fernwood Circle,The Summit,Numi Park,VT,05742,Single Family,2,1996,2626.0,Owns
+HH0782,854 Fernwood Circle,Fernwood Circle,Meadowbrook,Numi Park,VT,05742,Single Family,5,1949,2183.0,Owns
+HH0783,162 Fernwood Circle,Fernwood Circle,Meadowbrook,Numi Park,VT,05742,Single Family,2,1923,1020.0,Owns
+HH0784,72 Fernwood Circle,Fernwood Circle,Old Town,Numi Park,VT,05742,Condo,2,1901,2975.0,Owns
+HH0785,254 Fernwood Circle,Fernwood Circle,Meadowbrook,Numi Park,VT,05742,Apartment,1,1937,2452.0,Owns
+HH0786,446 Fernwood Circle,Fernwood Circle,Pine Ridge,Numi Park,VT,05742,Mobile Home,4,1957,2805.0,Owns
+HH0787,736 Fernwood Circle,Fernwood Circle,Millpond District,Numi Park,VT,05742,Single Family,4,2009,1025.0,Owns
+HH0788,456 Fernwood Circle,Fernwood Circle,Pine Ridge,Numi Park,VT,05742,Single Family,3,1952,1719.0,Rents
+HH0789,706 Fernwood Circle,Fernwood Circle,Valley Commons,Numi Park,VT,05742,Mobile Home,1,1939,2512.0,Owns
+HH0790,392 Fernwood Circle,Fernwood Circle,Birchwood Estates,Numi Park,VT,05742,Single Family,4,2018,2523.0,Owns
+HH0791,178 Fernwood Circle,Fernwood Circle,The Summit,Numi Park,VT,05742,Single Family,3,1890,1845.0,Owns
+HH0792,432 Fernwood Circle,Fernwood Circle,Lakeside,Numi Park,VT,05742,Single Family,3,2017,1824.0,Owns
+HH0793,490 Fernwood Circle,Fernwood Circle,Old Town,Numi Park,VT,05742,Single Family,4,1948,959.0,Rents
+HH0794,896 Fernwood Circle,Fernwood Circle,Meadowbrook,Numi Park,VT,05742,Condo,4,1906,2243.0,Owns
+HH0795,552 Fernwood Circle,Fernwood Circle,Millpond District,Numi Park,VT,05742,Single Family,1,1933,2996.0,Owns
+HH0796,632 Fernwood Circle,Fernwood Circle,The Summit,Numi Park,VT,05742,Duplex,1,1997,2181.0,Owns
+HH0797,982 Fernwood Circle,Fernwood Circle,Birchwood Estates,Numi Park,VT,05742,Single Family,3,1944,2415.0,Owns
+HH0798,920 Fernwood Circle,Fernwood Circle,Meadowbrook,Numi Park,VT,05742,Single Family,5,2006,1136.0,Owns
+HH0799,340 Fernwood Circle,Fernwood Circle,Birchwood Estates,Numi Park,VT,05742,Single Family,2,1892,2322.0,Owns
+HH0800,130 Fernwood Circle,Fernwood Circle,Lakeside,Numi Park,VT,05742,Single Family,4,1980,1370.0,Owns
+HH0801,952 Fernwood Circle,Fernwood Circle,Birchwood Estates,Numi Park,VT,05742,Single Family,2,2018,1549.0,Owns
+HH0802,914 Fernwood Circle,Fernwood Circle,Millpond District,Numi Park,VT,05742,Single Family,3,2005,2404.0,Rents
+HH0803,276 Fernwood Circle,Fernwood Circle,Lakeside,Numi Park,VT,05742,Single Family,3,2002,1838.0,Owns
+HH0804,760 Fernwood Circle,Fernwood Circle,Old Town,Numi Park,VT,05742,Apartment,1,1883,1332.0,Owns
+HH0805,992 Blue Heron Way,Blue Heron Way,Valley Commons,Numi Park,VT,05742,Single Family,3,1983,2129.0,Owns
+HH0806,872 Blue Heron Way,Blue Heron Way,Meadowbrook,Numi Park,VT,05742,Single Family,4,1933,3110.0,Owns
+HH0807,868 Blue Heron Way,Blue Heron Way,Pine Ridge,Numi Park,VT,05742,Single Family,3,1973,2051.0,Rents
+HH0808,426 Blue Heron Way,Blue Heron Way,Meadowbrook,Numi Park,VT,05742,Apartment,3,2000,2209.0,Owns
+HH0809,340 Blue Heron Way,Blue Heron Way,The Summit,Numi Park,VT,05742,Single Family,5,1932,2873.0,Rents
+HH0810,558 Blue Heron Way,Blue Heron Way,Meadowbrook,Numi Park,VT,05742,Condo,3,1892,2864.0,Owns
+HH0811,838 Blue Heron Way,Blue Heron Way,Birchwood Estates,Numi Park,VT,05742,Single Family,2,1930,1841.0,Owns
+HH0812,376 Blue Heron Way,Blue Heron Way,Millpond District,Numi Park,VT,05742,Single Family,3,1949,1571.0,Owns
+HH0813,146 Blue Heron Way,Blue Heron Way,The Summit,Numi Park,VT,05742,Apartment,1,1902,987.0,Owns
+HH0814,524 Blue Heron Way,Blue Heron Way,Old Town,Numi Park,VT,05742,Single Family,1,1888,1362.0,Owns
+HH0815,538 Blue Heron Way,Blue Heron Way,The Summit,Numi Park,VT,05742,Single Family,4,1969,1620.0,Owns
+HH0816,438 Blue Heron Way,Blue Heron Way,Valley Commons,Numi Park,VT,05742,Single Family,1,1981,1021.0,Rents
+HH0817,220 Blue Heron Way,Blue Heron Way,Valley Commons,Numi Park,VT,05742,Apartment,1,1977,2050.0,Rents
+HH0818,940 Blue Heron Way,Blue Heron Way,Meadowbrook,Numi Park,VT,05742,Apartment,5,2019,2717.0,Owns
+HH0819,758 Blue Heron Way,Blue Heron Way,Old Town,Numi Park,VT,05742,Single Family,1,1913,906.0,Owns
+HH0820,662 Blue Heron Way,Blue Heron Way,Birchwood Estates,Numi Park,VT,05742,Duplex,2,1983,2812.0,Owns
+HH0821,248 Blue Heron Way,Blue Heron Way,Millpond District,Numi Park,VT,05742,Single Family,4,2004,974.0,Rents
+HH0822,884 Blue Heron Way,Blue Heron Way,Millpond District,Numi Park,VT,05742,Single Family,5,1949,1245.0,Owns
+HH0823,982 Blue Heron Way,Blue Heron Way,Valley Commons,Numi Park,VT,05742,Apartment,3,1896,2798.0,Rents
+HH0824,932 Blue Heron Way,Blue Heron Way,Valley Commons,Numi Park,VT,05742,Mobile Home,2,2000,973.0,Owns
+HH0825,996 Blue Heron Way,Blue Heron Way,Old Town,Numi Park,VT,05742,Apartment,1,2014,1011.0,Owns
+HH0826,350 Blue Heron Way,Blue Heron Way,Lakeside,Numi Park,VT,05742,Single Family,2,1957,2765.0,Owns
+HH0827,566 Blue Heron Way,Blue Heron Way,Meadowbrook,Numi Park,VT,05742,Single Family,2,1925,930.0,Owns
+HH0828,478 Blue Heron Way,Blue Heron Way,The Summit,Numi Park,VT,05742,Apartment,2,1955,2515.0,Owns
+HH0829,614 Blue Heron Way,Blue Heron Way,Valley Commons,Numi Park,VT,05742,Single Family,1,1937,1103.0,Owns
+HH0830,146 Blue Heron Way,Blue Heron Way,Old Town,Numi Park,VT,05742,Apartment,5,1966,2714.0,Owns
+HH0831,162 Blue Heron Way,Blue Heron Way,Valley Commons,Numi Park,VT,05742,Apartment,3,1933,2030.0,Owns
+HH0832,86 Blue Heron Way,Blue Heron Way,Valley Commons,Numi Park,VT,05742,Apartment,5,1882,1115.0,Owns
+HH0833,892 Blue Heron Way,Blue Heron Way,Valley Commons,Numi Park,VT,05742,Single Family,3,1984,2546.0,Owns
+HH0834,984 Blue Heron Way,Blue Heron Way,Valley Commons,Numi Park,VT,05742,Apartment,2,1961,3031.0,Owns
+HH0835,838 Blue Heron Way,Blue Heron Way,Pine Ridge,Numi Park,VT,05742,Single Family,2,1925,1561.0,Owns
+HH0836,724 Blue Heron Way,Blue Heron Way,Valley Commons,Numi Park,VT,05742,Apartment,2,1880,2154.0,Owns
+HH0837,114 Blue Heron Way,Blue Heron Way,Meadowbrook,Numi Park,VT,05742,Duplex,2,1890,908.0,Owns
+HH0838,220 Blue Heron Way,Blue Heron Way,The Summit,Numi Park,VT,05742,Single Family,4,1884,1867.0,Rents
+HH0839,496 Blue Heron Way,Blue Heron Way,Valley Commons,Numi Park,VT,05742,Single Family,4,2019,1563.0,Owns
+HH0840,516 Blue Heron Way,Blue Heron Way,Lakeside,Numi Park,VT,05742,Apartment,5,1913,2692.0,Owns
+HH0841,202 Blue Heron Way,Blue Heron Way,Lakeside,Numi Park,VT,05742,Apartment,4,1882,1791.0,Rents
+HH0842,44 Blue Heron Way,Blue Heron Way,Birchwood Estates,Numi Park,VT,05742,Single Family,2,1933,1522.0,Rents
+HH0843,286 Numi Park Boulevard,Numi Park Boulevard,Valley Commons,Numi Park,VT,05742,Apartment,3,1910,818.0,Owns
+HH0844,118 Numi Park Boulevard,Numi Park Boulevard,Birchwood Estates,Numi Park,VT,05742,Condo,1,1975,1733.0,Owns
+HH0845,370 Numi Park Boulevard,Numi Park Boulevard,Birchwood Estates,Numi Park,VT,05742,Single Family,1,1967,2659.0,Rents
+HH0846,82 Numi Park Boulevard,Numi Park Boulevard,Meadowbrook,Numi Park,VT,05742,Condo,5,1890,1228.0,Rents
+HH0847,526 Numi Park Boulevard,Numi Park Boulevard,The Summit,Numi Park,VT,05742,Single Family,4,1939,2700.0,Owns
+HH0848,128 Numi Park Boulevard,Numi Park Boulevard,Old Town,Numi Park,VT,05742,Duplex,3,1943,2433.0,Owns
+HH0849,194 Numi Park Boulevard,Numi Park Boulevard,Millpond District,Numi Park,VT,05742,Single Family,3,1911,2949.0,Owns
+HH0850,252 Numi Park Boulevard,Numi Park Boulevard,Valley Commons,Numi Park,VT,05742,Condo,4,1992,2487.0,Owns
+HH0851,326 Numi Park Boulevard,Numi Park Boulevard,Birchwood Estates,Numi Park,VT,05742,Duplex,4,1908,1941.0,Owns
+HH0852,502 Numi Park Boulevard,Numi Park Boulevard,Millpond District,Numi Park,VT,05742,Single Family,1,1884,2947.0,Owns
+HH0853,522 Numi Park Boulevard,Numi Park Boulevard,Old Town,Numi Park,VT,05742,Duplex,2,1949,2308.0,Owns
+HH0854,436 Numi Park Boulevard,Numi Park Boulevard,Old Town,Numi Park,VT,05742,Single Family,3,1979,1388.0,Owns
+HH0855,824 Numi Park Boulevard,Numi Park Boulevard,Lakeside,Numi Park,VT,05742,Single Family,4,1974,2769.0,Owns
+HH0856,700 Numi Park Boulevard,Numi Park Boulevard,Lakeside,Numi Park,VT,05742,Apartment,4,1895,1365.0,Owns
+HH0857,424 Numi Park Boulevard,Numi Park Boulevard,The Summit,Numi Park,VT,05742,Condo,1,1938,2579.0,Rents
+HH0858,738 Numi Park Boulevard,Numi Park Boulevard,Valley Commons,Numi Park,VT,05742,Apartment,2,1911,1930.0,Owns
+HH0859,568 Numi Park Boulevard,Numi Park Boulevard,Lakeside,Numi Park,VT,05742,Single Family,1,1974,2746.0,Owns
+HH0860,444 Numi Park Boulevard,Numi Park Boulevard,The Summit,Numi Park,VT,05742,Single Family,4,1943,2700.0,Owns
+HH0861,770 Numi Park Boulevard,Numi Park Boulevard,Millpond District,Numi Park,VT,05742,Single Family,1,1881,866.0,Owns
+HH0862,564 Numi Park Boulevard,Numi Park Boulevard,Old Town,Numi Park,VT,05742,Duplex,1,1909,2834.0,Owns
+HH0863,160 Numi Park Boulevard,Numi Park Boulevard,Meadowbrook,Numi Park,VT,05742,Single Family,1,1934,1598.0,Owns
+HH0864,144 Numi Park Boulevard,Numi Park Boulevard,Lakeside,Numi Park,VT,05742,Single Family,3,1974,1129.0,Owns
+HH0865,174 Numi Park Boulevard,Numi Park Boulevard,The Summit,Numi Park,VT,05742,Apartment,4,1981,1157.0,Owns
+HH0866,76 Numi Park Boulevard,Numi Park Boulevard,Old Town,Numi Park,VT,05742,Single Family,4,1885,2623.0,Owns
+HH0867,98 Numi Park Boulevard,Numi Park Boulevard,Lakeside,Numi Park,VT,05742,Single Family,1,1955,1212.0,Owns
+HH0868,836 Numi Park Boulevard,Numi Park Boulevard,Meadowbrook,Numi Park,VT,05742,Apartment,2,1933,3172.0,Owns
+HH0869,606 Numi Park Boulevard,Numi Park Boulevard,The Summit,Numi Park,VT,05742,Single Family,2,2022,1391.0,Rents
+HH0870,934 Numi Park Boulevard,Numi Park Boulevard,Valley Commons,Numi Park,VT,05742,Apartment,2,1923,2642.0,Owns
+HH0871,502 Numi Park Boulevard,Numi Park Boulevard,Birchwood Estates,Numi Park,VT,05742,Single Family,5,1996,2751.0,Owns
+HH0872,724 Numi Park Boulevard,Numi Park Boulevard,Lakeside,Numi Park,VT,05742,Single Family,5,1974,2265.0,Owns
+HH0873,860 Numi Park Boulevard,Numi Park Boulevard,Valley Commons,Numi Park,VT,05742,Condo,3,1891,1055.0,Owns
+HH0874,460 Numi Park Boulevard,Numi Park Boulevard,Old Town,Numi Park,VT,05742,Single Family,1,1955,2516.0,Owns
+HH0875,302 Numi Park Boulevard,Numi Park Boulevard,Valley Commons,Numi Park,VT,05742,Apartment,4,1887,2473.0,Owns
+HH0876,534 Numi Park Boulevard,Numi Park Boulevard,Meadowbrook,Numi Park,VT,05742,Apartment,4,1994,2976.0,Owns
+HH0877,262 Numi Park Boulevard,Numi Park Boulevard,Pine Ridge,Numi Park,VT,05742,Duplex,3,1996,1340.0,Owns
+HH0878,946 Numi Park Boulevard,Numi Park Boulevard,Lakeside,Numi Park,VT,05742,Single Family,5,2012,2069.0,Rents
+HH0879,364 Numi Park Boulevard,Numi Park Boulevard,Pine Ridge,Numi Park,VT,05742,Single Family,2,2018,1112.0,Owns
+HH0880,908 Numi Park Boulevard,Numi Park Boulevard,The Summit,Numi Park,VT,05742,Duplex,1,1903,3175.0,Owns
+HH0881,486 Numi Park Boulevard,Numi Park Boulevard,Lakeside,Numi Park,VT,05742,Single Family,4,1894,1111.0,Owns
+HH0882,290 Numi Park Boulevard,Numi Park Boulevard,The Summit,Numi Park,VT,05742,Condo,4,1992,3066.0,Owns
+HH0883,418 Numi Park Boulevard,Numi Park Boulevard,The Summit,Numi Park,VT,05742,Apartment,2,1890,2744.0,Owns
+HH0884,92 Numi Park Boulevard,Numi Park Boulevard,Lakeside,Numi Park,VT,05742,Duplex,2,1942,1276.0,Owns
+HH0885,370 Numi Park Boulevard,Numi Park Boulevard,Old Town,Numi Park,VT,05742,Single Family,5,1969,2590.0,Owns
+HH0886,728 Numi Park Boulevard,Numi Park Boulevard,Millpond District,Numi Park,VT,05742,Single Family,2,1913,812.0,Rents
+HH0887,544 Numi Park Boulevard,Numi Park Boulevard,Lakeside,Numi Park,VT,05742,Apartment,3,1941,2388.0,Owns
+HH0888,216 Numi Park Boulevard,Numi Park Boulevard,Lakeside,Numi Park,VT,05742,Single Family,1,1910,1628.0,Owns
+HH0889,870 Numi Park Boulevard,Numi Park Boulevard,Lakeside,Numi Park,VT,05742,Mobile Home,1,1935,1391.0,Rents
+HH0890,314 Town Center Drive,Town Center Drive,Lakeside,Numi Park,VT,05742,Apartment,5,1899,2487.0,Owns
+HH0891,896 Town Center Drive,Town Center Drive,Millpond District,Numi Park,VT,05742,Single Family,2,1975,1178.0,Owns
+HH0892,954 Town Center Drive,Town Center Drive,Millpond District,Numi Park,VT,05742,Single Family,2,1982,2140.0,Owns
+HH0893,832 Town Center Drive,Town Center Drive,Pine Ridge,Numi Park,VT,05742,Single Family,2,1969,1133.0,Owns
+HH0894,450 Town Center Drive,Town Center Drive,Meadowbrook,Numi Park,VT,05742,Duplex,1,1956,3038.0,Owns
+HH0895,62 Town Center Drive,Town Center Drive,Birchwood Estates,Numi Park,VT,05742,Single Family,4,1890,1451.0,Rents
+HH0896,392 Town Center Drive,Town Center Drive,Pine Ridge,Numi Park,VT,05742,Apartment,2,1918,2028.0,Rents
+HH0897,142 Town Center Drive,Town Center Drive,Pine Ridge,Numi Park,VT,05742,Single Family,3,2008,1805.0,Owns
+HH0898,374 Town Center Drive,Town Center Drive,Pine Ridge,Numi Park,VT,05742,Apartment,2,1993,3123.0,Owns
+HH0899,984 Town Center Drive,Town Center Drive,The Summit,Numi Park,VT,05742,Single Family,5,1946,2883.0,Owns
+HH0900,798 Town Center Drive,Town Center Drive,The Summit,Numi Park,VT,05742,Single Family,5,1966,2437.0,Owns
+HH0901,198 Town Center Drive,Town Center Drive,Millpond District,Numi Park,VT,05742,Single Family,4,1943,1444.0,Owns
+HH0902,552 Town Center Drive,Town Center Drive,Meadowbrook,Numi Park,VT,05742,Duplex,1,1930,3165.0,Owns
+HH0903,650 Town Center Drive,Town Center Drive,Old Town,Numi Park,VT,05742,Single Family,5,2005,1687.0,Rents
+HH0904,172 Town Center Drive,Town Center Drive,Meadowbrook,Numi Park,VT,05742,Apartment,2,1902,2714.0,Rents
+HH0905,566 Town Center Drive,Town Center Drive,Valley Commons,Numi Park,VT,05742,Apartment,1,1998,2141.0,Owns
+HH0906,972 Town Center Drive,Town Center Drive,Birchwood Estates,Numi Park,VT,05742,Single Family,3,1910,1500.0,Owns
+HH0907,590 Town Center Drive,Town Center Drive,Meadowbrook,Numi Park,VT,05742,Apartment,2,1923,2360.0,Rents
+HH0908,448 Mill Pond Road,Mill Pond Road,Valley Commons,Numi Park,VT,05742,Apartment,3,1939,1726.0,Owns
+HH0909,436 Mill Pond Road,Mill Pond Road,Pine Ridge,Numi Park,VT,05742,Condo,3,2005,2594.0,Rents
+HH0910,308 Mill Pond Road,Mill Pond Road,Valley Commons,Numi Park,VT,05742,Single Family,3,1913,3123.0,Owns
+HH0911,228 Mill Pond Road,Mill Pond Road,Millpond District,Numi Park,VT,05742,Single Family,2,1964,2899.0,Rents
+HH0912,40 Mill Pond Road,Mill Pond Road,Old Town,Numi Park,VT,05742,Single Family,5,2017,2604.0,Owns
+HH0913,370 Mill Pond Road,Mill Pond Road,Birchwood Estates,Numi Park,VT,05742,Apartment,3,1919,2182.0,Owns
+HH0914,700 Mill Pond Road,Mill Pond Road,Meadowbrook,Numi Park,VT,05742,Single Family,1,1954,2962.0,Rents
+HH0915,66 Mill Pond Road,Mill Pond Road,Millpond District,Numi Park,VT,05742,Apartment,5,1965,3094.0,Owns
+HH0916,628 Mill Pond Road,Mill Pond Road,The Summit,Numi Park,VT,05742,Single Family,4,2010,2181.0,Owns
+HH0917,850 Mill Pond Road,Mill Pond Road,Old Town,Numi Park,VT,05742,Condo,5,1936,2924.0,Owns
+HH0918,568 Mill Pond Road,Mill Pond Road,The Summit,Numi Park,VT,05742,Apartment,3,2012,1401.0,Rents
+HH0919,670 Mill Pond Road,Mill Pond Road,Old Town,Numi Park,VT,05742,Single Family,3,1980,2508.0,Owns
+HH0920,588 Mill Pond Road,Mill Pond Road,Birchwood Estates,Numi Park,VT,05742,Apartment,3,1898,970.0,Rents
+HH0921,318 Mill Pond Road,Mill Pond Road,Old Town,Numi Park,VT,05742,Single Family,3,1947,2909.0,Rents
+HH0922,796 Mill Pond Road,Mill Pond Road,Millpond District,Numi Park,VT,05742,Single Family,3,1926,1495.0,Owns
+HH0923,570 Mill Pond Road,Mill Pond Road,Pine Ridge,Numi Park,VT,05742,Apartment,1,1883,1740.0,Owns
+HH0924,150 Mill Pond Road,Mill Pond Road,Valley Commons,Numi Park,VT,05742,Duplex,4,1889,1281.0,Owns
+HH0925,960 Mill Pond Road,Mill Pond Road,Birchwood Estates,Numi Park,VT,05742,Apartment,5,1988,1380.0,Owns
+HH0926,236 Mill Pond Road,Mill Pond Road,Valley Commons,Numi Park,VT,05742,Duplex,2,1901,2868.0,Owns
+HH0927,210 Mill Pond Road,Mill Pond Road,Lakeside,Numi Park,VT,05742,Apartment,5,1947,2705.0,Rents
+HH0928,484 Mill Pond Road,Mill Pond Road,Valley Commons,Numi Park,VT,05742,Single Family,4,2022,2312.0,Owns
+HH0929,516 Mill Pond Road,Mill Pond Road,Birchwood Estates,Numi Park,VT,05742,Single Family,5,1920,1852.0,Owns
+HH0930,158 Mill Pond Road,Mill Pond Road,Meadowbrook,Numi Park,VT,05742,Duplex,4,1949,2945.0,Owns
+HH0931,460 Mill Pond Road,Mill Pond Road,Valley Commons,Numi Park,VT,05742,Duplex,4,2002,1714.0,Owns
+HH0932,750 Mill Pond Road,Mill Pond Road,The Summit,Numi Park,VT,05742,Single Family,4,1980,1444.0,Owns
+HH0933,422 Mill Pond Road,Mill Pond Road,Birchwood Estates,Numi Park,VT,05742,Apartment,2,1959,2147.0,Owns
+HH0934,118 Mill Pond Road,Mill Pond Road,Millpond District,Numi Park,VT,05742,Apartment,2,2020,1542.0,Owns
+HH0935,330 Mill Pond Road,Mill Pond Road,Lakeside,Numi Park,VT,05742,Single Family,5,1914,3122.0,Rents
+HH0936,410 Mill Pond Road,Mill Pond Road,Old Town,Numi Park,VT,05742,Single Family,1,1959,2719.0,Owns
+HH0937,340 Mill Pond Road,Mill Pond Road,Millpond District,Numi Park,VT,05742,Single Family,2,1921,1037.0,Rents
+HH0938,244 Mill Pond Road,Mill Pond Road,Valley Commons,Numi Park,VT,05742,Duplex,4,1940,2214.0,Owns
+HH0939,732 Mill Pond Road,Mill Pond Road,Valley Commons,Numi Park,VT,05742,Single Family,4,1914,2729.0,Owns
+HH0940,572 Mill Pond Road,Mill Pond Road,Pine Ridge,Numi Park,VT,05742,Apartment,2,1905,2425.0,Owns
+HH0941,94 Mill Pond Road,Mill Pond Road,Pine Ridge,Numi Park,VT,05742,Apartment,2,1905,3150.0,Owns
+HH0942,908 Mill Pond Road,Mill Pond Road,The Summit,Numi Park,VT,05742,Single Family,1,1996,2115.0,Owns
+HH0943,720 Mill Pond Road,Mill Pond Road,Birchwood Estates,Numi Park,VT,05742,Duplex,4,1968,1665.0,Rents
+HH0944,576 Mill Pond Road,Mill Pond Road,Birchwood Estates,Numi Park,VT,05742,Single Family,3,1924,1035.0,Owns
+HH0945,220 Mill Pond Road,Mill Pond Road,Pine Ridge,Numi Park,VT,05742,Apartment,5,1958,2169.0,Rents
+HH0946,548 Mill Pond Road,Mill Pond Road,Valley Commons,Numi Park,VT,05742,Apartment,1,1913,1897.0,Owns
+HH0947,356 Mill Pond Road,Mill Pond Road,Old Town,Numi Park,VT,05742,Duplex,5,1916,2954.0,Owns
+HH0948,392 Mill Pond Road,Mill Pond Road,Birchwood Estates,Numi Park,VT,05742,Apartment,2,1941,1160.0,Rents
+HH0949,872 Mill Pond Road,Mill Pond Road,Valley Commons,Numi Park,VT,05742,Apartment,2,1930,3177.0,Owns
+HH0950,180 Mill Pond Road,Mill Pond Road,Lakeside,Numi Park,VT,05742,Duplex,5,1918,1769.0,Owns
+HH0951,996 Mill Pond Road,Mill Pond Road,Old Town,Numi Park,VT,05742,Apartment,5,1987,2098.0,Owns
+HH0952,322 Old Post Road,Old Post Road,Valley Commons,Numi Park,VT,05742,Single Family,2,2013,3185.0,Rents
+HH0953,216 Old Post Road,Old Post Road,Pine Ridge,Numi Park,VT,05742,Single Family,1,1928,2851.0,Owns
+HH0954,424 Old Post Road,Old Post Road,Old Town,Numi Park,VT,05742,Condo,5,1895,3073.0,Owns
+HH0955,174 Old Post Road,Old Post Road,Meadowbrook,Numi Park,VT,05742,Single Family,4,2000,991.0,Owns
+HH0956,620 Old Post Road,Old Post Road,Old Town,Numi Park,VT,05742,Single Family,2,1940,3198.0,Owns
+HH0957,632 Old Post Road,Old Post Road,Meadowbrook,Numi Park,VT,05742,Single Family,1,1945,1487.0,Owns
+HH0958,708 Old Post Road,Old Post Road,Millpond District,Numi Park,VT,05742,Single Family,1,1956,1084.0,Owns
+HH0959,882 Old Post Road,Old Post Road,Pine Ridge,Numi Park,VT,05742,Single Family,1,1916,2023.0,Owns
+HH0960,700 Old Post Road,Old Post Road,Valley Commons,Numi Park,VT,05742,Condo,1,1942,3045.0,Rents
+HH0961,786 Old Post Road,Old Post Road,Valley Commons,Numi Park,VT,05742,Single Family,3,1977,1560.0,Owns
+HH0962,374 Old Post Road,Old Post Road,Millpond District,Numi Park,VT,05742,Apartment,5,1977,2380.0,Rents
+HH0963,518 Old Post Road,Old Post Road,Birchwood Estates,Numi Park,VT,05742,Single Family,5,1946,2312.0,Owns
+HH0964,228 Old Post Road,Old Post Road,Valley Commons,Numi Park,VT,05742,Apartment,5,1909,3088.0,Owns
+HH0965,110 Old Post Road,Old Post Road,Lakeside,Numi Park,VT,05742,Apartment,5,1905,2337.0,Owns
+HH0966,280 Old Post Road,Old Post Road,Millpond District,Numi Park,VT,05742,Single Family,3,1965,1788.0,Owns
+HH0967,442 Old Post Road,Old Post Road,Pine Ridge,Numi Park,VT,05742,Single Family,4,1903,1155.0,Owns
+HH0968,420 Old Post Road,Old Post Road,Pine Ridge,Numi Park,VT,05742,Apartment,2,1983,1771.0,Rents
+HH0969,978 Old Post Road,Old Post Road,Millpond District,Numi Park,VT,05742,Apartment,1,2009,3180.0,Owns
+HH0970,986 Old Post Road,Old Post Road,Meadowbrook,Numi Park,VT,05742,Apartment,2,1982,977.0,Owns
+HH0971,458 Old Post Road,Old Post Road,Meadowbrook,Numi Park,VT,05742,Single Family,3,1956,1722.0,Owns
+HH0972,966 Old Post Road,Old Post Road,Old Town,Numi Park,VT,05742,Mobile Home,1,1922,1848.0,Owns
+HH0973,156 Old Post Road,Old Post Road,Lakeside,Numi Park,VT,05742,Single Family,5,1954,2987.0,Owns
+HH0974,430 Old Post Road,Old Post Road,Valley Commons,Numi Park,VT,05742,Single Family,3,1913,2114.0,Owns
+HH0975,928 Old Post Road,Old Post Road,Meadowbrook,Numi Park,VT,05742,Apartment,2,1937,1029.0,Owns
+HH0976,514 Old Post Road,Old Post Road,Valley Commons,Numi Park,VT,05742,Single Family,1,1887,2848.0,Owns
+HH0977,662 Old Post Road,Old Post Road,Valley Commons,Numi Park,VT,05742,Duplex,4,1978,2051.0,Owns
+HH0978,200 Old Post Road,Old Post Road,Millpond District,Numi Park,VT,05742,Single Family,5,1954,2916.0,Owns
+HH0979,976 Old Post Road,Old Post Road,Lakeside,Numi Park,VT,05742,Single Family,1,1951,1017.0,Owns
+HH0980,970 Old Post Road,Old Post Road,Millpond District,Numi Park,VT,05742,Single Family,5,2019,2272.0,Owns
+HH0981,238 Old Post Road,Old Post Road,Birchwood Estates,Numi Park,VT,05742,Single Family,2,1981,1017.0,Owns
+HH0982,274 Old Post Road,Old Post Road,Lakeside,Numi Park,VT,05742,Single Family,2,2015,2774.0,Owns
+HH0983,570 Old Post Road,Old Post Road,Valley Commons,Numi Park,VT,05742,Single Family,2,2008,2217.0,Rents
+HH0984,132 Old Post Road,Old Post Road,Meadowbrook,Numi Park,VT,05742,Single Family,4,1887,2921.0,Owns
+HH0985,934 Old Post Road,Old Post Road,Birchwood Estates,Numi Park,VT,05742,Single Family,2,1880,1114.0,Rents
+HH0986,474 Old Post Road,Old Post Road,Lakeside,Numi Park,VT,05742,Apartment,2,1927,1361.0,Owns
+HH0987,802 Old Post Road,Old Post Road,The Summit,Numi Park,VT,05742,Single Family,3,1914,2310.0,Owns
+HH0988,166 Old Post Road,Old Post Road,Lakeside,Numi Park,VT,05742,Duplex,2,1988,2666.0,Owns

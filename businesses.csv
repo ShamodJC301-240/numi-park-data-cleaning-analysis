@@ -1,0 +1,28 @@
+business_id,name,type,address,town,state,zip_code,phone,hours,owner,employees,year_established,accepts_cards,yelp_rating
+BIZ001,Numi Park General Market,Grocery,55 Maple Avenue,Numi Park,VT,05742,377-302-0159x5010,Mon-Sun 7am-9pm,Melissa Johnson,13,1964,Yes,3.4
+BIZ002,Orchard Farm Stand,Farmer's Market,Town Center Drive,Numi Park,VT,05742,001-575-540-9407x598,Sat-Sun 8am-2pm,Stacey Richardson,10,1994,Yes,4.2
+BIZ003,Pine Ridge Natural Foods,Grocery,30 Pine Ridge Road,Numi Park,VT,05742,785-856-9835x384,Mon-Sat 8am-8pm,Barry Roman,14,2010,Yes,3.5
+BIZ004,The Lakeview Diner,Restaurant,10 Lakeview Drive,Numi Park,VT,05742,001-537-668-6164,Mon-Sun 6am-10pm,Christopher Wilson,19,1966,Yes,3.3
+BIZ005,Cedar Street Bakery,Bakery,8 Cedar Street,Numi Park,VT,05742,827.229.8335x3031,Tue-Sun 6am-4pm,Lorraine Miller,26,1977,Yes,3.4
+BIZ006,Summit Grille,Restaurant,20 Hilltop Circle,Numi Park,VT,05742,001-701-926-9585x896,Wed-Sun 11am-10pm,Jose Grant,16,1971,Yes,4.4
+BIZ007,Birchwood Brew Coffee,Cafe,40 Birchwood Lane,Numi Park,VT,05742,216.693.7402x305,Mon-Sun 6am-6pm,Lisa Rivera,20,1972,Yes,3.3
+BIZ008,Numi Park Pizza Co.,Restaurant,62 Elm Street,Numi Park,VT,05742,+1-458-218-3552x499,Mon-Sun 11am-11pm,Debra Malone,12,2005,Yes,3.4
+BIZ009,The Hungry Bear Pub,Bar & Grill,15 Cobblestone Way,Numi Park,VT,05742,+1-223-656-6059,Mon-Sun 4pm-12am,Daniel Klein,3,1995,Yes,4.0
+BIZ010,Maple Leaf Ice Cream,Dessert,33 Maple Avenue,Numi Park,VT,05742,621-341-5262x6820,Apr-Oct 11am-9pm,Laura Young,29,2004,Yes,4.7
+BIZ011,Valley Hardware Store,Hardware,70 Valley Road,Numi Park,VT,05742,001-726-622-1513x8520,Mon-Sat 7am-7pm,Deanna Robinson,25,1979,Yes,3.9
+BIZ012,Numi Park Books & Gifts,Bookstore,24 Elm Street,Numi Park,VT,05742,+1-911-354-2126x61495,Mon-Sat 9am-6pm,Christopher Lopez,32,1991,Yes,3.2
+BIZ013,Mountain Outfitters,Outdoor Gear,50 Pine Ridge Road,Numi Park,VT,05742,001-441-562-4817,Mon-Sun 9am-7pm,Jeffrey Jordan,11,1963,Yes,4.4
+BIZ014,Lakeside Bait & Tackle,Sporting Goods,5 Lakeview Drive,Numi Park,VT,05742,982.932.8925,Mon-Sun 5am-7pm,Valerie Buckley,26,2017,Yes,3.9
+BIZ015,Cedar Antiques & Finds,Antiques,9 Cedar Street,Numi Park,VT,05742,(488)355-9857x762,Thu-Sun 10am-5pm,Bryce Alvarez,25,1955,Yes,4.8
+BIZ016,Numi Park Pharmacy,Pharmacy,66 Lakeview Drive,Numi Park,VT,05742,(922)935-3915x4652,Mon-Sat 8am-8pm,Oscar Lee,33,2009,Yes,3.6
+BIZ017,Valley Auto Parts,Auto,180 Valley Road,Numi Park,VT,05742,(777)620-3459x61523,Mon-Sat 7am-6pm,Bryan Edwards,19,1957,Yes,4.7
+BIZ018,Green Thumb Garden Center,Garden,90 Orchard Way,Numi Park,VT,05742,5336541291,Mar-Nov 8am-6pm,Adam Gibson,25,1998,Yes,4.2
+BIZ019,Summit Auto Repair,Auto Repair,200 Valley Road,Numi Park,VT,05742,+1-663-813-9077x4788,Mon-Fri 8am-5pm,Samuel Flores,4,1961,Yes,3.3
+BIZ020,Numi Park Hair Studio,Salon,28 Maple Avenue,Numi Park,VT,05742,+1-625-354-7927x86287,Tue-Sat 9am-6pm,Patricia Cox,11,1970,Yes,4.3
+BIZ021,Fernwood Yoga Studio,Fitness,3 Fernwood Circle,Numi Park,VT,05742,(265)904-3484,Mon-Sun 6am-8pm,Jasmine Griffin,22,2019,Yes,3.3
+BIZ022,Blue Heron Realty,Real Estate,6 Blue Heron Way,Numi Park,VT,05742,999.750.2279x010,Mon-Fri 9am-5pm,Alexis Wilson,18,1981,Yes,3.7
+BIZ023,Numi Park Vet Clinic,Veterinary,12 Orchard Way,Numi Park,VT,05742,001-288-860-0982x998,Mon-Sat 8am-6pm,Gerald Jones,23,1954,Yes,4.8
+BIZ024,Town Center Laundromat,Laundry,16 Town Center Drive,Numi Park,VT,05742,(288)563-4749x4931,Mon-Sun 6am-10pm,Ian Bennett,3,1960,Yes,4.0
+BIZ025,Stonegate Law Office,Legal,1 Stonegate Drive,Numi Park,VT,05742,514.476.5103x480,Mon-Fri 9am-5pm,Nancy Mendez,26,1962,Yes,4.4
+BIZ026,Numi Park Inn & Suites,Hotel,100 Lakeview Drive,Numi Park,VT,05742,398-811-5769x7191,Mon-Sun 24hrs,Erica Moore,24,2010,Yes,3.6
+BIZ027,Hilltop Ski Rentals,Recreation,2 Hilltop Circle,Numi Park,VT,05742,7769054586,Dec-Mar 8am-5pm,Timothy Martin,15,2020,Yes,3.8

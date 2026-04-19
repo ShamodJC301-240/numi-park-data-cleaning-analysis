@@ -1,0 +1,17 @@
+event_id,name,month,location,town,description,organizer,expected_attendance,free_admission,annual_event
+EVT01,Numi Park Winter Carnival,January,Town Green & Mirror Lake,Numi Park,"Ice sculpture contest, skating, sledding, hot cocoa",Chamber of Commerce,1343,Yes,No
+EVT02,Valentine's Maple Tap Festival,February,Fernwood Forest,Numi Park,"Community maple syrup tapping, pancake breakfast",Volunteer Committee,888,No,No
+EVT03,Spring Fishing Derby,April,Mirror Lake,Numi Park,"Annual trout derby, kids division, prizes",Volunteer Committee,1607,No,Yes
+EVT04,Town Green Farmers Market,May-Oct,Town Green,Numi Park,"Every Saturday 8am-2pm, local produce and crafts",Parks & Recreation Dept,1349,No,Yes
+EVT05,Numi Park Memorial Day Parade,May,Numi Park Boulevard,Numi Park,"Town parade, marching band, veterans honored",Chamber of Commerce,1094,Yes,Yes
+EVT06,Mirror Lake Regatta,June,Mirror Lake,Numi Park,"Canoe and kayak races, open to all residents",Volunteer Committee,1143,Yes,Yes
+EVT07,Numi Park 4th of July,July,Lakeview Park,Numi Park,"Fireworks over Mirror Lake, live music, BBQ",Chamber of Commerce,480,No,Yes
+EVT08,Summer Art & Music Festival,August,Town Green,Numi Park,"Local artists, three-stage live music, food trucks",School District,1783,Yes,Yes
+EVT09,Back to School Fair,August,Meadowbrook Park,Numi Park,"School supplies giveaway, community games",Volunteer Committee,1319,Yes,Yes
+EVT10,Harvest Festival,September,Town Green,Numi Park,"Apple picking, pumpkins, cider press, craft fair",Parks & Recreation Dept,1300,No,No
+EVT11,Halloween Haunted Trail,October,Fernwood Forest,Numi Park,"Volunteer-run haunted trail, family-friendly version too",Parks & Recreation Dept,1977,No,No
+EVT12,Fall Foliage Run,October,Summit Trail System,Numi Park,5K and 10K run through peak fall foliage,Town of Numi Park,1646,No,No
+EVT13,Holiday Tree Lighting,December,Town Green,Numi Park,"Mayor lights the tree, carolers, hot cider",Town of Numi Park,1790,Yes,No
+EVT14,New Year's Eve at the Inn,December,Numi Park Inn & Suites,Numi Park,"Town celebration, live band, midnight countdown",Volunteer Committee,1022,No,No
+EVT15,Library Book Sale,April/Oct,Numi Park Public Library,Numi Park,"Twice-yearly used book sale, all proceeds to library",Chamber of Commerce,834,Yes,Yes
+EVT16,Town Hall Meeting,Monthly,Numi Park Town Hall,Numi Park,"Open public meeting, first Tuesday of each month",Town of Numi Park,640,No,Yes

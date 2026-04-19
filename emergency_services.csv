@@ -1,0 +1,1201 @@
+incident_id,date,time,department,incident_type,street,neighborhood,town,units_responded,response_time_min,resolved,report_filed
+INC00513,2024-01-01,04:48,Fire,Assist EMS,Clover Field Lane,The Summit,Numi Park,3,13.1,Yes,No
+INC00645,2024-01-01,02:53,EMS,Fall,Elm Street,Birchwood Estates,Numi Park,2,5.7,Pending,No
+INC00510,2024-01-02,00:49,Police,Welfare Check,Cobblestone Way,Pine Ridge,Numi Park,3,12.5,Pending,No
+INC00516,2024-01-02,09:03,EMS,Chest Pain,Lakeview Drive,Old Town,Numi Park,4,2.7,Yes,No
+INC01106,2024-01-02,10:05,Police,Noise Complaint,Ironwood Street,Millpond District,Numi Park,1,2.1,Yes,No
+INC00065,2024-01-03,20:16,Police,Suspicious Activity,Forest Path,Old Town,Numi Park,1,13.2,Pending,No
+INC00438,2024-01-03,03:07,EMS,Fall,Willow Creek Drive,Old Town,Numi Park,4,4.8,Yes,Yes
+INC00502,2024-01-03,05:37,Police,Vehicle Accident,Sunrise Blvd,The Summit,Numi Park,1,13.9,Yes,No
+INC00518,2024-01-04,03:50,Fire,Electrical Issue,Elm Street,Meadowbrook,Numi Park,4,17.9,Yes,Yes
+INC01027,2024-01-04,01:13,Police,Domestic Disturbance,Town Center Drive,Pine Ridge,Numi Park,4,8.7,Pending,No
+INC01043,2024-01-04,01:47,Fire,Vehicle Fire,Blue Heron Way,The Summit,Numi Park,3,7.3,Yes,Yes
+INC00705,2024-01-05,13:58,Fire,Electrical Issue,Valley Road,Lakeside,Numi Park,4,9.0,Yes,No
+INC00742,2024-01-05,08:51,EMS,Stroke,Blue Heron Way,The Summit,Numi Park,4,4.6,Yes,No
+INC00783,2024-01-05,20:49,Police,Traffic Stop,Cobblestone Way,Millpond District,Numi Park,4,13.3,Yes,No
+INC00787,2024-01-05,16:40,Fire,Brush Fire,Town Center Drive,Valley Commons,Numi Park,4,5.1,Yes,Yes
+INC00095,2024-01-06,09:01,Fire,CO Alarm,Misty Hollow,Lakeside,Numi Park,1,17.7,Yes,No
+INC00451,2024-01-06,17:20,Fire,Smoke Investigation,Pine Ridge Road,The Summit,Numi Park,1,14.7,Yes,Yes
+INC00690,2024-01-06,04:52,Police,Suspicious Activity,River Bend Road,Birchwood Estates,Numi Park,4,9.3,Yes,Yes
+INC00365,2024-01-07,08:54,Police,Traffic Stop,Summit Court,Lakeside,Numi Park,1,5.5,Yes,No
+INC00439,2024-01-07,06:59,EMS,Allergic Reaction,Cedar Street,The Summit,Numi Park,4,9.2,Yes,Yes
+INC01165,2024-01-07,17:20,EMS,Overdose,Clover Field Lane,Birchwood Estates,Numi Park,1,7.8,Yes,Yes
+INC00046,2024-01-08,20:35,Police,Traffic Stop,Hilltop Circle,Pine Ridge,Numi Park,2,2.5,Yes,No
+INC00461,2024-01-08,16:15,EMS,Stroke,Stonegate Drive,Pine Ridge,Numi Park,1,12.7,Pending,No
+INC00486,2024-01-08,00:15,Police,Noise Complaint,Mill Pond Road,Meadowbrook,Numi Park,2,11.6,Yes,No
+INC00157,2024-01-09,04:23,EMS,Stroke,Clover Field Lane,The Summit,Numi Park,2,3.4,Pending,Yes
+INC00257,2024-01-09,10:20,Police,Suspicious Activity,Autumn Ridge Road,Millpond District,Numi Park,3,2.3,Yes,No
+INC00722,2024-01-09,12:52,Police,Traffic Stop,Harbor View Road,Pine Ridge,Numi Park,4,11.4,Yes,Yes
+INC00908,2024-01-09,03:17,Fire,Brush Fire,Stonegate Drive,Pine Ridge,Numi Park,2,15.0,Pending,No
+INC00107,2024-01-11,10:34,EMS,Stroke,Orchard Way,Old Town,Numi Park,4,9.2,Yes,Yes
+INC00873,2024-01-11,10:33,Fire,Vehicle Fire,Summit Court,Meadowbrook,Numi Park,4,7.7,Yes,Yes
+INC00105,2024-01-12,14:07,Police,Welfare Check,Maple Avenue,Valley Commons,Numi Park,1,2.9,Yes,No
+INC00703,2024-01-12,03:34,EMS,Fall,Pine Ridge Road,Meadowbrook,Numi Park,4,17.5,Yes,Yes
+INC00925,2024-01-12,09:01,EMS,Vehicle Accident,Forest Path,Birchwood Estates,Numi Park,4,9.2,Pending,Yes
+INC00969,2024-01-12,18:31,EMS,Overdose,Ironwood Street,The Summit,Numi Park,4,14.0,Pending,No
+INC00068,2024-01-13,23:43,EMS,Vehicle Accident,Misty Hollow,The Summit,Numi Park,1,3.9,Yes,Yes
+INC00760,2024-01-13,22:21,EMS,Chest Pain,Cedar Street,The Summit,Numi Park,4,16.0,Yes,No
+INC00223,2024-01-14,22:23,Police,Vandalism,Meadow Lane,Valley Commons,Numi Park,3,6.0,Pending,Yes
+INC00152,2024-01-15,23:38,Police,Vandalism,Ironwood Street,Valley Commons,Numi Park,4,12.7,Pending,No
+INC00583,2024-01-15,21:04,Fire,Smoke Investigation,Fernwood Circle,Old Town,Numi Park,1,15.3,Pending,Yes
+INC00588,2024-01-15,13:47,Fire,Vehicle Fire,Forest Path,Pine Ridge,Numi Park,3,14.4,Yes,No
+INC00224,2024-01-16,22:43,EMS,Chest Pain,Hilltop Circle,Old Town,Numi Park,3,6.9,Yes,No
+INC00267,2024-01-16,00:46,Fire,Structure Fire,Hilltop Circle,Old Town,Numi Park,4,2.1,Yes,Yes
+INC00823,2024-01-16,09:19,Fire,Smoke Investigation,Elm Street,Meadowbrook,Numi Park,2,13.4,Yes,Yes
+INC00980,2024-01-16,18:05,Fire,Assist EMS,Hilltop Circle,Lakeside,Numi Park,1,16.3,Yes,No
+INC01144,2024-01-16,03:47,Fire,Brush Fire,Harbor View Road,The Summit,Numi Park,1,15.1,Yes,No
+INC00218,2024-01-17,15:37,Police,Vehicle Accident,Cobblestone Way,The Summit,Numi Park,4,17.6,Yes,Yes
+INC00603,2024-01-17,00:40,Fire,Assist EMS,Autumn Ridge Road,The Summit,Numi Park,1,5.7,Yes,No
+INC01176,2024-01-17,02:50,EMS,Fall,Meadow Lane,Pine Ridge,Numi Park,1,16.1,Pending,No
+INC00056,2024-01-18,10:07,Fire,Structure Fire,Ironwood Street,Meadowbrook,Numi Park,3,6.6,Yes,Yes
+INC00545,2024-01-18,23:18,Police,Suspicious Activity,Mill Pond Road,Old Town,Numi Park,2,11.6,Yes,No
+INC00762,2024-01-19,15:06,Fire,Structure Fire,Maple Avenue,The Summit,Numi Park,2,13.4,Pending,No
+INC00894,2024-01-20,12:53,Police,Welfare Check,Clover Field Lane,Pine Ridge,Numi Park,3,14.9,Yes,Yes
+INC00818,2024-01-21,03:00,Police,Noise Complaint,Old Post Road,Meadowbrook,Numi Park,1,13.1,Yes,No
+INC00934,2024-01-21,04:44,EMS,Difficulty Breathing,Forest Path,Valley Commons,Numi Park,1,16.1,Yes,No
+INC00803,2024-01-22,01:54,EMS,Stroke,Forest Path,Millpond District,Numi Park,1,3.9,Pending,No
+INC01117,2024-01-22,08:44,EMS,Stroke,Meadow Lane,Pine Ridge,Numi Park,4,3.7,Pending,Yes
+INC00049,2024-01-23,21:15,Police,Vehicle Accident,Misty Hollow,The Summit,Numi Park,4,5.3,Yes,No
+INC00285,2024-01-23,14:43,EMS,Difficulty Breathing,Autumn Ridge Road,Valley Commons,Numi Park,4,9.4,Yes,No
+INC00482,2024-01-23,23:58,EMS,Difficulty Breathing,Misty Hollow,Lakeside,Numi Park,4,3.9,Pending,No
+INC00081,2024-01-24,16:09,Fire,CO Alarm,Autumn Ridge Road,Birchwood Estates,Numi Park,3,5.4,Yes,Yes
+INC00083,2024-01-24,23:44,EMS,Chest Pain,Sunrise Blvd,The Summit,Numi Park,1,8.6,Yes,Yes
+INC00839,2024-01-24,05:46,Police,Welfare Check,Harbor View Road,The Summit,Numi Park,3,7.3,Yes,No
+INC00869,2024-01-24,07:41,Fire,Electrical Issue,Meadow Lane,Pine Ridge,Numi Park,3,17.2,Yes,No
+INC01002,2024-01-24,19:04,Fire,False Alarm,Forest Path,Birchwood Estates,Numi Park,3,10.7,Yes,Yes
+INC01058,2024-01-24,07:06,Fire,CO Alarm,Summit Court,Millpond District,Numi Park,3,16.5,Yes,Yes
+INC00508,2024-01-25,08:05,EMS,Overdose,Cedar Street,Lakeside,Numi Park,3,6.1,Pending,No
+INC00201,2024-01-26,15:03,Fire,Smoke Investigation,Cobblestone Way,Lakeside,Numi Park,1,16.3,Pending,No
+INC00314,2024-01-27,22:41,Police,Traffic Stop,Mill Pond Road,Birchwood Estates,Numi Park,1,7.2,Yes,No
+INC00594,2024-01-27,09:37,EMS,Stroke,Harbor View Road,Millpond District,Numi Park,4,17.7,Yes,Yes
+INC01179,2024-01-27,00:28,Police,Traffic Stop,Numi Park Boulevard,Lakeside,Numi Park,1,3.0,Yes,No
+INC00328,2024-01-28,01:30,EMS,Vehicle Accident,Autumn Ridge Road,Valley Commons,Numi Park,2,9.6,Yes,No
+INC00613,2024-01-28,09:19,Police,Theft Report,Fernwood Circle,Millpond District,Numi Park,2,9.4,Yes,Yes
+INC00620,2024-01-28,05:21,Fire,Smoke Investigation,Harbor View Road,The Summit,Numi Park,1,11.6,Yes,No
+INC00936,2024-01-28,10:24,Police,Theft Report,Maple Avenue,Lakeside,Numi Park,2,12.9,Yes,Yes
+INC00383,2024-01-29,02:44,EMS,Vehicle Accident,Lakeview Drive,Lakeside,Numi Park,1,4.3,Yes,No
+INC00524,2024-01-29,05:17,EMS,Chest Pain,Summit Court,Meadowbrook,Numi Park,4,11.0,Yes,Yes
+INC00618,2024-01-29,13:09,Police,Traffic Stop,Forest Path,The Summit,Numi Park,2,4.3,Yes,No
+INC00655,2024-01-29,04:45,EMS,Medical Emergency,Ironwood Street,Lakeside,Numi Park,1,6.3,Yes,Yes
+INC01124,2024-01-29,13:57,Police,Welfare Check,Stonegate Drive,Millpond District,Numi Park,3,5.2,Yes,Yes
+INC00096,2024-01-30,12:05,Fire,Electrical Issue,River Bend Road,The Summit,Numi Park,2,9.2,Pending,Yes
+INC00261,2024-01-30,03:26,EMS,Chest Pain,River Bend Road,Valley Commons,Numi Park,2,8.4,Yes,Yes
+INC00675,2024-01-31,16:44,EMS,Difficulty Breathing,Misty Hollow,Birchwood Estates,Numi Park,2,17.4,Pending,No
+INC01046,2024-01-31,20:57,Fire,Vehicle Fire,Sunrise Blvd,Pine Ridge,Numi Park,2,7.9,Pending,No
+INC00098,2024-02-01,16:02,Police,Vandalism,Hilltop Circle,Pine Ridge,Numi Park,1,12.0,Pending,No
+INC00379,2024-02-01,15:01,EMS,Overdose,Pine Ridge Road,Old Town,Numi Park,1,8.1,Yes,No
+INC01172,2024-02-01,09:53,EMS,Stroke,Misty Hollow,Meadowbrook,Numi Park,4,15.9,Yes,No
+INC00349,2024-02-02,23:31,Fire,False Alarm,Clover Field Lane,Birchwood Estates,Numi Park,4,9.0,Yes,Yes
+INC00488,2024-02-03,02:44,EMS,Overdose,Summit Court,Meadowbrook,Numi Park,1,4.3,Yes,Yes
+INC00668,2024-02-03,14:01,EMS,Allergic Reaction,Valley Road,Millpond District,Numi Park,2,9.5,Yes,Yes
+INC00926,2024-02-03,01:57,EMS,Medical Emergency,Birchwood Lane,Meadowbrook,Numi Park,1,12.6,Yes,Yes
+INC00397,2024-02-04,10:20,Police,Traffic Stop,Orchard Way,Valley Commons,Numi Park,4,12.1,Yes,Yes
+INC00430,2024-02-04,13:27,Police,Theft Report,Harbor View Road,Old Town,Numi Park,1,5.9,Pending,No
+INC00512,2024-02-04,12:32,Fire,Smoke Investigation,Cobblestone Way,The Summit,Numi Park,1,2.4,Yes,Yes
+INC00572,2024-02-04,18:23,Police,Vandalism,Mill Pond Road,Old Town,Numi Park,2,7.1,Yes,Yes
+INC00667,2024-02-04,19:27,Fire,False Alarm,Maple Avenue,Old Town,Numi Park,4,5.7,Yes,Yes
+INC00867,2024-02-04,00:33,Fire,Vehicle Fire,Cedar Street,Valley Commons,Numi Park,1,17.5,Yes,Yes
+INC00896,2024-02-04,18:03,Police,Suspicious Activity,Forest Path,Meadowbrook,Numi Park,1,6.7,Yes,Yes
+INC00134,2024-02-05,02:13,Police,Domestic Disturbance,Cobblestone Way,Millpond District,Numi Park,2,2.8,Yes,Yes
+INC00835,2024-02-05,14:31,EMS,Overdose,Hilltop Circle,Meadowbrook,Numi Park,1,16.1,Yes,Yes
+INC00961,2024-02-05,08:53,Fire,False Alarm,Town Center Drive,Valley Commons,Numi Park,2,9.0,Yes,No
+INC00514,2024-02-06,12:20,Police,Vandalism,Sunrise Blvd,Lakeside,Numi Park,4,2.3,Yes,Yes
+INC00591,2024-02-06,02:24,EMS,Vehicle Accident,Meadow Lane,The Summit,Numi Park,1,11.9,Pending,No
+INC00579,2024-02-07,07:20,Fire,False Alarm,Ironwood Street,Pine Ridge,Numi Park,4,5.8,Pending,Yes
+INC00745,2024-02-07,14:58,Fire,Vehicle Fire,Cedar Street,Lakeside,Numi Park,3,12.7,Pending,Yes
+INC01057,2024-02-07,03:48,Fire,Structure Fire,Stonegate Drive,Valley Commons,Numi Park,1,16.4,Yes,Yes
+INC01071,2024-02-07,13:42,EMS,Medical Emergency,Misty Hollow,Birchwood Estates,Numi Park,4,10.8,Yes,No
+INC00846,2024-02-08,09:07,Police,Domestic Disturbance,Maple Avenue,Birchwood Estates,Numi Park,1,13.4,Yes,Yes
+INC00457,2024-02-09,17:17,EMS,Vehicle Accident,Blue Heron Way,Millpond District,Numi Park,4,12.7,Yes,No
+INC00978,2024-02-09,17:22,Police,Theft Report,Misty Hollow,Old Town,Numi Park,3,12.6,Pending,No
+INC01185,2024-02-09,13:11,EMS,Vehicle Accident,Stonegate Drive,Birchwood Estates,Numi Park,3,14.6,Pending,Yes
+INC00077,2024-02-10,20:05,Police,Theft Report,Town Center Drive,Millpond District,Numi Park,1,12.3,Yes,Yes
+INC00161,2024-02-10,17:22,Police,Vandalism,Numi Park Boulevard,Birchwood Estates,Numi Park,3,8.4,Yes,No
+INC00713,2024-02-10,11:07,Police,Vehicle Accident,Ironwood Street,Meadowbrook,Numi Park,4,2.1,Pending,No
+INC00906,2024-02-10,19:40,Fire,Vehicle Fire,Lakeview Drive,Old Town,Numi Park,2,12.9,Pending,Yes
+INC00933,2024-02-10,21:32,EMS,Allergic Reaction,Summit Court,Old Town,Numi Park,3,8.2,Yes,Yes
+INC00354,2024-02-11,02:40,EMS,Difficulty Breathing,Numi Park Boulevard,Pine Ridge,Numi Park,1,3.1,Yes,No
+INC00647,2024-02-11,17:30,Police,Suspicious Activity,Autumn Ridge Road,Pine Ridge,Numi Park,2,11.6,Yes,No
+INC00653,2024-02-11,09:34,Police,Domestic Disturbance,Harbor View Road,The Summit,Numi Park,3,7.4,Pending,Yes
+INC01048,2024-02-11,09:09,Police,Theft Report,Maple Avenue,Meadowbrook,Numi Park,3,16.2,Yes,Yes
+INC01092,2024-02-11,07:34,Police,Theft Report,Birchwood Lane,Lakeside,Numi Park,1,16.9,Yes,Yes
+INC00350,2024-02-12,21:21,EMS,Medical Emergency,Blue Heron Way,Old Town,Numi Park,3,9.7,Pending,No
+INC00595,2024-02-12,00:59,Fire,Brush Fire,Birchwood Lane,Pine Ridge,Numi Park,1,17.0,Pending,No
+INC00600,2024-02-12,10:44,Fire,Brush Fire,Numi Park Boulevard,Millpond District,Numi Park,4,8.1,Yes,No
+INC00663,2024-02-12,12:21,EMS,Chest Pain,Forest Path,The Summit,Numi Park,3,3.0,Yes,No
+INC00423,2024-02-13,14:18,EMS,Vehicle Accident,Meadow Lane,Birchwood Estates,Numi Park,2,6.0,Pending,No
+INC00455,2024-02-13,11:29,EMS,Allergic Reaction,Ironwood Street,The Summit,Numi Park,3,16.8,Pending,No
+INC00537,2024-02-13,16:49,Fire,Assist EMS,Clover Field Lane,Old Town,Numi Park,3,15.1,Yes,Yes
+INC00023,2024-02-14,05:43,EMS,Stroke,Forest Path,Old Town,Numi Park,1,15.0,Yes,Yes
+INC00020,2024-02-16,03:05,Fire,Structure Fire,Orchard Way,Pine Ridge,Numi Park,3,14.0,Pending,No
+INC00339,2024-02-16,12:17,Fire,False Alarm,Forest Path,Lakeside,Numi Park,3,9.2,Yes,No
+INC00567,2024-02-16,16:38,Fire,Smoke Investigation,Clover Field Lane,Lakeside,Numi Park,3,10.3,Yes,Yes
+INC01003,2024-02-16,15:43,EMS,Vehicle Accident,Summit Court,Valley Commons,Numi Park,3,9.3,Pending,Yes
+INC01133,2024-02-16,04:14,EMS,Difficulty Breathing,Valley Road,Millpond District,Numi Park,2,12.7,Yes,Yes
+INC00045,2024-02-17,20:46,Police,Vehicle Accident,Summit Court,Old Town,Numi Park,1,17.3,Yes,No
+INC00450,2024-02-17,14:59,Police,Traffic Stop,Valley Road,Meadowbrook,Numi Park,2,6.8,Yes,Yes
+INC00592,2024-02-17,14:57,Police,Vandalism,Cedar Street,Birchwood Estates,Numi Park,4,12.0,Yes,No
+INC00158,2024-02-18,16:44,EMS,Chest Pain,Forest Path,Pine Ridge,Numi Park,1,12.3,Yes,Yes
+INC01136,2024-02-18,08:43,Police,Vehicle Accident,Numi Park Boulevard,Meadowbrook,Numi Park,2,15.1,Yes,No
+INC00086,2024-02-19,18:06,Fire,Vehicle Fire,Blue Heron Way,Pine Ridge,Numi Park,4,14.7,Yes,No
+INC00199,2024-02-19,23:46,EMS,Chest Pain,Valley Road,Pine Ridge,Numi Park,3,14.0,Pending,No
+INC00248,2024-02-19,22:52,EMS,Vehicle Accident,Sunrise Blvd,Lakeside,Numi Park,4,8.4,Yes,Yes
+INC00473,2024-02-19,09:44,EMS,Medical Emergency,Forest Path,Meadowbrook,Numi Park,2,5.0,Yes,No
+INC00625,2024-02-19,17:58,Fire,Assist EMS,Cobblestone Way,Pine Ridge,Numi Park,4,4.1,Yes,Yes
+INC00712,2024-02-19,12:58,Police,Theft Report,Ironwood Street,The Summit,Numi Park,2,7.5,Pending,No
+INC00728,2024-02-19,19:32,EMS,Stroke,Maple Avenue,Pine Ridge,Numi Park,1,3.6,Yes,Yes
+INC00302,2024-02-20,12:31,EMS,Fall,Maple Avenue,The Summit,Numi Park,1,12.6,Yes,Yes
+INC00181,2024-02-21,13:09,Police,Vehicle Accident,Orchard Way,Pine Ridge,Numi Park,3,11.2,Yes,Yes
+INC00587,2024-02-21,18:47,Fire,Vehicle Fire,Fernwood Circle,Birchwood Estates,Numi Park,3,4.5,Yes,Yes
+INC00806,2024-02-21,14:15,EMS,Fall,Ironwood Street,Pine Ridge,Numi Park,3,16.8,Yes,No
+INC01160,2024-02-21,08:11,Fire,Assist EMS,Old Post Road,The Summit,Numi Park,1,6.7,Pending,No
+INC00029,2024-02-22,13:48,EMS,Stroke,Forest Path,The Summit,Numi Park,2,15.7,Yes,No
+INC00123,2024-02-22,15:08,EMS,Difficulty Breathing,Old Post Road,Meadowbrook,Numi Park,1,11.1,Yes,Yes
+INC00196,2024-02-22,11:38,Police,Domestic Disturbance,Pine Ridge Road,Old Town,Numi Park,4,14.6,Yes,Yes
+INC00244,2024-02-22,06:43,EMS,Difficulty Breathing,Willow Creek Drive,Millpond District,Numi Park,4,9.9,Yes,Yes
+INC00327,2024-02-22,14:59,EMS,Stroke,Lakeview Drive,Birchwood Estates,Numi Park,3,7.6,Pending,No
+INC00385,2024-02-22,00:25,EMS,Medical Emergency,Summit Court,Birchwood Estates,Numi Park,1,12.6,Yes,No
+INC00959,2024-02-22,11:28,EMS,Vehicle Accident,Elm Street,Pine Ridge,Numi Park,3,6.5,Yes,Yes
+INC01155,2024-02-22,11:59,Police,Domestic Disturbance,Harbor View Road,The Summit,Numi Park,2,6.7,Yes,No
+INC00122,2024-02-23,20:16,Police,Traffic Stop,Maple Avenue,Meadowbrook,Numi Park,3,8.6,Pending,Yes
+INC00313,2024-02-23,21:21,EMS,Medical Emergency,Elm Street,Meadowbrook,Numi Park,4,8.4,Pending,No
+INC00395,2024-02-23,02:32,Fire,False Alarm,Stonegate Drive,Meadowbrook,Numi Park,1,11.3,Pending,Yes
+INC00676,2024-02-23,11:15,Fire,Electrical Issue,Willow Creek Drive,Lakeside,Numi Park,2,14.6,Yes,No
+INC00794,2024-02-23,05:54,Police,Traffic Stop,Sunrise Blvd,Valley Commons,Numi Park,1,4.4,Yes,No
+INC00963,2024-02-23,11:59,Police,Suspicious Activity,Pine Ridge Road,Old Town,Numi Park,2,12.4,Yes,No
+INC01098,2024-02-23,11:07,Fire,Assist EMS,Willow Creek Drive,The Summit,Numi Park,2,6.7,Yes,Yes
+INC00291,2024-02-24,10:10,EMS,Chest Pain,Mill Pond Road,Pine Ridge,Numi Park,1,4.7,Yes,No
+INC00487,2024-02-24,05:03,EMS,Medical Emergency,Harbor View Road,Lakeside,Numi Park,2,7.2,Yes,Yes
+INC00920,2024-02-24,16:29,EMS,Chest Pain,Harbor View Road,Lakeside,Numi Park,3,11.2,Yes,Yes
+INC00715,2024-02-25,12:23,Fire,Brush Fire,Elm Street,Meadowbrook,Numi Park,1,9.8,Yes,No
+INC00985,2024-02-26,14:04,Police,Vandalism,Stonegate Drive,Lakeside,Numi Park,2,9.7,Yes,Yes
+INC01094,2024-02-26,23:11,Fire,Brush Fire,Town Center Drive,Old Town,Numi Park,2,3.5,Yes,No
+INC01104,2024-02-26,04:46,Police,Noise Complaint,Elm Street,The Summit,Numi Park,4,9.9,Yes,No
+INC00040,2024-02-27,16:22,Police,Traffic Stop,Maple Avenue,Valley Commons,Numi Park,4,18.0,Pending,No
+INC00133,2024-02-27,17:41,Fire,Electrical Issue,River Bend Road,Pine Ridge,Numi Park,4,3.3,Yes,Yes
+INC00297,2024-02-27,04:25,Fire,Structure Fire,River Bend Road,Valley Commons,Numi Park,2,18.0,Yes,Yes
+INC00341,2024-02-27,15:22,EMS,Vehicle Accident,Maple Avenue,The Summit,Numi Park,1,15.3,Yes,No
+INC00652,2024-02-27,19:17,Police,Suspicious Activity,Cobblestone Way,Valley Commons,Numi Park,3,3.7,Yes,No
+INC00979,2024-02-27,06:36,EMS,Medical Emergency,Old Post Road,Lakeside,Numi Park,3,2.3,Yes,Yes
+INC00411,2024-02-28,11:59,Police,Welfare Check,Cedar Street,The Summit,Numi Park,1,16.2,Yes,No
+INC00738,2024-02-28,16:25,Police,Noise Complaint,Cedar Street,Birchwood Estates,Numi Park,2,7.1,Pending,No
+INC00885,2024-02-28,13:23,EMS,Fall,Blue Heron Way,Old Town,Numi Park,4,11.3,Yes,No
+INC00972,2024-02-28,15:11,Police,Welfare Check,Misty Hollow,Lakeside,Numi Park,3,11.6,Yes,No
+INC01108,2024-02-28,17:43,EMS,Chest Pain,Lakeview Drive,Old Town,Numi Park,1,10.1,Pending,Yes
+INC01140,2024-02-28,00:53,EMS,Medical Emergency,River Bend Road,The Summit,Numi Park,2,13.1,Yes,No
+INC00078,2024-02-29,14:25,Police,Welfare Check,Summit Court,Old Town,Numi Park,4,8.7,Yes,No
+INC00011,2024-03-01,07:53,Fire,False Alarm,Elm Street,Birchwood Estates,Numi Park,2,5.7,Pending,No
+INC00276,2024-03-01,03:19,EMS,Chest Pain,Fernwood Circle,Pine Ridge,Numi Park,1,13.8,Yes,Yes
+INC00321,2024-03-01,04:17,Police,Suspicious Activity,Hilltop Circle,Millpond District,Numi Park,2,13.8,Yes,Yes
+INC00837,2024-03-01,15:11,EMS,Overdose,River Bend Road,Old Town,Numi Park,3,17.5,Yes,No
+INC00974,2024-03-01,08:09,EMS,Stroke,Clover Field Lane,The Summit,Numi Park,1,11.2,Yes,No
+INC01015,2024-03-01,08:51,Police,Traffic Stop,Pine Ridge Road,Old Town,Numi Park,4,9.4,Pending,Yes
+INC00271,2024-03-02,04:41,Fire,Electrical Issue,Lakeview Drive,Birchwood Estates,Numi Park,3,9.2,Yes,No
+INC00511,2024-03-02,11:00,Fire,Electrical Issue,Fernwood Circle,Birchwood Estates,Numi Park,3,10.4,Pending,Yes
+INC00878,2024-03-02,16:52,Fire,Smoke Investigation,Misty Hollow,Old Town,Numi Park,2,16.0,Yes,No
+INC00146,2024-03-03,06:02,Fire,Electrical Issue,Valley Road,Meadowbrook,Numi Park,1,9.9,Yes,Yes
+INC00448,2024-03-03,17:02,Fire,Vehicle Fire,Elm Street,Meadowbrook,Numi Park,4,6.8,Yes,No
+INC00774,2024-03-03,23:52,EMS,Medical Emergency,Birchwood Lane,The Summit,Numi Park,3,15.2,Yes,No
+INC00994,2024-03-03,23:57,EMS,Allergic Reaction,Harbor View Road,The Summit,Numi Park,3,16.6,Yes,No
+INC00038,2024-03-04,18:55,Police,Domestic Disturbance,Blue Heron Way,Meadowbrook,Numi Park,2,3.0,Pending,Yes
+INC00280,2024-03-04,17:40,Police,Domestic Disturbance,Maple Avenue,Birchwood Estates,Numi Park,3,5.3,Yes,No
+INC00304,2024-03-04,01:48,EMS,Overdose,Ironwood Street,Birchwood Estates,Numi Park,2,6.0,Yes,No
+INC00311,2024-03-04,04:46,EMS,Medical Emergency,Pine Ridge Road,Lakeside,Numi Park,2,3.7,Yes,No
+INC00569,2024-03-04,09:47,Fire,Brush Fire,Harbor View Road,Lakeside,Numi Park,4,11.6,Yes,Yes
+INC00626,2024-03-04,12:56,EMS,Vehicle Accident,Blue Heron Way,Pine Ridge,Numi Park,3,11.0,Pending,No
+INC01135,2024-03-04,23:57,EMS,Allergic Reaction,Cedar Street,Old Town,Numi Park,1,16.2,Yes,No
+INC00036,2024-03-05,18:22,Fire,False Alarm,Stonegate Drive,The Summit,Numi Park,2,4.9,Yes,No
+INC00131,2024-03-05,15:56,EMS,Difficulty Breathing,Forest Path,Meadowbrook,Numi Park,1,12.2,Pending,No
+INC00331,2024-03-05,06:09,Police,Noise Complaint,Misty Hollow,Millpond District,Numi Park,1,13.0,Yes,Yes
+INC01081,2024-03-05,23:41,Fire,Brush Fire,Autumn Ridge Road,The Summit,Numi Park,4,17.4,Yes,Yes
+INC00565,2024-03-06,22:59,Fire,Electrical Issue,Old Post Road,The Summit,Numi Park,1,10.3,Yes,Yes
+INC00574,2024-03-06,17:24,Fire,False Alarm,Hilltop Circle,The Summit,Numi Park,1,15.8,Yes,Yes
+INC00639,2024-03-06,21:46,Police,Suspicious Activity,Elm Street,Meadowbrook,Numi Park,3,15.9,Pending,Yes
+INC00816,2024-03-06,01:42,Fire,Assist EMS,Harbor View Road,Pine Ridge,Numi Park,3,7.1,Yes,Yes
+INC01123,2024-03-06,15:33,Fire,CO Alarm,Birchwood Lane,Pine Ridge,Numi Park,2,4.9,Pending,Yes
+INC00155,2024-03-08,04:00,Police,Theft Report,Willow Creek Drive,Valley Commons,Numi Park,3,12.3,Yes,No
+INC00255,2024-03-08,05:32,Police,Theft Report,Cedar Street,Lakeside,Numi Park,2,16.7,Yes,Yes
+INC01150,2024-03-08,19:50,Police,Noise Complaint,Numi Park Boulevard,Lakeside,Numi Park,4,7.3,Pending,No
+INC00392,2024-03-09,07:52,Police,Traffic Stop,Blue Heron Way,Pine Ridge,Numi Park,2,5.0,Yes,No
+INC00548,2024-03-09,18:33,EMS,Fall,River Bend Road,Old Town,Numi Park,4,7.6,Yes,No
+INC00820,2024-03-09,10:17,EMS,Allergic Reaction,Town Center Drive,Millpond District,Numi Park,3,15.4,Yes,No
+INC00857,2024-03-09,21:04,Fire,Assist EMS,Summit Court,Millpond District,Numi Park,2,3.1,Yes,Yes
+INC01001,2024-03-09,12:47,EMS,Stroke,Mill Pond Road,Meadowbrook,Numi Park,3,10.6,Pending,Yes
+INC01062,2024-03-09,22:46,EMS,Stroke,Stonegate Drive,The Summit,Numi Park,2,13.8,Yes,Yes
+INC00033,2024-03-10,22:32,Police,Theft Report,Misty Hollow,Old Town,Numi Park,4,8.7,Yes,No
+INC00726,2024-03-10,05:25,Fire,Assist EMS,Willow Creek Drive,Birchwood Estates,Numi Park,4,14.8,Yes,No
+INC00881,2024-03-10,06:35,Police,Noise Complaint,Valley Road,Lakeside,Numi Park,2,10.5,Yes,Yes
+INC00605,2024-03-11,14:02,Police,Suspicious Activity,Clover Field Lane,Millpond District,Numi Park,4,6.1,Yes,No
+INC01197,2024-03-12,03:08,Police,Domestic Disturbance,Ironwood Street,Old Town,Numi Park,3,5.3,Yes,No
+INC00865,2024-03-13,17:53,EMS,Vehicle Accident,Cobblestone Way,Millpond District,Numi Park,1,2.4,Yes,Yes
+INC00249,2024-03-14,23:07,EMS,Difficulty Breathing,Old Post Road,Old Town,Numi Park,3,14.6,Yes,No
+INC00386,2024-03-14,02:59,Fire,Electrical Issue,Old Post Road,Valley Commons,Numi Park,2,14.7,Pending,No
+INC00829,2024-03-14,19:20,EMS,Medical Emergency,Lakeview Drive,Meadowbrook,Numi Park,3,4.1,Yes,Yes
+INC00840,2024-03-14,08:34,Police,Welfare Check,Pine Ridge Road,Old Town,Numi Park,3,8.0,Pending,Yes
+INC00003,2024-03-15,11:06,Police,Traffic Stop,Birchwood Lane,Valley Commons,Numi Park,3,9.1,Yes,No
+INC00013,2024-03-15,10:08,EMS,Stroke,Fernwood Circle,Valley Commons,Numi Park,4,6.3,Yes,Yes
+INC00298,2024-03-15,12:22,Police,Welfare Check,Sunrise Blvd,Pine Ridge,Numi Park,3,4.7,Yes,Yes
+INC00387,2024-03-15,22:54,Fire,CO Alarm,Willow Creek Drive,Pine Ridge,Numi Park,1,10.6,Pending,No
+INC00573,2024-03-15,11:51,Police,Domestic Disturbance,Orchard Way,Valley Commons,Numi Park,4,7.8,Yes,Yes
+INC00615,2024-03-15,00:09,EMS,Medical Emergency,Pine Ridge Road,Valley Commons,Numi Park,1,2.4,Yes,No
+INC00983,2024-03-15,10:50,Fire,False Alarm,Sunrise Blvd,Valley Commons,Numi Park,3,7.4,Pending,No
+INC00006,2024-03-16,18:25,EMS,Difficulty Breathing,Autumn Ridge Road,Millpond District,Numi Park,4,14.2,Pending,Yes
+INC00047,2024-03-16,00:19,Fire,False Alarm,Cedar Street,Lakeside,Numi Park,4,9.3,Yes,No
+INC00219,2024-03-16,03:35,Police,Welfare Check,Ironwood Street,Meadowbrook,Numi Park,4,9.4,Yes,Yes
+INC00559,2024-03-16,05:48,Fire,CO Alarm,Summit Court,Lakeside,Numi Park,3,16.0,Yes,No
+INC00602,2024-03-16,16:55,Fire,Vehicle Fire,Sunrise Blvd,Pine Ridge,Numi Park,1,2.2,Yes,Yes
+INC00622,2024-03-16,06:21,EMS,Stroke,Meadow Lane,Valley Commons,Numi Park,1,9.3,Yes,No
+INC00765,2024-03-16,12:42,Fire,Brush Fire,Summit Court,Meadowbrook,Numi Park,4,12.0,Pending,Yes
+INC00766,2024-03-16,12:01,EMS,Difficulty Breathing,Pine Ridge Road,Millpond District,Numi Park,1,11.9,Yes,No
+INC00962,2024-03-16,04:39,Fire,Brush Fire,Orchard Way,Lakeside,Numi Park,1,12.4,Yes,No
+INC00967,2024-03-16,03:22,Police,Vehicle Accident,Willow Creek Drive,Lakeside,Numi Park,2,8.6,Yes,Yes
+INC00419,2024-03-17,04:34,Police,Noise Complaint,Mill Pond Road,Millpond District,Numi Park,2,6.0,Yes,No
+INC00891,2024-03-17,11:45,Police,Noise Complaint,Maple Avenue,Old Town,Numi Park,1,16.4,Yes,Yes
+INC00115,2024-03-18,18:54,Police,Theft Report,Autumn Ridge Road,Valley Commons,Numi Park,2,12.0,Yes,Yes
+INC00312,2024-03-18,00:58,Fire,CO Alarm,Birchwood Lane,Valley Commons,Numi Park,2,8.1,Pending,Yes
+INC00119,2024-03-19,22:01,Police,Noise Complaint,Forest Path,Pine Ridge,Numi Park,1,7.7,Yes,No
+INC00192,2024-03-19,04:10,Fire,False Alarm,Autumn Ridge Road,Lakeside,Numi Park,4,5.9,Yes,Yes
+INC01031,2024-03-19,12:46,Police,Domestic Disturbance,Pine Ridge Road,The Summit,Numi Park,1,10.8,Yes,Yes
+INC01047,2024-03-19,11:01,EMS,Difficulty Breathing,Stonegate Drive,Pine Ridge,Numi Park,4,11.3,Yes,Yes
+INC00883,2024-03-20,02:16,Police,Suspicious Activity,Pine Ridge Road,Pine Ridge,Numi Park,2,7.6,Yes,No
+INC00900,2024-03-21,18:26,EMS,Chest Pain,Ironwood Street,Lakeside,Numi Park,1,12.0,Yes,No
+INC00200,2024-03-22,20:54,EMS,Stroke,Hilltop Circle,Valley Commons,Numi Park,4,14.6,Yes,Yes
+INC00330,2024-03-22,00:05,Police,Noise Complaint,Ironwood Street,The Summit,Numi Park,2,9.9,Yes,Yes
+INC00556,2024-03-22,15:08,EMS,Stroke,Pine Ridge Road,Old Town,Numi Park,4,17.5,Yes,No
+INC01040,2024-03-22,20:25,Police,Theft Report,Ironwood Street,Pine Ridge,Numi Park,3,10.2,Yes,No
+INC01085,2024-03-22,03:07,Fire,Vehicle Fire,Blue Heron Way,Millpond District,Numi Park,1,15.2,Yes,No
+INC01111,2024-03-22,11:26,Police,Domestic Disturbance,Sunrise Blvd,Meadowbrook,Numi Park,1,8.2,Yes,No
+INC01119,2024-03-22,18:05,Fire,Electrical Issue,Autumn Ridge Road,Old Town,Numi Park,4,7.2,Yes,Yes
+INC01159,2024-03-22,09:18,Fire,Brush Fire,Hilltop Circle,Valley Commons,Numi Park,2,7.0,Yes,No
+INC00217,2024-03-23,16:52,Fire,Electrical Issue,Autumn Ridge Road,Lakeside,Numi Park,1,9.2,Yes,Yes
+INC00357,2024-03-23,04:48,Fire,False Alarm,Hilltop Circle,The Summit,Numi Park,1,10.4,Yes,No
+INC00724,2024-03-23,14:29,EMS,Medical Emergency,Orchard Way,Lakeside,Numi Park,3,7.2,Pending,No
+INC00506,2024-03-24,16:01,EMS,Stroke,Pine Ridge Road,Old Town,Numi Park,1,14.2,Yes,No
+INC00767,2024-03-24,12:54,Fire,Assist EMS,Orchard Way,Meadowbrook,Numi Park,4,11.4,Yes,No
+INC00991,2024-03-24,20:22,EMS,Chest Pain,Numi Park Boulevard,Millpond District,Numi Park,2,13.6,Yes,No
+INC00381,2024-03-25,09:38,EMS,Chest Pain,Town Center Drive,Pine Ridge,Numi Park,2,6.3,Pending,Yes
+INC00458,2024-03-25,03:37,EMS,Fall,Harbor View Road,Pine Ridge,Numi Park,4,15.9,Yes,No
+INC00463,2024-03-25,21:07,Police,Domestic Disturbance,Willow Creek Drive,The Summit,Numi Park,1,16.8,Pending,Yes
+INC00145,2024-03-26,07:46,EMS,Medical Emergency,Willow Creek Drive,Millpond District,Numi Park,3,14.9,Yes,Yes
+INC00154,2024-03-26,08:42,Fire,Vehicle Fire,Lakeview Drive,The Summit,Numi Park,3,17.9,Yes,No
+INC00481,2024-03-26,05:09,Police,Theft Report,Hilltop Circle,Meadowbrook,Numi Park,2,17.4,Pending,No
+INC00034,2024-03-27,09:54,EMS,Allergic Reaction,Meadow Lane,The Summit,Numi Park,3,12.2,Pending,No
+INC00041,2024-03-28,19:00,Fire,Assist EMS,River Bend Road,Birchwood Estates,Numi Park,2,15.9,Yes,No
+INC00220,2024-03-28,00:26,EMS,Medical Emergency,Valley Road,The Summit,Numi Park,2,11.5,Pending,No
+INC00266,2024-03-28,22:01,Fire,Electrical Issue,Autumn Ridge Road,Valley Commons,Numi Park,2,16.5,Yes,Yes
+INC00555,2024-03-28,07:05,EMS,Stroke,Cobblestone Way,Millpond District,Numi Park,1,16.9,Pending,Yes
+INC00773,2024-03-28,23:33,Fire,CO Alarm,Elm Street,Meadowbrook,Numi Park,3,7.5,Yes,No
+INC00942,2024-03-28,10:26,EMS,Stroke,Willow Creek Drive,Old Town,Numi Park,3,13.1,Yes,Yes
+INC00695,2024-03-29,22:06,EMS,Chest Pain,Mill Pond Road,Millpond District,Numi Park,1,10.2,Yes,No
+INC00734,2024-03-29,20:36,Police,Suspicious Activity,Elm Street,Millpond District,Numi Park,3,3.8,Yes,No
+INC00875,2024-03-29,09:33,EMS,Stroke,Willow Creek Drive,Lakeside,Numi Park,3,2.3,Yes,Yes
+INC01052,2024-03-29,12:46,Fire,Smoke Investigation,Summit Court,Lakeside,Numi Park,1,10.6,Pending,No
+INC00169,2024-03-30,09:00,Fire,Structure Fire,Stonegate Drive,Pine Ridge,Numi Park,4,6.9,Yes,No
+INC00338,2024-03-30,09:17,Fire,Assist EMS,Elm Street,Old Town,Numi Park,2,3.8,Pending,Yes
+INC00931,2024-03-30,06:48,EMS,Overdose,Pine Ridge Road,Birchwood Estates,Numi Park,3,5.5,Yes,Yes
+INC00358,2024-03-31,06:18,EMS,Chest Pain,Cedar Street,Meadowbrook,Numi Park,3,8.0,Yes,Yes
+INC00088,2024-04-01,07:51,Police,Domestic Disturbance,Meadow Lane,Old Town,Numi Park,3,14.7,Yes,Yes
+INC00240,2024-04-01,15:31,Fire,Brush Fire,Harbor View Road,Millpond District,Numi Park,1,4.0,Yes,No
+INC00245,2024-04-01,15:45,Fire,Structure Fire,Numi Park Boulevard,Old Town,Numi Park,1,3.8,Yes,Yes
+INC01195,2024-04-01,23:40,Police,Vehicle Accident,Hilltop Circle,Valley Commons,Numi Park,4,15.9,Yes,Yes
+INC00251,2024-04-02,14:38,Fire,CO Alarm,Numi Park Boulevard,Birchwood Estates,Numi Park,4,13.0,Yes,No
+INC00467,2024-04-02,09:58,EMS,Chest Pain,Numi Park Boulevard,Millpond District,Numi Park,4,15.6,Yes,No
+INC01178,2024-04-02,07:32,EMS,Allergic Reaction,Cedar Street,Old Town,Numi Park,1,4.7,Yes,No
+INC00953,2024-04-03,04:49,EMS,Difficulty Breathing,Harbor View Road,Millpond District,Numi Park,1,10.9,Yes,Yes
+INC01033,2024-04-03,07:56,Police,Domestic Disturbance,Maple Avenue,Valley Commons,Numi Park,1,11.6,Yes,Yes
+INC00454,2024-04-04,01:34,Fire,Electrical Issue,Pine Ridge Road,Valley Commons,Numi Park,4,12.5,Pending,No
+INC00633,2024-04-04,04:38,EMS,Medical Emergency,Meadow Lane,Birchwood Estates,Numi Park,4,16.2,Pending,No
+INC00708,2024-04-04,14:53,Fire,Structure Fire,Fernwood Circle,Meadowbrook,Numi Park,3,13.4,Yes,Yes
+INC01080,2024-04-04,16:59,Fire,False Alarm,Orchard Way,Lakeside,Numi Park,1,4.6,Yes,Yes
+INC00143,2024-04-05,00:42,Fire,Vehicle Fire,Cobblestone Way,Valley Commons,Numi Park,3,10.8,Yes,Yes
+INC00568,2024-04-06,09:53,Police,Traffic Stop,Valley Road,The Summit,Numi Park,2,17.8,Pending,No
+INC01010,2024-04-06,23:19,Police,Traffic Stop,Town Center Drive,Pine Ridge,Numi Park,4,6.4,Yes,Yes
+INC00009,2024-04-07,08:40,Fire,CO Alarm,Cobblestone Way,Meadowbrook,Numi Park,2,12.4,Pending,No
+INC00651,2024-04-07,00:24,Police,Noise Complaint,Maple Avenue,Lakeside,Numi Park,1,16.2,Yes,Yes
+INC00702,2024-04-07,06:34,Police,Traffic Stop,River Bend Road,Millpond District,Numi Park,1,8.5,Yes,No
+INC00981,2024-04-07,19:05,Fire,Vehicle Fire,Old Post Road,Lakeside,Numi Park,1,6.5,Yes,No
+INC00442,2024-04-08,01:28,EMS,Fall,Lakeview Drive,Old Town,Numi Park,4,15.2,Pending,Yes
+INC00730,2024-04-08,09:18,EMS,Medical Emergency,Willow Creek Drive,Old Town,Numi Park,3,15.1,Pending,No
+INC00997,2024-04-08,07:33,Police,Vehicle Accident,Elm Street,Old Town,Numi Park,1,9.0,Yes,No
+INC01066,2024-04-08,02:20,Fire,CO Alarm,Fernwood Circle,The Summit,Numi Park,3,7.2,Yes,Yes
+INC00072,2024-04-09,10:05,Fire,Smoke Investigation,Forest Path,Lakeside,Numi Park,4,2.8,Yes,No
+INC00460,2024-04-09,07:07,EMS,Chest Pain,Town Center Drive,The Summit,Numi Park,3,5.6,Yes,No
+INC00964,2024-04-09,18:04,EMS,Difficulty Breathing,Old Post Road,Pine Ridge,Numi Park,1,16.1,Pending,Yes
+INC00079,2024-04-10,06:33,EMS,Overdose,River Bend Road,Birchwood Estates,Numi Park,4,17.0,Yes,Yes
+INC00417,2024-04-10,06:28,EMS,Vehicle Accident,Valley Road,Pine Ridge,Numi Park,3,5.2,Yes,Yes
+INC00490,2024-04-10,11:06,Police,Vandalism,Meadow Lane,Meadowbrook,Numi Park,2,12.4,Yes,Yes
+INC00640,2024-04-10,09:45,Fire,CO Alarm,Valley Road,Pine Ridge,Numi Park,4,3.9,Yes,Yes
+INC00932,2024-04-10,03:18,EMS,Chest Pain,Autumn Ridge Road,Lakeside,Numi Park,4,17.7,Yes,No
+INC00968,2024-04-10,00:59,Police,Traffic Stop,River Bend Road,Birchwood Estates,Numi Park,3,17.1,Yes,Yes
+INC01091,2024-04-10,17:05,Fire,CO Alarm,Autumn Ridge Road,Birchwood Estates,Numi Park,3,12.4,Yes,No
+INC00469,2024-04-11,07:50,Fire,CO Alarm,Ironwood Street,Old Town,Numi Park,4,12.5,Yes,No
+INC00813,2024-04-11,05:29,Police,Vandalism,Mill Pond Road,Old Town,Numi Park,2,14.5,Yes,Yes
+INC00008,2024-04-12,22:04,Police,Noise Complaint,Numi Park Boulevard,The Summit,Numi Park,1,11.8,Yes,No
+INC00090,2024-04-12,22:44,Fire,Brush Fire,Meadow Lane,Pine Ridge,Numi Park,3,3.4,Yes,Yes
+INC01065,2024-04-12,16:35,Police,Vandalism,River Bend Road,Old Town,Numi Park,3,6.3,Yes,Yes
+INC00121,2024-04-13,10:11,Police,Suspicious Activity,Stonegate Drive,Lakeside,Numi Park,1,14.1,Yes,Yes
+INC00324,2024-04-13,01:38,Fire,Structure Fire,Ironwood Street,Lakeside,Numi Park,1,13.6,Yes,No
+INC00027,2024-04-14,23:00,Fire,Vehicle Fire,Forest Path,Millpond District,Numi Park,1,8.3,Yes,Yes
+INC00127,2024-04-14,09:11,Police,Theft Report,Clover Field Lane,Meadowbrook,Numi Park,1,6.1,Pending,No
+INC00977,2024-04-14,11:05,Police,Theft Report,Lakeview Drive,Pine Ridge,Numi Park,3,15.0,Yes,No
+INC00113,2024-04-15,22:41,Fire,Assist EMS,Mill Pond Road,Meadowbrook,Numi Park,4,10.7,Pending,No
+INC00269,2024-04-15,20:08,EMS,Difficulty Breathing,Birchwood Lane,Meadowbrook,Numi Park,4,11.9,Yes,Yes
+INC00317,2024-04-15,16:57,Fire,Brush Fire,Orchard Way,Birchwood Estates,Numi Park,2,2.5,Yes,Yes
+INC00799,2024-04-15,05:39,Fire,Electrical Issue,Misty Hollow,Birchwood Estates,Numi Park,1,8.5,Yes,Yes
+INC00197,2024-04-16,03:02,Police,Noise Complaint,Mill Pond Road,Valley Commons,Numi Park,2,17.4,Yes,Yes
+INC00509,2024-04-16,14:03,Fire,Smoke Investigation,Lakeview Drive,Meadowbrook,Numi Park,4,8.5,Yes,No
+INC01134,2024-04-16,17:43,Police,Suspicious Activity,Cobblestone Way,The Summit,Numi Park,1,13.1,Pending,No
+INC00359,2024-04-17,12:57,Fire,Smoke Investigation,Fernwood Circle,Pine Ridge,Numi Park,1,15.6,Yes,Yes
+INC00517,2024-04-17,21:11,EMS,Vehicle Accident,Old Post Road,Old Town,Numi Park,3,8.9,Pending,Yes
+INC00557,2024-04-17,03:00,EMS,Medical Emergency,River Bend Road,Valley Commons,Numi Park,4,11.5,Pending,Yes
+INC00623,2024-04-17,19:17,EMS,Stroke,Harbor View Road,Pine Ridge,Numi Park,1,11.8,Yes,Yes
+INC00789,2024-04-17,16:49,Fire,Brush Fire,Summit Court,Millpond District,Numi Park,1,10.6,Yes,Yes
+INC01087,2024-04-17,18:49,EMS,Difficulty Breathing,Town Center Drive,Old Town,Numi Park,1,5.2,Yes,No
+INC01120,2024-04-17,22:22,EMS,Vehicle Accident,Pine Ridge Road,The Summit,Numi Park,4,13.6,Yes,Yes
+INC01180,2024-04-17,10:03,Fire,Smoke Investigation,Misty Hollow,Millpond District,Numi Park,1,15.5,Yes,Yes
+INC00140,2024-04-18,04:53,Fire,Vehicle Fire,Elm Street,The Summit,Numi Park,3,9.2,Pending,No
+INC00345,2024-04-18,12:37,EMS,Overdose,Pine Ridge Road,Pine Ridge,Numi Park,3,7.2,Yes,No
+INC00456,2024-04-18,06:09,EMS,Difficulty Breathing,Blue Heron Way,Birchwood Estates,Numi Park,2,12.9,Yes,No
+INC00923,2024-04-18,09:01,Fire,Brush Fire,Summit Court,Old Town,Numi Park,2,3.8,Yes,No
+INC01030,2024-04-18,22:30,Fire,Electrical Issue,Autumn Ridge Road,Valley Commons,Numi Park,2,12.3,Yes,Yes
+INC00398,2024-04-19,05:44,EMS,Allergic Reaction,Clover Field Lane,Old Town,Numi Park,1,3.9,Yes,Yes
+INC00281,2024-04-20,10:07,EMS,Chest Pain,Harbor View Road,The Summit,Numi Park,4,16.6,Yes,No
+INC00484,2024-04-20,06:10,Fire,Structure Fire,Lakeview Drive,Valley Commons,Numi Park,2,6.8,Yes,No
+INC00500,2024-04-20,05:31,Police,Theft Report,Ironwood Street,Millpond District,Numi Park,3,12.6,Yes,Yes
+INC00598,2024-04-20,06:27,Police,Traffic Stop,Maple Avenue,Lakeside,Numi Park,2,7.5,Yes,Yes
+INC00670,2024-04-20,06:50,Fire,False Alarm,River Bend Road,Pine Ridge,Numi Park,3,3.6,Yes,Yes
+INC01060,2024-04-20,09:25,EMS,Stroke,Orchard Way,Birchwood Estates,Numi Park,2,10.8,Yes,Yes
+INC00407,2024-04-21,06:59,Police,Noise Complaint,Elm Street,Meadowbrook,Numi Park,2,8.4,Yes,No
+INC00764,2024-04-21,08:07,Police,Traffic Stop,Clover Field Lane,The Summit,Numi Park,3,16.7,Yes,Yes
+INC00845,2024-04-21,19:34,EMS,Fall,Ironwood Street,Valley Commons,Numi Park,3,8.1,Pending,Yes
+INC00876,2024-04-21,05:39,Fire,Brush Fire,Willow Creek Drive,Valley Commons,Numi Park,3,8.0,Pending,Yes
+INC01183,2024-04-21,06:57,Police,Domestic Disturbance,Fernwood Circle,The Summit,Numi Park,1,12.7,Yes,Yes
+INC00522,2024-04-22,02:58,Police,Noise Complaint,Summit Court,Pine Ridge,Numi Park,4,9.2,Pending,No
+INC00534,2024-04-22,11:25,Police,Suspicious Activity,Numi Park Boulevard,The Summit,Numi Park,1,17.8,Yes,Yes
+INC00951,2024-04-22,19:19,Fire,Structure Fire,Clover Field Lane,Valley Commons,Numi Park,4,10.0,Yes,No
+INC00184,2024-04-23,21:04,Fire,CO Alarm,Fernwood Circle,Millpond District,Numi Park,3,10.0,Yes,No
+INC00421,2024-04-23,12:03,Fire,Structure Fire,Mill Pond Road,Meadowbrook,Numi Park,3,3.7,Yes,No
+INC00843,2024-04-23,09:35,Fire,Vehicle Fire,Orchard Way,Valley Commons,Numi Park,2,5.1,Yes,Yes
+INC00001,2024-04-24,05:38,Police,Suspicious Activity,Numi Park Boulevard,Pine Ridge,Numi Park,3,16.0,Pending,No
+INC00270,2024-04-24,11:35,EMS,Allergic Reaction,Sunrise Blvd,Old Town,Numi Park,4,8.1,Pending,No
+INC00549,2024-04-24,19:54,Fire,CO Alarm,Orchard Way,Millpond District,Numi Park,2,3.1,Yes,Yes
+INC00725,2024-04-24,19:38,EMS,Stroke,Willow Creek Drive,Old Town,Numi Park,4,3.3,Yes,No
+INC00792,2024-04-24,15:51,Police,Welfare Check,Sunrise Blvd,Lakeside,Numi Park,4,13.6,Pending,No
+INC00910,2024-04-24,19:42,Police,Vandalism,Numi Park Boulevard,Meadowbrook,Numi Park,1,6.6,Yes,Yes
+INC00427,2024-04-25,10:09,Police,Noise Complaint,Stonegate Drive,Pine Ridge,Numi Park,1,2.1,Yes,Yes
+INC00660,2024-04-25,18:12,Fire,False Alarm,Old Post Road,Millpond District,Numi Park,3,15.4,Yes,No
+INC00541,2024-04-26,08:31,EMS,Overdose,Misty Hollow,Millpond District,Numi Park,2,14.1,Yes,No
+INC00720,2024-04-26,16:56,Fire,Electrical Issue,Elm Street,Old Town,Numi Park,3,15.0,Pending,Yes
+INC01086,2024-04-26,22:43,Police,Vandalism,Cedar Street,Millpond District,Numi Park,2,6.3,Yes,Yes
+INC01088,2024-04-26,22:39,Fire,Structure Fire,River Bend Road,Lakeside,Numi Park,4,12.5,Yes,Yes
+INC01112,2024-04-26,23:10,Fire,Brush Fire,Old Post Road,Pine Ridge,Numi Park,1,4.0,Yes,No
+INC01122,2024-04-27,16:17,Police,Suspicious Activity,Town Center Drive,The Summit,Numi Park,4,13.3,Yes,Yes
+INC00250,2024-04-28,06:19,EMS,Stroke,River Bend Road,Pine Ridge,Numi Park,2,4.8,Yes,No
+INC00770,2024-04-28,11:26,EMS,Medical Emergency,Cobblestone Way,Meadowbrook,Numi Park,4,11.4,Pending,Yes
+INC01182,2024-04-28,21:01,Police,Vandalism,Birchwood Lane,The Summit,Numi Park,3,9.5,Pending,Yes
+INC00176,2024-04-29,17:16,Police,Domestic Disturbance,Forest Path,Old Town,Numi Park,3,12.8,Yes,Yes
+INC00289,2024-04-29,04:41,Fire,Assist EMS,Forest Path,Meadowbrook,Numi Park,3,6.2,Pending,No
+INC00336,2024-04-29,06:08,Fire,Electrical Issue,Mill Pond Road,Lakeside,Numi Park,1,9.1,Yes,Yes
+INC00709,2024-04-29,17:23,EMS,Fall,Willow Creek Drive,The Summit,Numi Park,4,12.8,Yes,Yes
+INC00483,2024-04-30,02:56,Police,Domestic Disturbance,Autumn Ridge Road,Lakeside,Numi Park,4,2.0,Yes,Yes
+INC00543,2024-04-30,11:06,Fire,Electrical Issue,Meadow Lane,Birchwood Estates,Numi Park,2,16.1,Yes,No
+INC00943,2024-04-30,00:54,EMS,Allergic Reaction,Fernwood Circle,Millpond District,Numi Park,1,13.7,Yes,No
+INC00999,2024-04-30,08:28,EMS,Difficulty Breathing,Ironwood Street,Birchwood Estates,Numi Park,3,7.2,Yes,Yes
+INC01012,2024-04-30,22:02,Fire,Electrical Issue,Orchard Way,Valley Commons,Numi Park,2,7.7,Yes,Yes
+INC00080,2024-05-01,13:46,EMS,Fall,Cobblestone Way,Meadowbrook,Numi Park,2,6.7,Yes,Yes
+INC00230,2024-05-01,03:29,EMS,Vehicle Accident,Blue Heron Way,Birchwood Estates,Numi Park,4,10.4,Yes,Yes
+INC00441,2024-05-01,11:25,Police,Welfare Check,Old Post Road,Pine Ridge,Numi Park,3,16.8,Yes,Yes
+INC00732,2024-05-01,15:56,Fire,Structure Fire,Valley Road,Millpond District,Numi Park,2,2.3,Pending,Yes
+INC00758,2024-05-01,22:53,EMS,Difficulty Breathing,Summit Court,The Summit,Numi Park,4,10.3,Yes,Yes
+INC00811,2024-05-01,12:30,EMS,Stroke,Fernwood Circle,Lakeside,Numi Park,4,9.2,Yes,No
+INC00917,2024-05-01,04:16,EMS,Stroke,Blue Heron Way,Old Town,Numi Park,3,6.5,Yes,Yes
+INC00187,2024-05-02,12:02,EMS,Overdose,Meadow Lane,Millpond District,Numi Park,3,16.2,Yes,No
+INC00497,2024-05-02,05:42,Fire,Vehicle Fire,Valley Road,Valley Commons,Numi Park,3,13.2,Pending,Yes
+INC00680,2024-05-02,07:47,Fire,Smoke Investigation,Old Post Road,Pine Ridge,Numi Park,4,14.4,Yes,No
+INC00938,2024-05-02,01:16,Fire,Brush Fire,Birchwood Lane,Millpond District,Numi Park,1,8.3,Yes,No
+INC00973,2024-05-02,16:52,Police,Traffic Stop,Sunrise Blvd,Old Town,Numi Park,3,11.8,Yes,Yes
+INC00030,2024-05-03,05:40,EMS,Chest Pain,Clover Field Lane,Pine Ridge,Numi Park,4,8.0,Yes,No
+INC00075,2024-05-03,10:02,EMS,Medical Emergency,Sunrise Blvd,Millpond District,Numi Park,4,11.7,Pending,Yes
+INC00940,2024-05-04,07:06,Police,Noise Complaint,Hilltop Circle,Meadowbrook,Numi Park,1,5.2,Yes,No
+INC00475,2024-05-05,16:17,Police,Traffic Stop,Willow Creek Drive,Lakeside,Numi Park,2,16.6,Yes,Yes
+INC00827,2024-05-05,06:19,EMS,Medical Emergency,Valley Road,Old Town,Numi Park,2,17.4,Yes,Yes
+INC00501,2024-05-06,03:39,EMS,Stroke,Elm Street,Old Town,Numi Park,3,9.2,Yes,Yes
+INC01175,2024-05-06,17:40,Police,Domestic Disturbance,Harbor View Road,Millpond District,Numi Park,1,11.2,Yes,Yes
+INC00111,2024-05-07,13:28,Police,Vandalism,Ironwood Street,Pine Ridge,Numi Park,3,12.4,Pending,No
+INC00761,2024-05-07,04:34,EMS,Difficulty Breathing,Forest Path,Millpond District,Numi Park,2,11.3,Yes,Yes
+INC00296,2024-05-08,02:29,EMS,Fall,Willow Creek Drive,Millpond District,Numi Park,3,4.5,Yes,Yes
+INC00570,2024-05-08,05:49,EMS,Stroke,Old Post Road,Valley Commons,Numi Park,3,6.8,Yes,No
+INC00741,2024-05-08,15:12,EMS,Allergic Reaction,Clover Field Lane,The Summit,Numi Park,4,3.1,Yes,Yes
+INC01016,2024-05-08,13:32,Police,Noise Complaint,Misty Hollow,Pine Ridge,Numi Park,3,4.0,Yes,Yes
+INC00085,2024-05-09,19:13,Police,Vehicle Accident,Fernwood Circle,Lakeside,Numi Park,4,7.8,Yes,Yes
+INC00864,2024-05-09,13:15,Fire,Electrical Issue,Old Post Road,Valley Commons,Numi Park,4,2.8,Yes,No
+INC00221,2024-05-10,08:20,EMS,Medical Emergency,Sunrise Blvd,The Summit,Numi Park,3,2.8,Yes,No
+INC00485,2024-05-10,02:39,EMS,Fall,Maple Avenue,Meadowbrook,Numi Park,2,13.7,Pending,No
+INC00752,2024-05-10,19:52,EMS,Fall,Ironwood Street,Birchwood Estates,Numi Park,2,15.9,Yes,No
+INC00044,2024-05-11,11:25,Fire,CO Alarm,Old Post Road,Birchwood Estates,Numi Park,4,4.4,Pending,No
+INC00104,2024-05-11,12:17,EMS,Stroke,Mill Pond Road,Old Town,Numi Park,2,10.4,Yes,Yes
+INC01063,2024-05-11,16:14,Fire,Structure Fire,Birchwood Lane,The Summit,Numi Park,2,3.1,Yes,Yes
+INC00753,2024-05-12,03:35,EMS,Chest Pain,River Bend Road,Birchwood Estates,Numi Park,2,4.1,Yes,No
+INC00801,2024-05-12,19:43,Police,Noise Complaint,Numi Park Boulevard,Millpond District,Numi Park,3,14.2,Yes,No
+INC00120,2024-05-13,15:16,Police,Vandalism,Valley Road,Lakeside,Numi Park,1,5.3,Yes,No
+INC00404,2024-05-13,08:27,EMS,Stroke,Maple Avenue,The Summit,Numi Park,1,17.4,Pending,Yes
+INC00841,2024-05-13,07:33,Fire,False Alarm,Pine Ridge Road,The Summit,Numi Park,2,11.2,Pending,No
+INC01127,2024-05-13,23:22,Fire,Brush Fire,Town Center Drive,Millpond District,Numi Park,1,14.7,Yes,No
+INC00209,2024-05-14,07:37,EMS,Stroke,Misty Hollow,Old Town,Numi Park,1,5.0,Yes,Yes
+INC00259,2024-05-14,01:47,Police,Traffic Stop,Autumn Ridge Road,Millpond District,Numi Park,4,16.4,Yes,Yes
+INC00808,2024-05-14,05:10,Fire,Brush Fire,Misty Hollow,The Summit,Numi Park,3,12.9,Yes,No
+INC00927,2024-05-14,19:22,Fire,Vehicle Fire,Forest Path,Birchwood Estates,Numi Park,1,11.3,Pending,Yes
+INC00279,2024-05-15,20:28,Police,Traffic Stop,Numi Park Boulevard,The Summit,Numi Park,1,2.2,Pending,Yes
+INC00505,2024-05-15,17:05,Police,Vandalism,Sunrise Blvd,Valley Commons,Numi Park,1,10.0,Pending,Yes
+INC00790,2024-05-15,22:01,Police,Theft Report,Fernwood Circle,Old Town,Numi Park,1,17.1,Yes,Yes
+INC00935,2024-05-15,18:54,EMS,Difficulty Breathing,Misty Hollow,Pine Ridge,Numi Park,1,7.9,Yes,No
+INC01064,2024-05-15,03:57,Fire,CO Alarm,Stonegate Drive,Birchwood Estates,Numi Park,2,7.2,Yes,No
+INC00129,2024-05-16,16:12,EMS,Chest Pain,Misty Hollow,The Summit,Numi Park,4,15.4,Yes,No
+INC00616,2024-05-16,06:28,EMS,Difficulty Breathing,Autumn Ridge Road,Pine Ridge,Numi Park,4,10.6,Yes,No
+INC00061,2024-05-17,23:44,EMS,Chest Pain,Summit Court,Meadowbrook,Numi Park,2,3.4,Yes,No
+INC00494,2024-05-17,19:11,Fire,CO Alarm,Summit Court,The Summit,Numi Park,3,11.0,Yes,No
+INC00606,2024-05-17,23:54,EMS,Stroke,Orchard Way,Birchwood Estates,Numi Park,4,4.7,Yes,No
+INC00617,2024-05-17,03:14,Fire,Vehicle Fire,Lakeview Drive,Millpond District,Numi Park,1,4.9,Yes,No
+INC00859,2024-05-17,05:49,Fire,False Alarm,Willow Creek Drive,Meadowbrook,Numi Park,4,13.2,Pending,No
+INC00880,2024-05-17,21:21,Fire,Brush Fire,Forest Path,Lakeside,Numi Park,3,11.1,Yes,Yes
+INC00945,2024-05-17,02:59,EMS,Stroke,Town Center Drive,Millpond District,Numi Park,4,10.8,Pending,Yes
+INC01102,2024-05-17,23:37,Fire,Brush Fire,Valley Road,Pine Ridge,Numi Park,3,11.0,Pending,No
+INC00382,2024-05-19,08:50,Fire,Smoke Investigation,Blue Heron Way,The Summit,Numi Park,2,12.9,Pending,No
+INC00420,2024-05-19,06:33,Police,Vehicle Accident,Cedar Street,Valley Commons,Numi Park,2,6.0,Yes,No
+INC00657,2024-05-19,01:34,Fire,Smoke Investigation,Maple Avenue,Meadowbrook,Numi Park,1,10.0,Pending,Yes
+INC00871,2024-05-19,15:42,EMS,Overdose,River Bend Road,Valley Commons,Numi Park,1,9.7,Yes,No
+INC01154,2024-05-19,15:07,EMS,Allergic Reaction,Hilltop Circle,Lakeside,Numi Park,2,14.0,Yes,Yes
+INC00144,2024-05-20,11:43,EMS,Medical Emergency,Cobblestone Way,Meadowbrook,Numi Park,1,7.9,Yes,Yes
+INC00190,2024-05-20,14:42,Police,Suspicious Activity,River Bend Road,Lakeside,Numi Park,2,9.1,Yes,Yes
+INC01009,2024-05-20,00:18,EMS,Fall,Old Post Road,Birchwood Estates,Numi Park,2,11.6,Yes,Yes
+INC01090,2024-05-20,15:45,Police,Noise Complaint,Old Post Road,Meadowbrook,Numi Park,1,13.6,Yes,No
+INC01194,2024-05-20,11:48,Police,Vehicle Accident,Autumn Ridge Road,Valley Commons,Numi Park,2,11.1,Yes,No
+INC00303,2024-05-21,08:38,Fire,Brush Fire,Cedar Street,Valley Commons,Numi Park,1,10.5,Pending,Yes
+INC00971,2024-05-21,05:02,Fire,Assist EMS,Cedar Street,Millpond District,Numi Park,1,17.2,Yes,No
+INC00215,2024-05-22,20:10,EMS,Difficulty Breathing,Blue Heron Way,The Summit,Numi Park,3,8.5,Yes,Yes
+INC00611,2024-05-22,09:29,EMS,Overdose,Blue Heron Way,Old Town,Numi Park,2,13.7,Pending,No
+INC00757,2024-05-22,07:07,Police,Vandalism,Willow Creek Drive,Lakeside,Numi Park,1,2.0,Yes,Yes
+INC00802,2024-05-22,16:36,Police,Domestic Disturbance,Elm Street,Birchwood Estates,Numi Park,1,11.6,Yes,No
+INC00950,2024-05-23,05:38,Fire,Electrical Issue,Summit Court,The Summit,Numi Park,4,3.6,Pending,No
+INC01192,2024-05-23,20:22,EMS,Chest Pain,Cobblestone Way,The Summit,Numi Park,1,7.0,Yes,Yes
+INC00855,2024-05-24,11:49,Fire,Assist EMS,Pine Ridge Road,Millpond District,Numi Park,4,9.3,Pending,No
+INC01107,2024-05-24,05:23,Fire,False Alarm,Stonegate Drive,Lakeside,Numi Park,2,12.2,Yes,No
+INC00562,2024-05-25,06:14,Fire,CO Alarm,Fernwood Circle,Meadowbrook,Numi Park,3,11.2,Yes,Yes
+INC00662,2024-05-25,14:05,EMS,Vehicle Accident,Autumn Ridge Road,Birchwood Estates,Numi Park,2,10.0,Yes,No
+INC00139,2024-05-26,05:45,Police,Vehicle Accident,Blue Heron Way,Lakeside,Numi Park,1,5.6,Pending,No
+INC00597,2024-05-26,22:39,EMS,Chest Pain,Lakeview Drive,The Summit,Numi Park,2,4.4,Pending,No
+INC00609,2024-05-26,09:31,Police,Domestic Disturbance,Clover Field Lane,The Summit,Numi Park,2,9.2,Yes,Yes
+INC01142,2024-05-26,21:03,Fire,Smoke Investigation,Sunrise Blvd,Old Town,Numi Park,3,7.4,Yes,Yes
+INC00897,2024-05-27,20:07,EMS,Stroke,Cedar Street,Meadowbrook,Numi Park,3,3.1,Yes,Yes
+INC00644,2024-05-28,19:59,EMS,Overdose,Pine Ridge Road,Old Town,Numi Park,4,4.0,Yes,Yes
+INC01109,2024-05-28,10:09,Fire,Smoke Investigation,Numi Park Boulevard,The Summit,Numi Park,4,12.5,Pending,No
+INC00166,2024-05-29,06:47,Police,Domestic Disturbance,Summit Court,Birchwood Estates,Numi Park,2,17.7,Yes,Yes
+INC00608,2024-05-29,05:36,EMS,Allergic Reaction,Blue Heron Way,Lakeside,Numi Park,2,2.8,Pending,Yes
+INC00664,2024-05-29,18:38,EMS,Allergic Reaction,Maple Avenue,Birchwood Estates,Numi Park,4,2.6,Yes,No
+INC00781,2024-05-29,20:39,EMS,Medical Emergency,Elm Street,Millpond District,Numi Park,1,6.8,Yes,Yes
+INC00946,2024-05-30,04:13,Fire,Electrical Issue,River Bend Road,Old Town,Numi Park,3,2.4,Yes,No
+INC00954,2024-05-30,12:58,Fire,False Alarm,Misty Hollow,Lakeside,Numi Park,2,4.0,Yes,Yes
+INC00290,2024-05-31,21:41,Police,Vandalism,Cobblestone Way,Old Town,Numi Park,1,5.5,Pending,Yes
+INC00322,2024-05-31,11:40,Fire,Smoke Investigation,Harbor View Road,The Summit,Numi Park,4,8.9,Yes,No
+INC01067,2024-05-31,22:51,Police,Domestic Disturbance,Mill Pond Road,Lakeside,Numi Park,4,12.0,Yes,No
+INC00292,2024-06-01,21:19,Fire,Vehicle Fire,Ironwood Street,Old Town,Numi Park,2,10.2,Yes,No
+INC00306,2024-06-01,17:12,EMS,Difficulty Breathing,Summit Court,Lakeside,Numi Park,2,3.4,Yes,Yes
+INC00665,2024-06-01,02:57,Fire,False Alarm,Harbor View Road,Meadowbrook,Numi Park,3,3.9,Yes,Yes
+INC00791,2024-06-01,08:42,Police,Theft Report,Autumn Ridge Road,Millpond District,Numi Park,3,5.3,Pending,Yes
+INC01020,2024-06-01,21:59,Fire,Smoke Investigation,Meadow Lane,Valley Commons,Numi Park,4,2.7,Pending,Yes
+INC00521,2024-06-02,12:51,Police,Vandalism,Numi Park Boulevard,Millpond District,Numi Park,4,15.1,Yes,No
+INC00170,2024-06-03,10:43,Fire,False Alarm,Cedar Street,Pine Ridge,Numi Park,2,6.2,Pending,No
+INC00433,2024-06-03,06:14,Police,Domestic Disturbance,Birchwood Lane,Old Town,Numi Park,2,14.5,Yes,No
+INC00771,2024-06-03,00:40,Police,Vehicle Accident,Town Center Drive,Millpond District,Numi Park,4,16.8,Yes,Yes
+INC00471,2024-06-04,11:31,EMS,Stroke,Old Post Road,Pine Ridge,Numi Park,2,4.3,Yes,Yes
+INC00683,2024-06-04,06:28,EMS,Fall,Mill Pond Road,Pine Ridge,Numi Park,3,7.1,Pending,No
+INC01191,2024-06-04,18:07,EMS,Fall,Forest Path,The Summit,Numi Park,2,16.0,Pending,Yes
+INC00102,2024-06-05,09:28,Police,Domestic Disturbance,Blue Heron Way,The Summit,Numi Park,1,11.9,Yes,No
+INC00538,2024-06-05,19:39,Police,Noise Complaint,Old Post Road,The Summit,Numi Park,1,11.5,Pending,No
+INC00342,2024-06-06,05:49,Fire,Brush Fire,Blue Heron Way,Millpond District,Numi Park,2,10.4,Pending,Yes
+INC00706,2024-06-07,19:00,Fire,Vehicle Fire,Clover Field Lane,The Summit,Numi Park,4,9.1,Yes,Yes
+INC00833,2024-06-07,16:12,Police,Vandalism,Harbor View Road,Valley Commons,Numi Park,3,7.1,Yes,No
+INC00929,2024-06-07,11:06,EMS,Stroke,Lakeview Drive,Birchwood Estates,Numi Park,4,16.3,Yes,No
+INC00002,2024-06-08,03:34,EMS,Medical Emergency,Birchwood Lane,Old Town,Numi Park,4,7.9,Pending,Yes
+INC00393,2024-06-08,11:23,Fire,False Alarm,Clover Field Lane,Lakeside,Numi Park,4,16.4,Yes,Yes
+INC00405,2024-06-08,17:11,Fire,Brush Fire,Meadow Lane,Lakeside,Numi Park,3,2.6,Yes,No
+INC00352,2024-06-09,13:55,Police,Domestic Disturbance,Harbor View Road,Old Town,Numi Park,4,17.6,Yes,Yes
+INC00400,2024-06-09,00:29,Police,Suspicious Activity,Maple Avenue,Lakeside,Numi Park,2,12.5,Pending,Yes
+INC00499,2024-06-09,12:54,EMS,Difficulty Breathing,Pine Ridge Road,Millpond District,Numi Park,2,9.6,Pending,No
+INC00536,2024-06-09,02:23,EMS,Vehicle Accident,Forest Path,The Summit,Numi Park,2,12.4,Yes,No
+INC00643,2024-06-09,22:08,EMS,Difficulty Breathing,Pine Ridge Road,Millpond District,Numi Park,2,13.0,Yes,Yes
+INC00848,2024-06-09,16:20,EMS,Chest Pain,Summit Court,Valley Commons,Numi Park,4,9.3,Pending,No
+INC00175,2024-06-10,08:50,Police,Vehicle Accident,Ironwood Street,Valley Commons,Numi Park,2,5.2,Pending,Yes
+INC00747,2024-06-10,16:34,EMS,Chest Pain,Forest Path,Meadowbrook,Numi Park,1,11.8,Yes,No
+INC00998,2024-06-10,12:32,Police,Noise Complaint,Clover Field Lane,Pine Ridge,Numi Park,2,9.7,Pending,Yes
+INC00465,2024-06-11,06:35,EMS,Medical Emergency,Pine Ridge Road,Lakeside,Numi Park,4,2.9,Pending,Yes
+INC01168,2024-06-11,05:18,Police,Suspicious Activity,Cedar Street,Meadowbrook,Numi Park,1,2.7,Yes,Yes
+INC00062,2024-06-12,10:29,Fire,Assist EMS,Summit Court,Millpond District,Numi Park,4,12.1,Pending,No
+INC00533,2024-06-12,03:48,EMS,Difficulty Breathing,Birchwood Lane,Meadowbrook,Numi Park,3,4.4,Yes,Yes
+INC00584,2024-06-12,22:23,Fire,Brush Fire,Misty Hollow,Valley Commons,Numi Park,2,12.4,Yes,No
+INC00909,2024-06-12,12:27,EMS,Difficulty Breathing,Maple Avenue,The Summit,Numi Park,2,16.1,Yes,Yes
+INC00238,2024-06-13,19:17,Police,Noise Complaint,Birchwood Lane,Meadowbrook,Numi Park,4,4.6,Yes,No
+INC00252,2024-06-13,04:40,EMS,Allergic Reaction,Clover Field Lane,Lakeside,Numi Park,4,3.2,Pending,No
+INC00284,2024-06-13,01:36,EMS,Stroke,Sunrise Blvd,Old Town,Numi Park,2,3.1,Yes,No
+INC00309,2024-06-13,13:06,Fire,Electrical Issue,Sunrise Blvd,Meadowbrook,Numi Park,3,3.2,Yes,Yes
+INC00838,2024-06-13,08:50,Fire,Structure Fire,Numi Park Boulevard,Millpond District,Numi Park,1,10.9,Yes,Yes
+INC00165,2024-06-14,07:25,EMS,Allergic Reaction,Mill Pond Road,Valley Commons,Numi Park,3,12.2,Yes,Yes
+INC00370,2024-06-14,04:04,EMS,Fall,River Bend Road,Pine Ridge,Numi Park,4,7.1,Yes,Yes
+INC00551,2024-06-14,09:53,EMS,Stroke,Maple Avenue,Pine Ridge,Numi Park,1,7.7,Yes,Yes
+INC00884,2024-06-14,10:39,EMS,Medical Emergency,Meadow Lane,Old Town,Numi Park,1,6.7,Yes,No
+INC01114,2024-06-14,16:25,Fire,Brush Fire,Stonegate Drive,Old Town,Numi Park,1,11.6,Yes,No
+INC00022,2024-06-15,11:44,Fire,Structure Fire,Valley Road,Meadowbrook,Numi Park,2,13.2,Yes,No
+INC00293,2024-06-15,06:14,Police,Vandalism,Willow Creek Drive,Millpond District,Numi Park,4,17.1,Yes,No
+INC01005,2024-06-15,04:14,EMS,Overdose,Lakeview Drive,Millpond District,Numi Park,4,3.0,Pending,Yes
+INC00560,2024-06-16,17:25,Fire,Smoke Investigation,Elm Street,Valley Commons,Numi Park,4,12.5,Yes,No
+INC00939,2024-06-16,13:20,Fire,Structure Fire,Meadow Lane,Old Town,Numi Park,4,6.8,Yes,No
+INC00996,2024-06-16,07:57,Police,Welfare Check,Misty Hollow,Birchwood Estates,Numi Park,1,6.1,Pending,Yes
+INC01049,2024-06-16,20:12,Police,Welfare Check,Mill Pond Road,Lakeside,Numi Park,2,14.2,Yes,Yes
+INC00005,2024-06-17,19:01,Fire,Vehicle Fire,Pine Ridge Road,Lakeside,Numi Park,1,3.9,Pending,Yes
+INC00035,2024-06-17,06:53,Fire,False Alarm,Misty Hollow,Old Town,Numi Park,1,10.1,Yes,No
+INC00529,2024-06-17,22:58,Fire,Structure Fire,Elm Street,Valley Commons,Numi Park,1,15.6,Yes,Yes
+INC00986,2024-06-18,02:31,Police,Vehicle Accident,Misty Hollow,Meadowbrook,Numi Park,2,9.8,Yes,No
+INC00132,2024-06-19,04:27,Police,Traffic Stop,Old Post Road,Birchwood Estates,Numi Park,2,6.2,Yes,No
+INC00507,2024-06-19,17:58,Fire,Structure Fire,Harbor View Road,Birchwood Estates,Numi Park,2,6.1,Yes,Yes
+INC00649,2024-06-19,07:32,EMS,Stroke,Numi Park Boulevard,Millpond District,Numi Park,4,7.3,Yes,Yes
+INC00778,2024-06-19,17:28,Police,Domestic Disturbance,Cobblestone Way,Valley Commons,Numi Park,4,14.6,Yes,Yes
+INC01038,2024-06-19,17:10,Fire,Smoke Investigation,River Bend Road,Lakeside,Numi Park,3,4.0,Yes,No
+INC00334,2024-06-20,04:10,Fire,Brush Fire,Harbor View Road,Lakeside,Numi Park,3,11.8,Pending,Yes
+INC00696,2024-06-20,02:31,EMS,Difficulty Breathing,Cobblestone Way,Valley Commons,Numi Park,4,6.1,Yes,Yes
+INC00807,2024-06-20,17:37,Fire,False Alarm,Mill Pond Road,Old Town,Numi Park,4,10.7,Yes,No
+INC01045,2024-06-20,22:25,EMS,Overdose,Mill Pond Road,Lakeside,Numi Park,3,12.1,Yes,Yes
+INC00480,2024-06-21,04:06,EMS,Fall,Clover Field Lane,Birchwood Estates,Numi Park,4,11.6,Yes,No
+INC00523,2024-06-21,11:34,EMS,Vehicle Accident,Harbor View Road,Valley Commons,Numi Park,1,11.1,Pending,No
+INC00804,2024-06-21,01:47,EMS,Chest Pain,Birchwood Lane,Pine Ridge,Numi Park,3,6.6,Yes,No
+INC00904,2024-06-21,20:05,Fire,False Alarm,Clover Field Lane,Lakeside,Numi Park,1,6.8,Yes,No
+INC00239,2024-06-22,10:15,Police,Suspicious Activity,Summit Court,Old Town,Numi Park,4,15.7,Pending,Yes
+INC00316,2024-06-22,16:23,Fire,Brush Fire,Clover Field Lane,Meadowbrook,Numi Park,2,8.2,Pending,No
+INC00684,2024-06-22,09:07,Police,Welfare Check,Pine Ridge Road,Valley Commons,Numi Park,2,3.8,Pending,No
+INC01011,2024-06-22,08:45,Fire,Smoke Investigation,Autumn Ridge Road,Old Town,Numi Park,4,15.7,Yes,Yes
+INC00135,2024-06-23,20:26,Fire,Brush Fire,Fernwood Circle,Lakeside,Numi Park,3,15.0,Yes,Yes
+INC00216,2024-06-23,22:55,Police,Welfare Check,Hilltop Circle,Valley Commons,Numi Park,3,11.9,Yes,No
+INC00263,2024-06-23,23:14,EMS,Medical Emergency,Pine Ridge Road,Valley Commons,Numi Park,1,4.5,Pending,No
+INC00714,2024-06-23,22:00,EMS,Fall,Cedar Street,Old Town,Numi Park,2,15.7,Yes,No
+INC00719,2024-06-23,23:37,EMS,Medical Emergency,Old Post Road,Old Town,Numi Park,2,9.1,Yes,Yes
+INC00167,2024-06-24,08:26,Fire,Vehicle Fire,Pine Ridge Road,Pine Ridge,Numi Park,1,3.2,Yes,No
+INC00332,2024-06-24,06:30,Police,Noise Complaint,Cedar Street,Valley Commons,Numi Park,2,8.0,Yes,Yes
+INC00343,2024-06-24,22:04,Police,Suspicious Activity,Misty Hollow,Millpond District,Numi Park,2,17.7,Yes,No
+INC01072,2024-06-24,07:25,Police,Noise Complaint,Ironwood Street,Pine Ridge,Numi Park,2,12.8,Yes,Yes
+INC00026,2024-06-25,07:12,Fire,CO Alarm,Clover Field Lane,Old Town,Numi Park,1,3.9,Yes,No
+INC00432,2024-06-25,08:37,Police,Welfare Check,Mill Pond Road,Pine Ridge,Numi Park,2,3.0,Yes,Yes
+INC00768,2024-06-25,17:56,Police,Domestic Disturbance,Autumn Ridge Road,Millpond District,Numi Park,3,3.0,Yes,No
+INC00814,2024-06-25,15:41,EMS,Vehicle Accident,Orchard Way,Millpond District,Numi Park,2,16.9,Yes,Yes
+INC00830,2024-06-25,11:13,Police,Traffic Stop,Willow Creek Drive,Meadowbrook,Numi Park,1,15.9,Yes,Yes
+INC00853,2024-06-25,12:01,Fire,Structure Fire,Blue Heron Way,Lakeside,Numi Park,2,13.6,Yes,No
+INC00870,2024-06-25,11:36,Police,Vandalism,Old Post Road,Birchwood Estates,Numi Park,1,2.9,Yes,No
+INC01074,2024-06-25,21:41,EMS,Overdose,Harbor View Road,Millpond District,Numi Park,4,17.6,Yes,No
+INC00128,2024-06-26,16:19,EMS,Allergic Reaction,Pine Ridge Road,Lakeside,Numi Park,4,9.9,Pending,No
+INC00234,2024-06-26,20:37,Police,Vehicle Accident,Stonegate Drive,Valley Commons,Numi Park,1,10.2,Yes,Yes
+INC00282,2024-06-26,00:05,Fire,Electrical Issue,Stonegate Drive,Birchwood Estates,Numi Park,2,17.7,Yes,Yes
+INC00614,2024-06-26,12:46,EMS,Difficulty Breathing,Clover Field Lane,Millpond District,Numi Park,1,5.9,Pending,No
+INC00010,2024-06-27,04:46,Police,Welfare Check,Blue Heron Way,The Summit,Numi Park,4,7.0,Pending,Yes
+INC00228,2024-06-28,23:37,Police,Noise Complaint,Town Center Drive,Valley Commons,Numi Park,3,4.6,Yes,Yes
+INC00688,2024-06-28,20:03,EMS,Chest Pain,Sunrise Blvd,Old Town,Numi Park,1,5.2,Pending,No
+INC00776,2024-06-28,22:47,Fire,Assist EMS,Cedar Street,The Summit,Numi Park,4,16.0,Yes,No
+INC00903,2024-06-28,02:19,Police,Vehicle Accident,Autumn Ridge Road,Pine Ridge,Numi Park,4,10.5,Yes,No
+INC00922,2024-06-28,07:53,Police,Vehicle Accident,Cobblestone Way,Birchwood Estates,Numi Park,4,3.5,Yes,No
+INC00226,2024-06-29,11:05,Fire,CO Alarm,Harbor View Road,Meadowbrook,Numi Park,1,8.3,Yes,Yes
+INC00018,2024-07-01,03:18,Fire,CO Alarm,Cobblestone Way,Valley Commons,Numi Park,3,3.3,Pending,No
+INC00646,2024-07-01,00:40,Fire,Assist EMS,Town Center Drive,Meadowbrook,Numi Park,1,17.6,Yes,Yes
+INC00907,2024-07-01,07:19,EMS,Chest Pain,Fernwood Circle,Pine Ridge,Numi Park,1,5.1,Yes,No
+INC01139,2024-07-01,18:19,EMS,Allergic Reaction,Town Center Drive,Millpond District,Numi Park,4,7.0,Yes,No
+INC00179,2024-07-02,07:44,Police,Suspicious Activity,Numi Park Boulevard,Meadowbrook,Numi Park,4,17.3,Yes,Yes
+INC00414,2024-07-02,21:31,Fire,Smoke Investigation,Ironwood Street,Pine Ridge,Numi Park,3,11.6,Pending,Yes
+INC00635,2024-07-02,02:11,EMS,Difficulty Breathing,Meadow Lane,Valley Commons,Numi Park,1,12.3,Yes,No
+INC00751,2024-07-02,19:38,Fire,Vehicle Fire,Pine Ridge Road,Old Town,Numi Park,1,14.4,Yes,Yes
+INC00957,2024-07-02,22:36,EMS,Overdose,Forest Path,Birchwood Estates,Numi Park,4,7.5,Yes,Yes
+INC00064,2024-07-03,21:54,Police,Noise Complaint,Autumn Ridge Road,Meadowbrook,Numi Park,1,13.4,Yes,Yes
+INC00344,2024-07-03,08:57,Police,Suspicious Activity,Mill Pond Road,Meadowbrook,Numi Park,1,15.1,Pending,Yes
+INC00444,2024-07-03,02:57,Fire,False Alarm,Birchwood Lane,Old Town,Numi Park,3,14.6,Pending,No
+INC01143,2024-07-03,03:28,Fire,Brush Fire,Forest Path,Lakeside,Numi Park,3,10.0,Yes,Yes
+INC00526,2024-07-04,18:56,Fire,Smoke Investigation,Elm Street,The Summit,Numi Park,2,11.3,Yes,Yes
+INC00975,2024-07-04,05:13,Police,Theft Report,Pine Ridge Road,Lakeside,Numi Park,4,12.7,Yes,Yes
+INC01068,2024-07-04,05:10,Fire,Vehicle Fire,Summit Court,The Summit,Numi Park,3,15.5,Yes,No
+INC00117,2024-07-05,10:37,Fire,CO Alarm,Orchard Way,Lakeside,Numi Park,4,3.5,Yes,Yes
+INC00329,2024-07-05,11:51,EMS,Overdose,Forest Path,Pine Ridge,Numi Park,3,12.7,Yes,Yes
+INC01129,2024-07-05,07:19,Fire,Electrical Issue,Ironwood Street,Millpond District,Numi Park,2,16.0,Yes,No
+INC01166,2024-07-05,22:27,EMS,Fall,Clover Field Lane,Pine Ridge,Numi Park,3,11.5,Yes,No
+INC00177,2024-07-06,10:26,Police,Noise Complaint,Cobblestone Way,Old Town,Numi Park,1,3.6,Yes,No
+INC00578,2024-07-06,18:11,Police,Theft Report,Summit Court,Birchwood Estates,Numi Park,4,2.4,Yes,Yes
+INC00071,2024-07-07,15:10,Police,Vandalism,Ironwood Street,Birchwood Estates,Numi Park,1,3.9,Yes,No
+INC00082,2024-07-07,20:27,Police,Vandalism,Old Post Road,Pine Ridge,Numi Park,3,14.0,Pending,No
+INC00901,2024-07-07,18:16,EMS,Overdose,Forest Path,Valley Commons,Numi Park,3,4.8,Yes,No
+INC00893,2024-07-08,16:25,EMS,Difficulty Breathing,Maple Avenue,Lakeside,Numi Park,3,5.3,Yes,No
+INC00949,2024-07-08,11:17,Police,Domestic Disturbance,Ironwood Street,Birchwood Estates,Numi Park,2,8.5,Yes,Yes
+INC01050,2024-07-08,15:44,EMS,Difficulty Breathing,Town Center Drive,Pine Ridge,Numi Park,1,7.3,Yes,No
+INC00189,2024-07-09,06:05,EMS,Chest Pain,Harbor View Road,Lakeside,Numi Park,4,13.7,Yes,Yes
+INC00426,2024-07-09,08:52,Police,Traffic Stop,Cobblestone Way,Meadowbrook,Numi Park,1,10.4,Yes,Yes
+INC00581,2024-07-09,06:57,EMS,Fall,Birchwood Lane,The Summit,Numi Park,2,14.1,Yes,Yes
+INC00641,2024-07-09,12:44,Fire,Structure Fire,Autumn Ridge Road,Lakeside,Numi Park,2,3.3,Yes,Yes
+INC01053,2024-07-09,02:46,Fire,Assist EMS,Fernwood Circle,Lakeside,Numi Park,2,2.8,Yes,No
+INC01161,2024-07-09,11:18,Police,Traffic Stop,Town Center Drive,Valley Commons,Numi Park,2,6.1,Yes,No
+INC00089,2024-07-10,20:17,EMS,Difficulty Breathing,Cobblestone Way,Birchwood Estates,Numi Park,4,10.1,Yes,No
+INC00412,2024-07-10,16:02,EMS,Medical Emergency,Fernwood Circle,Millpond District,Numi Park,2,2.6,Pending,Yes
+INC00435,2024-07-10,09:23,EMS,Chest Pain,Valley Road,The Summit,Numi Park,3,4.4,Yes,Yes
+INC01162,2024-07-10,16:22,Fire,CO Alarm,Lakeview Drive,Old Town,Numi Park,2,3.2,Yes,Yes
+INC01187,2024-07-10,19:29,EMS,Allergic Reaction,Elm Street,Millpond District,Numi Park,1,5.7,Yes,Yes
+INC00004,2024-07-12,21:03,Police,Domestic Disturbance,Cobblestone Way,Meadowbrook,Numi Park,2,17.7,Pending,Yes
+INC00032,2024-07-12,05:40,Police,Vehicle Accident,Fernwood Circle,Millpond District,Numi Park,4,11.8,Yes,Yes
+INC01138,2024-07-12,16:55,Police,Domestic Disturbance,Maple Avenue,The Summit,Numi Park,4,5.5,Pending,Yes
+INC00213,2024-07-13,09:07,EMS,Allergic Reaction,Elm Street,The Summit,Numi Park,4,16.4,Pending,No
+INC00540,2024-07-13,13:05,EMS,Fall,Town Center Drive,Old Town,Numi Park,4,14.5,Pending,No
+INC01130,2024-07-13,00:30,Fire,Structure Fire,Elm Street,Millpond District,Numi Park,4,8.9,Yes,Yes
+INC00593,2024-07-15,18:31,EMS,Overdose,Hilltop Circle,Millpond District,Numi Park,1,8.2,Yes,Yes
+INC00295,2024-07-16,04:39,Fire,Electrical Issue,Meadow Lane,The Summit,Numi Park,2,9.0,Yes,Yes
+INC00337,2024-07-16,10:12,EMS,Chest Pain,Blue Heron Way,Birchwood Estates,Numi Park,4,7.1,Yes,No
+INC00672,2024-07-16,17:38,Police,Suspicious Activity,Forest Path,Pine Ridge,Numi Park,4,6.9,Yes,Yes
+INC00691,2024-07-16,04:29,EMS,Fall,Blue Heron Way,Birchwood Estates,Numi Park,3,12.2,Yes,Yes
+INC00958,2024-07-16,15:58,EMS,Fall,Willow Creek Drive,Pine Ridge,Numi Park,3,16.1,Yes,Yes
+INC01171,2024-07-16,22:06,Police,Noise Complaint,Elm Street,Millpond District,Numi Park,3,7.0,Yes,No
+INC00028,2024-07-17,15:13,Police,Welfare Check,Misty Hollow,Valley Commons,Numi Park,1,3.6,Yes,Yes
+INC00886,2024-07-17,04:52,Police,Vehicle Accident,Pine Ridge Road,Meadowbrook,Numi Park,1,6.7,Pending,Yes
+INC00112,2024-07-18,10:12,Fire,CO Alarm,Old Post Road,Meadowbrook,Numi Park,4,5.1,Yes,Yes
+INC00409,2024-07-18,20:56,EMS,Allergic Reaction,Mill Pond Road,Pine Ridge,Numi Park,3,13.8,Pending,No
+INC00666,2024-07-18,13:26,Police,Welfare Check,Summit Court,Old Town,Numi Park,1,14.0,Yes,No
+INC00699,2024-07-18,04:53,Police,Vehicle Accident,Hilltop Circle,Lakeside,Numi Park,3,11.8,Yes,Yes
+INC00073,2024-07-19,13:24,Police,Welfare Check,Pine Ridge Road,Valley Commons,Numi Park,1,15.4,Yes,Yes
+INC00320,2024-07-19,23:50,Police,Domestic Disturbance,Elm Street,The Summit,Numi Park,1,2.6,Pending,No
+INC00323,2024-07-19,04:32,EMS,Medical Emergency,Fernwood Circle,Meadowbrook,Numi Park,4,7.0,Yes,No
+INC00685,2024-07-20,20:28,Fire,Electrical Issue,Old Post Road,Pine Ridge,Numi Park,2,14.4,Yes,Yes
+INC00160,2024-07-21,20:31,Fire,Vehicle Fire,Orchard Way,Lakeside,Numi Park,2,10.2,Yes,Yes
+INC00353,2024-07-21,01:04,Fire,False Alarm,Numi Park Boulevard,Lakeside,Numi Park,2,3.2,Pending,Yes
+INC00924,2024-07-21,20:45,EMS,Allergic Reaction,Willow Creek Drive,Meadowbrook,Numi Park,2,10.5,Yes,Yes
+INC00775,2024-07-22,07:42,Fire,CO Alarm,Willow Creek Drive,Meadowbrook,Numi Park,3,9.9,Pending,No
+INC00544,2024-07-23,03:39,Fire,CO Alarm,Meadow Lane,Old Town,Numi Park,2,16.7,Yes,No
+INC00736,2024-07-23,13:42,Police,Vandalism,Elm Street,Birchwood Estates,Numi Park,2,3.2,Yes,Yes
+INC00798,2024-07-23,01:38,Police,Domestic Disturbance,Meadow Lane,Millpond District,Numi Park,3,7.7,Pending,No
+INC00912,2024-07-24,14:38,Fire,Smoke Investigation,River Bend Road,The Summit,Numi Park,3,11.5,Yes,No
+INC00156,2024-07-25,02:10,Fire,CO Alarm,Autumn Ridge Road,Valley Commons,Numi Park,1,4.8,Yes,Yes
+INC00231,2024-07-25,04:39,Fire,Structure Fire,Ironwood Street,Valley Commons,Numi Park,4,2.3,Yes,Yes
+INC00466,2024-07-25,05:31,Fire,Brush Fire,Autumn Ridge Road,Meadowbrook,Numi Park,1,13.4,Yes,Yes
+INC00504,2024-07-25,08:25,Fire,Structure Fire,Blue Heron Way,Birchwood Estates,Numi Park,4,6.7,Yes,Yes
+INC00585,2024-07-25,15:22,Fire,Smoke Investigation,Cedar Street,Old Town,Numi Park,2,4.7,Yes,No
+INC00642,2024-07-25,02:45,EMS,Fall,Sunrise Blvd,Old Town,Numi Park,1,5.3,Yes,No
+INC00301,2024-07-27,04:15,Police,Domestic Disturbance,Cobblestone Way,Birchwood Estates,Numi Park,3,16.7,Yes,Yes
+INC00347,2024-07-27,22:46,Fire,Structure Fire,Harbor View Road,Millpond District,Numi Park,1,9.3,Yes,Yes
+INC00955,2024-07-27,17:46,EMS,Difficulty Breathing,Pine Ridge Road,Millpond District,Numi Park,1,5.1,Yes,No
+INC01018,2024-07-27,12:54,Fire,Brush Fire,Misty Hollow,Pine Ridge,Numi Park,1,2.2,Yes,No
+INC01174,2024-07-27,22:16,EMS,Allergic Reaction,Misty Hollow,Birchwood Estates,Numi Park,3,16.7,Yes,No
+INC00525,2024-07-28,06:39,Police,Vandalism,Valley Road,Old Town,Numi Park,4,17.3,Yes,No
+INC01056,2024-07-28,17:52,EMS,Fall,Willow Creek Drive,Meadowbrook,Numi Park,4,17.0,Yes,Yes
+INC01083,2024-07-28,14:05,EMS,Chest Pain,Misty Hollow,Millpond District,Numi Park,4,7.0,Yes,No
+INC00477,2024-07-29,15:47,Police,Theft Report,Valley Road,Valley Commons,Numi Park,1,8.7,Yes,Yes
+INC00530,2024-07-29,20:17,Police,Traffic Stop,Lakeview Drive,Lakeside,Numi Park,3,7.7,Yes,No
+INC00596,2024-07-29,03:20,EMS,Overdose,Misty Hollow,Lakeside,Numi Park,2,16.2,Yes,Yes
+INC00069,2024-07-30,13:12,Fire,Structure Fire,River Bend Road,Millpond District,Numi Park,2,9.3,Pending,No
+INC00273,2024-07-30,16:19,EMS,Medical Emergency,Cedar Street,Meadowbrook,Numi Park,2,16.1,Yes,Yes
+INC00305,2024-07-30,08:39,Fire,CO Alarm,Cedar Street,Old Town,Numi Park,1,10.3,Yes,Yes
+INC00621,2024-07-30,03:17,Fire,Vehicle Fire,Fernwood Circle,The Summit,Numi Park,3,15.7,Pending,Yes
+INC00698,2024-07-30,03:46,Police,Domestic Disturbance,Willow Creek Drive,Valley Commons,Numi Park,2,2.8,Yes,No
+INC01101,2024-07-30,10:22,Fire,CO Alarm,Autumn Ridge Road,Pine Ridge,Numi Park,3,10.5,Yes,No
+INC01153,2024-07-30,12:19,EMS,Vehicle Accident,Valley Road,Lakeside,Numi Park,3,4.1,Yes,Yes
+INC01186,2024-07-30,20:13,EMS,Medical Emergency,Fernwood Circle,Valley Commons,Numi Park,4,9.5,Yes,No
+INC00014,2024-07-31,17:36,Fire,Smoke Investigation,Mill Pond Road,Valley Commons,Numi Park,3,12.8,Yes,Yes
+INC00103,2024-07-31,08:25,Police,Noise Complaint,Cobblestone Way,Old Town,Numi Park,4,7.1,Yes,Yes
+INC00831,2024-07-31,22:19,Fire,Smoke Investigation,Numi Park Boulevard,Lakeside,Numi Park,4,5.5,Yes,Yes
+INC01039,2024-07-31,15:28,Fire,CO Alarm,Cobblestone Way,Meadowbrook,Numi Park,1,3.2,Yes,Yes
+INC01196,2024-07-31,02:28,Police,Vehicle Accident,Meadow Lane,Pine Ridge,Numi Park,4,15.1,Yes,No
+INC00503,2024-08-01,08:24,Police,Traffic Stop,Sunrise Blvd,The Summit,Numi Park,1,12.0,Yes,Yes
+INC00944,2024-08-01,12:49,EMS,Vehicle Accident,River Bend Road,Birchwood Estates,Numi Park,2,12.0,Pending,No
+INC00275,2024-08-02,23:19,Police,Theft Report,Autumn Ridge Road,The Summit,Numi Park,1,10.4,Yes,No
+INC00637,2024-08-02,03:14,EMS,Vehicle Accident,Harbor View Road,Old Town,Numi Park,3,17.2,Yes,Yes
+INC00815,2024-08-02,06:38,EMS,Stroke,Stonegate Drive,The Summit,Numi Park,4,3.3,Pending,Yes
+INC00882,2024-08-03,23:39,Police,Vandalism,Blue Heron Way,Lakeside,Numi Park,1,17.1,Yes,No
+INC00619,2024-08-04,10:37,Fire,Vehicle Fire,Meadow Lane,Pine Ridge,Numi Park,4,16.9,Yes,Yes
+INC00310,2024-08-05,08:53,EMS,Chest Pain,Misty Hollow,The Summit,Numi Park,4,13.0,Pending,Yes
+INC00575,2024-08-05,10:06,Fire,False Alarm,Mill Pond Road,Meadowbrook,Numi Park,2,3.2,Yes,No
+INC01121,2024-08-05,06:09,Police,Vandalism,Mill Pond Road,Birchwood Estates,Numi Park,3,10.6,Yes,No
+INC00315,2024-08-06,09:30,Fire,Assist EMS,Old Post Road,Meadowbrook,Numi Park,1,6.4,Yes,Yes
+INC00149,2024-08-07,06:54,Police,Theft Report,Forest Path,Pine Ridge,Numi Park,3,3.0,Pending,Yes
+INC00202,2024-08-07,10:17,Police,Theft Report,Summit Court,Old Town,Numi Park,1,10.4,Yes,No
+INC00735,2024-08-07,17:30,Police,Theft Report,Valley Road,Millpond District,Numi Park,1,9.1,Yes,No
+INC00888,2024-08-07,02:14,Fire,Assist EMS,Stonegate Drive,Pine Ridge,Numi Park,1,7.0,Yes,Yes
+INC01190,2024-08-07,07:08,EMS,Stroke,Summit Court,Lakeside,Numi Park,1,13.2,Pending,Yes
+INC00704,2024-08-08,10:16,EMS,Chest Pain,Willow Creek Drive,Valley Commons,Numi Park,4,7.4,Yes,Yes
+INC00777,2024-08-08,10:37,Fire,False Alarm,Willow Creek Drive,Old Town,Numi Park,4,11.1,Pending,Yes
+INC00731,2024-08-09,11:26,Police,Vehicle Accident,Fernwood Circle,Millpond District,Numi Park,1,16.1,Pending,No
+INC00847,2024-08-09,13:54,Fire,False Alarm,Meadow Lane,Lakeside,Numi Park,3,14.8,Yes,Yes
+INC00468,2024-08-10,15:27,EMS,Overdose,Maple Avenue,Pine Ridge,Numi Park,1,5.1,Yes,Yes
+INC00564,2024-08-10,03:32,Police,Welfare Check,Numi Park Boulevard,The Summit,Numi Park,4,11.3,Yes,No
+INC00674,2024-08-10,18:30,Police,Theft Report,Ironwood Street,Old Town,Numi Park,3,4.9,Yes,No
+INC01070,2024-08-10,04:57,Police,Theft Report,Cedar Street,Old Town,Numi Park,2,2.9,Yes,No
+INC00142,2024-08-11,14:29,Fire,Assist EMS,Orchard Way,Old Town,Numi Park,3,15.0,Yes,Yes
+INC00247,2024-08-11,13:52,Police,Vandalism,Autumn Ridge Road,Lakeside,Numi Park,2,17.2,Yes,Yes
+INC00716,2024-08-11,03:38,Fire,Brush Fire,Fernwood Circle,Pine Ridge,Numi Park,4,13.4,Yes,No
+INC00074,2024-08-12,02:05,Fire,Electrical Issue,Lakeview Drive,Old Town,Numi Park,4,7.9,Yes,Yes
+INC00836,2024-08-12,11:02,Fire,Smoke Investigation,Valley Road,Old Town,Numi Park,2,6.3,Yes,Yes
+INC00892,2024-08-12,02:16,EMS,Medical Emergency,Summit Court,Meadowbrook,Numi Park,2,6.6,Yes,No
+INC00054,2024-08-13,06:13,EMS,Stroke,River Bend Road,Pine Ridge,Numi Park,3,12.7,Pending,No
+INC00227,2024-08-13,03:47,EMS,Stroke,Blue Heron Way,The Summit,Numi Park,2,8.5,Pending,Yes
+INC00307,2024-08-13,11:32,Fire,Smoke Investigation,River Bend Road,Lakeside,Numi Park,3,6.6,Yes,Yes
+INC00697,2024-08-13,09:04,Fire,Brush Fire,Harbor View Road,Pine Ridge,Numi Park,3,15.9,Yes,Yes
+INC01148,2024-08-13,12:07,EMS,Vehicle Accident,Stonegate Drive,The Summit,Numi Park,3,7.5,Yes,No
+INC00174,2024-08-14,04:43,Police,Vehicle Accident,Summit Court,Old Town,Numi Park,4,17.8,Yes,No
+INC00446,2024-08-14,19:25,Fire,Vehicle Fire,Meadow Lane,Old Town,Numi Park,4,7.9,Yes,No
+INC00729,2024-08-14,05:57,Fire,Assist EMS,Orchard Way,Pine Ridge,Numi Park,3,17.5,Yes,No
+INC00797,2024-08-14,21:54,Fire,Electrical Issue,Old Post Road,Old Town,Numi Park,2,11.1,Yes,No
+INC01078,2024-08-14,23:39,Fire,Electrical Issue,Willow Creek Drive,Millpond District,Numi Park,1,5.2,Yes,Yes
+INC01093,2024-08-14,01:11,Fire,Smoke Investigation,Birchwood Lane,Meadowbrook,Numi Park,3,11.8,Yes,No
+INC01097,2024-08-14,15:49,Fire,Structure Fire,Summit Court,The Summit,Numi Park,1,12.3,Yes,Yes
+INC00203,2024-08-15,07:14,Fire,Electrical Issue,Mill Pond Road,Meadowbrook,Numi Park,2,5.7,Yes,No
+INC01042,2024-08-15,11:34,Fire,Vehicle Fire,Blue Heron Way,Pine Ridge,Numi Park,1,14.4,Yes,No
+INC01141,2024-08-15,06:12,EMS,Vehicle Accident,Maple Avenue,The Summit,Numi Park,4,8.9,Yes,No
+INC00066,2024-08-16,23:23,EMS,Allergic Reaction,Meadow Lane,Valley Commons,Numi Park,3,9.4,Yes,No
+INC00851,2024-08-16,01:38,EMS,Allergic Reaction,Cedar Street,Millpond District,Numi Park,1,10.6,Pending,No
+INC00042,2024-08-18,05:55,EMS,Vehicle Accident,Elm Street,Meadowbrook,Numi Park,3,12.6,Pending,No
+INC00372,2024-08-18,02:04,EMS,Difficulty Breathing,Maple Avenue,Valley Commons,Numi Park,2,2.9,Pending,No
+INC00542,2024-08-18,07:57,Police,Theft Report,Town Center Drive,The Summit,Numi Park,3,9.6,Yes,No
+INC00671,2024-08-18,12:49,Police,Vehicle Accident,Lakeview Drive,Old Town,Numi Park,3,5.7,Yes,No
+INC00849,2024-08-18,17:11,Police,Domestic Disturbance,Valley Road,Meadowbrook,Numi Park,4,10.3,Pending,Yes
+INC00995,2024-08-18,12:38,Fire,Assist EMS,Old Post Road,Lakeside,Numi Park,3,10.9,Pending,No
+INC01105,2024-08-18,14:54,Fire,Assist EMS,Maple Avenue,Pine Ridge,Numi Park,3,4.5,Yes,Yes
+INC01188,2024-08-18,09:24,EMS,Vehicle Accident,Sunrise Blvd,Pine Ridge,Numi Park,4,11.8,Yes,Yes
+INC00425,2024-08-19,19:56,Fire,Smoke Investigation,Elm Street,Pine Ridge,Numi Park,1,9.1,Yes,No
+INC00498,2024-08-19,06:19,Police,Traffic Stop,Fernwood Circle,Birchwood Estates,Numi Park,3,16.9,Pending,No
+INC00638,2024-08-19,04:31,Police,Vehicle Accident,Town Center Drive,Pine Ridge,Numi Park,4,5.4,Yes,Yes
+INC00059,2024-08-20,14:53,EMS,Stroke,Birchwood Lane,Lakeside,Numi Park,2,17.2,Yes,Yes
+INC00108,2024-08-20,04:32,EMS,Allergic Reaction,Fernwood Circle,Birchwood Estates,Numi Park,1,16.4,Yes,No
+INC00406,2024-08-20,00:45,Fire,Assist EMS,Hilltop Circle,Birchwood Estates,Numi Park,4,6.4,Yes,No
+INC01054,2024-08-20,16:57,Fire,False Alarm,River Bend Road,Birchwood Estates,Numi Park,4,12.9,Yes,No
+INC00326,2024-08-21,04:35,Fire,Brush Fire,Elm Street,Birchwood Estates,Numi Park,4,12.8,Pending,No
+INC00563,2024-08-21,00:09,EMS,Difficulty Breathing,Pine Ridge Road,Lakeside,Numi Park,3,2.5,Yes,Yes
+INC00984,2024-08-21,00:12,Fire,False Alarm,Pine Ridge Road,Birchwood Estates,Numi Park,2,11.8,Pending,Yes
+INC00204,2024-08-22,09:15,Police,Vehicle Accident,Lakeview Drive,Valley Commons,Numi Park,1,10.0,Yes,No
+INC00368,2024-08-22,04:31,Fire,Vehicle Fire,Elm Street,Meadowbrook,Numi Park,4,4.4,Yes,No
+INC01000,2024-08-22,20:15,EMS,Medical Emergency,Ironwood Street,Valley Commons,Numi Park,3,13.0,Yes,Yes
+INC00092,2024-08-23,09:25,Police,Noise Complaint,Clover Field Lane,Valley Commons,Numi Park,1,15.4,Pending,No
+INC00214,2024-08-23,19:28,EMS,Chest Pain,Stonegate Drive,Valley Commons,Numi Park,2,17.6,Yes,Yes
+INC00394,2024-08-23,12:36,EMS,Overdose,Blue Heron Way,The Summit,Numi Park,3,15.8,Yes,No
+INC00472,2024-08-23,20:56,Fire,Brush Fire,Autumn Ridge Road,The Summit,Numi Park,1,16.7,Pending,No
+INC00860,2024-08-23,16:21,EMS,Difficulty Breathing,Lakeview Drive,Meadowbrook,Numi Park,3,5.9,Yes,No
+INC00970,2024-08-24,14:24,Fire,False Alarm,Ironwood Street,Meadowbrook,Numi Park,4,7.3,Pending,No
+INC00428,2024-08-25,05:30,Police,Vehicle Accident,Valley Road,Millpond District,Numi Park,3,9.4,Yes,Yes
+INC00440,2024-08-25,12:08,Police,Welfare Check,Meadow Lane,Millpond District,Numi Park,4,11.6,Pending,No
+INC00021,2024-08-26,18:53,EMS,Stroke,Forest Path,Millpond District,Numi Park,3,15.0,Yes,No
+INC00424,2024-08-26,11:43,Police,Suspicious Activity,Summit Court,Lakeside,Numi Park,3,8.5,Yes,No
+INC00889,2024-08-26,11:51,EMS,Difficulty Breathing,Stonegate Drive,Pine Ridge,Numi Park,1,8.9,Yes,No
+INC01075,2024-08-26,09:53,Police,Theft Report,Numi Park Boulevard,Old Town,Numi Park,1,4.5,Yes,No
+INC00378,2024-08-27,04:59,Police,Vandalism,Elm Street,Millpond District,Numi Park,3,6.0,Yes,No
+INC00689,2024-08-27,02:24,Fire,CO Alarm,Ironwood Street,Old Town,Numi Park,2,16.5,Pending,Yes
+INC00825,2024-08-27,01:18,Police,Welfare Check,Meadow Lane,Lakeside,Numi Park,4,14.1,Pending,Yes
+INC00842,2024-08-27,15:14,Fire,Vehicle Fire,Maple Avenue,Pine Ridge,Numi Park,2,3.5,Yes,No
+INC00769,2024-08-28,02:38,Police,Welfare Check,Misty Hollow,Meadowbrook,Numi Park,1,7.1,Yes,No
+INC00832,2024-08-28,13:29,Fire,Brush Fire,Elm Street,Meadowbrook,Numi Park,1,4.6,Yes,Yes
+INC01036,2024-08-28,08:14,Police,Vehicle Accident,Mill Pond Road,Pine Ridge,Numi Park,3,10.8,Pending,No
+INC01096,2024-08-28,13:36,EMS,Stroke,Sunrise Blvd,Old Town,Numi Park,2,16.5,Yes,Yes
+INC00632,2024-08-29,12:20,Police,Vandalism,Autumn Ridge Road,Lakeside,Numi Park,1,9.0,Yes,Yes
+INC01029,2024-08-29,10:41,EMS,Fall,Elm Street,Old Town,Numi Park,2,15.1,Pending,No
+INC00810,2024-08-30,01:18,Police,Domestic Disturbance,Sunrise Blvd,Meadowbrook,Numi Park,4,3.0,Pending,No
+INC01077,2024-08-30,23:01,Police,Welfare Check,Elm Street,Pine Ridge,Numi Park,4,16.9,Yes,No
+INC00091,2024-08-31,05:36,Police,Vehicle Accident,Cedar Street,Valley Commons,Numi Park,1,6.9,Yes,Yes
+INC01131,2024-08-31,10:01,EMS,Chest Pain,Forest Path,Old Town,Numi Park,3,10.2,Yes,No
+INC00478,2024-09-01,22:00,EMS,Difficulty Breathing,Summit Court,Valley Commons,Numi Park,4,5.9,Yes,Yes
+INC01032,2024-09-01,02:36,Police,Traffic Stop,Numi Park Boulevard,Valley Commons,Numi Park,2,12.7,Yes,No
+INC00017,2024-09-02,16:12,Fire,Smoke Investigation,Clover Field Lane,The Summit,Numi Park,4,16.9,Yes,Yes
+INC00051,2024-09-02,13:11,Police,Domestic Disturbance,Valley Road,Birchwood Estates,Numi Park,3,14.2,Yes,Yes
+INC00208,2024-09-02,16:45,Police,Vehicle Accident,Valley Road,Meadowbrook,Numi Park,2,9.1,Yes,No
+INC00253,2024-09-02,00:15,Police,Welfare Check,Willow Creek Drive,Lakeside,Numi Park,2,4.4,Yes,Yes
+INC00515,2024-09-02,02:46,EMS,Difficulty Breathing,River Bend Road,Lakeside,Numi Park,3,12.7,Yes,Yes
+INC00319,2024-09-03,21:43,Police,Vandalism,Blue Heron Way,Meadowbrook,Numi Park,4,4.9,Yes,No
+INC00374,2024-09-03,12:39,EMS,Overdose,Sunrise Blvd,Pine Ridge,Numi Park,3,17.1,Pending,Yes
+INC01132,2024-09-03,05:18,Police,Theft Report,Mill Pond Road,Pine Ridge,Numi Park,3,10.3,Yes,Yes
+INC01177,2024-09-03,22:32,Police,Suspicious Activity,Stonegate Drive,Pine Ridge,Numi Park,4,3.5,Yes,No
+INC00360,2024-09-04,16:20,Police,Traffic Stop,Maple Avenue,Lakeside,Numi Park,4,2.0,Yes,Yes
+INC00495,2024-09-04,22:02,EMS,Medical Emergency,Valley Road,Old Town,Numi Park,3,3.7,Yes,Yes
+INC00546,2024-09-04,22:25,Fire,Smoke Investigation,Birchwood Lane,Meadowbrook,Numi Park,2,15.7,Yes,Yes
+INC00659,2024-09-04,07:20,EMS,Vehicle Accident,Birchwood Lane,Millpond District,Numi Park,3,2.0,Yes,Yes
+INC00921,2024-09-04,14:59,Police,Noise Complaint,Sunrise Blvd,Birchwood Estates,Numi Park,4,11.4,Yes,No
+INC00636,2024-09-05,18:05,Fire,CO Alarm,Forest Path,The Summit,Numi Park,2,17.7,Pending,Yes
+INC00727,2024-09-05,12:53,EMS,Fall,Willow Creek Drive,Birchwood Estates,Numi Park,1,11.8,Yes,Yes
+INC01051,2024-09-05,16:19,Police,Theft Report,Forest Path,The Summit,Numi Park,3,15.0,Yes,Yes
+INC01061,2024-09-05,12:26,EMS,Allergic Reaction,Old Post Road,Pine Ridge,Numi Park,2,17.4,Yes,Yes
+INC00464,2024-09-06,02:34,Fire,Structure Fire,Forest Path,Millpond District,Numi Park,2,8.0,Yes,Yes
+INC00520,2024-09-06,06:31,Fire,False Alarm,Clover Field Lane,Pine Ridge,Numi Park,1,14.8,Pending,Yes
+INC00682,2024-09-06,16:41,Police,Traffic Stop,River Bend Road,Meadowbrook,Numi Park,4,6.3,Yes,Yes
+INC00890,2024-09-06,19:41,Police,Vehicle Accident,Fernwood Circle,Valley Commons,Numi Park,4,10.7,Yes,No
+INC01022,2024-09-06,00:31,Police,Theft Report,Cobblestone Way,Millpond District,Numi Park,4,4.7,Yes,No
+INC01073,2024-09-06,10:45,EMS,Overdose,Hilltop Circle,Birchwood Estates,Numi Park,1,7.6,Yes,Yes
+INC01125,2024-09-06,13:52,Fire,Structure Fire,Elm Street,Lakeside,Numi Park,4,11.1,Yes,No
+INC00743,2024-09-07,11:28,Police,Suspicious Activity,Valley Road,Millpond District,Numi Park,2,6.4,Pending,No
+INC00956,2024-09-07,01:05,EMS,Overdose,Autumn Ridge Road,The Summit,Numi Park,1,6.0,Yes,No
+INC00148,2024-09-08,00:56,Fire,CO Alarm,Ironwood Street,Valley Commons,Numi Park,2,6.8,Yes,No
+INC00193,2024-09-08,17:27,Police,Noise Complaint,Harbor View Road,Old Town,Numi Park,3,4.7,Pending,Yes
+INC00586,2024-09-08,07:12,EMS,Fall,Lakeview Drive,Millpond District,Numi Park,1,10.9,Yes,Yes
+INC00191,2024-09-09,09:44,Fire,Vehicle Fire,Autumn Ridge Road,Millpond District,Numi Park,4,3.1,Yes,Yes
+INC00237,2024-09-09,12:10,EMS,Stroke,Forest Path,Pine Ridge,Numi Park,2,3.9,Yes,No
+INC00286,2024-09-09,15:45,EMS,Chest Pain,Autumn Ridge Road,Meadowbrook,Numi Park,4,5.6,Yes,Yes
+INC01115,2024-09-09,19:44,Fire,Vehicle Fire,Maple Avenue,Meadowbrook,Numi Park,2,3.0,Yes,Yes
+INC00236,2024-09-10,07:13,Fire,Vehicle Fire,Lakeview Drive,Old Town,Numi Park,3,5.0,Yes,No
+INC00571,2024-09-10,14:19,Police,Domestic Disturbance,Elm Street,Pine Ridge,Numi Park,1,4.0,Yes,No
+INC00206,2024-09-11,23:53,Police,Suspicious Activity,Forest Path,Old Town,Numi Park,2,3.8,Yes,No
+INC00610,2024-09-11,20:20,Police,Domestic Disturbance,Ironwood Street,The Summit,Numi Park,1,12.1,Pending,No
+INC00948,2024-09-11,10:25,Police,Vandalism,Lakeview Drive,The Summit,Numi Park,2,14.6,Pending,No
+INC01089,2024-09-11,04:24,Fire,CO Alarm,Orchard Way,Birchwood Estates,Numi Park,3,7.6,Yes,Yes
+INC00390,2024-09-12,15:24,Fire,False Alarm,Sunrise Blvd,Old Town,Numi Park,4,6.1,Yes,No
+INC00809,2024-09-12,03:29,Fire,Assist EMS,Misty Hollow,Millpond District,Numi Park,3,7.8,Yes,Yes
+INC00911,2024-09-12,08:01,Fire,CO Alarm,Orchard Way,Old Town,Numi Park,1,2.2,Pending,Yes
+INC00340,2024-09-13,20:35,Fire,Brush Fire,Autumn Ridge Road,Millpond District,Numi Park,3,5.0,Yes,No
+INC00550,2024-09-13,19:31,Fire,Electrical Issue,Ironwood Street,Lakeside,Numi Park,4,13.7,Yes,No
+INC00630,2024-09-13,22:18,EMS,Medical Emergency,Blue Heron Way,Old Town,Numi Park,4,11.2,Yes,No
+INC00678,2024-09-13,08:23,Fire,Brush Fire,Valley Road,Birchwood Estates,Numi Park,3,15.6,Yes,No
+INC00822,2024-09-13,22:07,EMS,Overdose,Forest Path,Lakeside,Numi Park,1,13.7,Yes,Yes
+INC00937,2024-09-13,21:28,Fire,False Alarm,Misty Hollow,Lakeside,Numi Park,2,14.0,Yes,Yes
+INC01007,2024-09-14,14:04,Fire,Structure Fire,Sunrise Blvd,Pine Ridge,Numi Park,3,10.1,Yes,Yes
+INC00449,2024-09-15,22:08,Fire,Assist EMS,Cedar Street,Birchwood Estates,Numi Park,1,13.3,Yes,No
+INC00858,2024-09-15,23:31,EMS,Overdose,Fernwood Circle,The Summit,Numi Park,3,16.3,Yes,No
+INC00489,2024-09-16,16:27,Fire,Vehicle Fire,Stonegate Drive,Pine Ridge,Numi Park,2,3.2,Yes,Yes
+INC00539,2024-09-16,05:15,Police,Noise Complaint,Meadow Lane,Old Town,Numi Park,4,4.4,Yes,Yes
+INC00168,2024-09-17,04:29,Police,Suspicious Activity,Autumn Ridge Road,Old Town,Numi Park,3,16.6,Pending,Yes
+INC00031,2024-09-18,16:45,Police,Vandalism,Ironwood Street,The Summit,Numi Park,3,14.0,Yes,No
+INC00087,2024-09-18,10:15,EMS,Medical Emergency,River Bend Road,Valley Commons,Numi Park,2,17.5,Yes,No
+INC00402,2024-09-18,22:30,EMS,Allergic Reaction,Elm Street,Millpond District,Numi Park,2,15.2,Yes,Yes
+INC00796,2024-09-18,09:31,EMS,Difficulty Breathing,Willow Creek Drive,Lakeside,Numi Park,2,17.2,Yes,Yes
+INC00067,2024-09-19,02:26,EMS,Fall,Clover Field Lane,Old Town,Numi Park,1,15.9,Yes,No
+INC00164,2024-09-19,06:59,Police,Noise Complaint,Cedar Street,Old Town,Numi Park,1,15.8,Yes,Yes
+INC00299,2024-09-19,20:52,Fire,Structure Fire,Lakeview Drive,Birchwood Estates,Numi Park,4,3.8,Yes,No
+INC00377,2024-09-19,23:55,Fire,Vehicle Fire,Hilltop Circle,Lakeside,Numi Park,1,4.3,Yes,Yes
+INC00854,2024-09-20,07:07,Fire,False Alarm,Mill Pond Road,Meadowbrook,Numi Park,2,14.3,Yes,Yes
+INC00136,2024-09-21,16:46,Fire,Smoke Investigation,Elm Street,Meadowbrook,Numi Park,4,2.8,Yes,No
+INC00496,2024-09-21,20:31,Police,Welfare Check,Stonegate Drive,Birchwood Estates,Numi Park,1,2.7,Yes,No
+INC00531,2024-09-21,05:11,Police,Welfare Check,Cedar Street,Pine Ridge,Numi Park,1,6.3,Yes,No
+INC00740,2024-09-21,04:54,Police,Theft Report,Clover Field Lane,Pine Ridge,Numi Park,2,5.7,Yes,No
+INC00084,2024-09-22,03:56,EMS,Difficulty Breathing,Autumn Ridge Road,Lakeside,Numi Park,2,3.5,Yes,Yes
+INC00415,2024-09-22,14:13,EMS,Stroke,Lakeview Drive,Lakeside,Numi Park,2,5.6,Yes,No
+INC00172,2024-09-23,15:20,Fire,Smoke Investigation,Lakeview Drive,Millpond District,Numi Park,4,9.8,Yes,Yes
+INC00212,2024-09-23,00:18,Fire,Smoke Investigation,Stonegate Drive,Meadowbrook,Numi Park,2,13.1,Yes,No
+INC00373,2024-09-23,11:39,Fire,Structure Fire,Meadow Lane,Meadowbrook,Numi Park,4,7.0,Yes,Yes
+INC00965,2024-09-23,02:00,EMS,Medical Emergency,Town Center Drive,Millpond District,Numi Park,1,4.5,Yes,Yes
+INC00479,2024-09-24,17:17,Fire,Assist EMS,Fernwood Circle,Birchwood Estates,Numi Park,2,17.0,Yes,No
+INC00039,2024-09-25,01:13,Police,Vehicle Accident,Clover Field Lane,Birchwood Estates,Numi Park,2,12.2,Pending,No
+INC00100,2024-09-25,16:58,EMS,Vehicle Accident,Mill Pond Road,Valley Commons,Numi Park,1,4.1,Pending,No
+INC00650,2024-09-25,14:10,Fire,CO Alarm,Maple Avenue,Valley Commons,Numi Park,2,5.1,Yes,Yes
+INC00780,2024-09-25,15:39,Police,Theft Report,Numi Park Boulevard,Valley Commons,Numi Park,1,3.8,Yes,Yes
+INC01079,2024-09-25,09:19,Fire,Brush Fire,Cedar Street,Pine Ridge,Numi Park,2,6.7,Pending,No
+INC00147,2024-09-26,00:39,Police,Traffic Stop,Willow Creek Drive,Pine Ridge,Numi Park,1,4.7,Yes,No
+INC00229,2024-09-26,08:31,Police,Traffic Stop,River Bend Road,Valley Commons,Numi Park,2,3.8,Yes,No
+INC00369,2024-09-26,06:00,Fire,Brush Fire,Lakeview Drive,Valley Commons,Numi Park,1,17.6,Yes,Yes
+INC00604,2024-09-26,04:30,Police,Welfare Check,Misty Hollow,Millpond District,Numi Park,2,8.8,Yes,No
+INC00863,2024-09-26,01:07,Police,Noise Complaint,Maple Avenue,Birchwood Estates,Numi Park,4,6.9,Yes,Yes
+INC00952,2024-09-26,14:07,EMS,Allergic Reaction,Ironwood Street,Meadowbrook,Numi Park,4,7.0,Yes,No
+INC01110,2024-09-26,11:29,EMS,Fall,Birchwood Lane,Meadowbrook,Numi Park,3,6.6,Yes,Yes
+INC01113,2024-09-26,17:58,Fire,Assist EMS,Birchwood Lane,Lakeside,Numi Park,3,12.7,Yes,No
+INC00016,2024-09-27,23:48,Police,Welfare Check,Autumn Ridge Road,Birchwood Estates,Numi Park,4,15.9,Pending,Yes
+INC00019,2024-09-27,05:22,Police,Vandalism,Pine Ridge Road,Birchwood Estates,Numi Park,1,9.4,Yes,Yes
+INC00159,2024-09-27,14:27,Fire,CO Alarm,Mill Pond Road,The Summit,Numi Park,2,8.5,Yes,No
+INC00700,2024-09-27,02:59,Police,Traffic Stop,Forest Path,The Summit,Numi Park,1,13.8,Yes,Yes
+INC01167,2024-09-27,08:42,Police,Domestic Disturbance,Harbor View Road,Valley Commons,Numi Park,1,13.6,Yes,No
+INC00826,2024-09-28,20:56,Police,Theft Report,Forest Path,Millpond District,Numi Park,2,2.1,Yes,Yes
+INC01158,2024-09-28,19:13,EMS,Medical Emergency,Hilltop Circle,Millpond District,Numi Park,1,15.9,Yes,No
+INC01200,2024-09-28,09:11,EMS,Chest Pain,Cobblestone Way,Lakeside,Numi Park,1,11.8,Yes,No
+INC00453,2024-09-29,18:11,Fire,Electrical Issue,Lakeview Drive,The Summit,Numi Park,1,9.7,Yes,No
+INC00589,2024-09-29,23:32,Fire,False Alarm,Hilltop Circle,Valley Commons,Numi Park,4,16.0,Pending,Yes
+INC00590,2024-09-29,01:34,EMS,Chest Pain,Pine Ridge Road,Pine Ridge,Numi Park,1,6.9,Yes,Yes
+INC00779,2024-09-29,18:55,EMS,Medical Emergency,Town Center Drive,The Summit,Numi Park,2,14.1,Pending,Yes
+INC01151,2024-09-29,05:51,EMS,Vehicle Accident,Sunrise Blvd,Lakeside,Numi Park,1,7.4,Pending,Yes
+INC00445,2024-09-30,08:15,Police,Suspicious Activity,Valley Road,Meadowbrook,Numi Park,3,4.9,Yes,Yes
+INC00987,2024-09-30,13:26,EMS,Fall,Autumn Ridge Road,Lakeside,Numi Park,2,17.2,Yes,No
+INC01059,2024-09-30,07:21,EMS,Difficulty Breathing,Clover Field Lane,Lakeside,Numi Park,1,3.7,Yes,Yes
+INC00194,2024-10-01,09:50,EMS,Medical Emergency,Harbor View Road,Old Town,Numi Park,1,2.6,Yes,Yes
+INC00601,2024-10-01,02:44,EMS,Chest Pain,Clover Field Lane,Valley Commons,Numi Park,2,9.4,Yes,Yes
+INC01193,2024-10-01,02:22,Police,Vandalism,Blue Heron Way,Valley Commons,Numi Park,3,3.4,Yes,No
+INC00185,2024-10-02,11:25,Fire,Structure Fire,Ironwood Street,Meadowbrook,Numi Park,1,5.5,Yes,Yes
+INC01023,2024-10-02,15:29,EMS,Allergic Reaction,Blue Heron Way,Meadowbrook,Numi Park,1,8.8,Pending,No
+INC00413,2024-10-03,03:59,Fire,Smoke Investigation,Ironwood Street,Valley Commons,Numi Park,1,16.1,Pending,No
+INC00694,2024-10-03,18:10,Fire,False Alarm,Maple Avenue,Lakeside,Numi Park,2,6.9,Yes,No
+INC00711,2024-10-03,06:41,Police,Vandalism,Maple Avenue,The Summit,Numi Park,3,2.3,Pending,No
+INC00718,2024-10-03,12:26,EMS,Overdose,Willow Creek Drive,Valley Commons,Numi Park,3,11.3,Yes,No
+INC00055,2024-10-04,19:47,Fire,Vehicle Fire,Pine Ridge Road,Old Town,Numi Park,1,6.2,Yes,No
+INC00076,2024-10-04,13:12,Police,Vehicle Accident,Valley Road,The Summit,Numi Park,1,15.2,Yes,No
+INC00118,2024-10-04,20:12,EMS,Difficulty Breathing,Summit Court,Old Town,Numi Park,3,14.4,Yes,No
+INC00153,2024-10-04,16:07,Fire,False Alarm,Harbor View Road,Birchwood Estates,Numi Park,2,13.1,Yes,No
+INC00171,2024-10-05,20:01,Police,Suspicious Activity,Fernwood Circle,The Summit,Numi Park,1,8.7,Yes,Yes
+INC00178,2024-10-05,01:42,EMS,Overdose,Numi Park Boulevard,The Summit,Numi Park,3,7.5,Yes,Yes
+INC00384,2024-10-05,12:14,Fire,Vehicle Fire,Mill Pond Road,Birchwood Estates,Numi Park,3,3.8,Pending,No
+INC00599,2024-10-05,20:12,Fire,Smoke Investigation,Valley Road,The Summit,Numi Park,2,5.0,Pending,Yes
+INC00737,2024-10-05,16:20,EMS,Medical Emergency,Lakeview Drive,Birchwood Estates,Numi Park,3,12.4,Yes,No
+INC00872,2024-10-05,04:08,EMS,Chest Pain,Mill Pond Road,Valley Commons,Numi Park,2,8.4,Pending,Yes
+INC01156,2024-10-05,02:39,Police,Welfare Check,Cobblestone Way,Birchwood Estates,Numi Park,3,5.3,Yes,Yes
+INC00233,2024-10-06,13:53,Fire,Brush Fire,Cobblestone Way,Lakeside,Numi Park,2,15.0,Yes,Yes
+INC00325,2024-10-06,02:31,EMS,Allergic Reaction,Hilltop Circle,Birchwood Estates,Numi Park,4,13.2,Pending,Yes
+INC00391,2024-10-06,16:17,EMS,Chest Pain,Cobblestone Way,Meadowbrook,Numi Park,3,6.7,Yes,No
+INC00422,2024-10-06,18:56,Fire,False Alarm,Hilltop Circle,Valley Commons,Numi Park,1,14.4,Yes,Yes
+INC00492,2024-10-06,10:09,EMS,Allergic Reaction,Forest Path,Valley Commons,Numi Park,2,7.8,Yes,No
+INC01163,2024-10-06,01:27,Fire,Electrical Issue,Mill Pond Road,Valley Commons,Numi Park,4,13.4,Yes,Yes
+INC00333,2024-10-07,05:07,EMS,Vehicle Accident,Valley Road,The Summit,Numi Park,1,11.2,Yes,Yes
+INC00346,2024-10-07,02:48,Police,Vehicle Accident,Mill Pond Road,Millpond District,Numi Park,4,4.1,Pending,No
+INC00225,2024-10-08,16:13,Police,Noise Complaint,Stonegate Drive,Birchwood Estates,Numi Park,2,13.2,Yes,Yes
+INC01025,2024-10-08,02:22,Fire,Smoke Investigation,Elm Street,The Summit,Numi Park,4,6.2,Yes,No
+INC00364,2024-10-09,07:40,Police,Vandalism,Willow Creek Drive,Birchwood Estates,Numi Park,4,10.9,Pending,Yes
+INC00982,2024-10-09,21:57,EMS,Fall,Clover Field Lane,Lakeside,Numi Park,2,10.2,Pending,Yes
+INC01044,2024-10-09,15:24,Fire,Smoke Investigation,Mill Pond Road,Pine Ridge,Numi Park,1,9.5,Yes,No
+INC01169,2024-10-09,15:43,Fire,Structure Fire,Cedar Street,Valley Commons,Numi Park,4,13.1,Yes,No
+INC00356,2024-10-11,15:48,Police,Noise Complaint,Cobblestone Way,Meadowbrook,Numi Park,4,17.8,Pending,Yes
+INC00371,2024-10-11,14:08,EMS,Chest Pain,River Bend Road,Pine Ridge,Numi Park,4,13.3,Pending,No
+INC00612,2024-10-11,15:22,Fire,Electrical Issue,Orchard Way,Meadowbrook,Numi Park,3,11.3,Yes,No
+INC00966,2024-10-11,21:08,Police,Vandalism,Harbor View Road,Meadowbrook,Numi Park,3,3.7,Yes,Yes
+INC00109,2024-10-12,18:54,Fire,Brush Fire,Lakeview Drive,Valley Commons,Numi Park,3,13.9,Yes,Yes
+INC00262,2024-10-13,03:08,EMS,Overdose,Elm Street,Pine Ridge,Numi Park,2,17.3,Yes,No
+INC00721,2024-10-13,02:06,EMS,Allergic Reaction,Blue Heron Way,Millpond District,Numi Park,3,2.5,Yes,Yes
+INC00916,2024-10-13,04:17,Police,Theft Report,Stonegate Drive,Valley Commons,Numi Park,4,16.5,Yes,Yes
+INC01173,2024-10-13,13:21,Police,Vehicle Accident,Town Center Drive,Meadowbrook,Numi Park,4,8.5,Yes,Yes
+INC00437,2024-10-14,19:28,Police,Traffic Stop,Summit Court,The Summit,Numi Park,1,16.7,Yes,Yes
+INC00960,2024-10-14,05:39,Fire,False Alarm,Meadow Lane,The Summit,Numi Park,2,11.5,Yes,No
+INC01170,2024-10-14,11:43,Police,Suspicious Activity,Cobblestone Way,Millpond District,Numi Park,3,5.4,Pending,No
+INC00024,2024-10-15,22:22,Police,Theft Report,Willow Creek Drive,Millpond District,Numi Park,1,7.8,Yes,Yes
+INC00268,2024-10-15,17:17,Fire,Structure Fire,Forest Path,Meadowbrook,Numi Park,3,10.6,Yes,Yes
+INC00162,2024-10-16,04:22,EMS,Difficulty Breathing,Pine Ridge Road,Lakeside,Numi Park,4,5.4,Yes,Yes
+INC00763,2024-10-16,17:47,Fire,CO Alarm,Orchard Way,Millpond District,Numi Park,4,7.1,Pending,No
+INC00361,2024-10-17,16:19,Fire,Electrical Issue,Valley Road,Old Town,Numi Park,4,4.0,Pending,No
+INC00476,2024-10-17,02:11,Police,Suspicious Activity,Maple Avenue,Pine Ridge,Numi Park,4,6.2,Pending,Yes
+INC00566,2024-10-17,05:10,Police,Traffic Stop,Mill Pond Road,Lakeside,Numi Park,3,13.9,Yes,No
+INC00582,2024-10-17,13:27,EMS,Overdose,Willow Creek Drive,Pine Ridge,Numi Park,3,5.5,Yes,Yes
+INC01021,2024-10-17,22:19,Police,Noise Complaint,Meadow Lane,The Summit,Numi Park,2,12.8,Yes,No
+INC01084,2024-10-17,01:05,Fire,False Alarm,Maple Avenue,Pine Ridge,Numi Park,1,2.1,Yes,Yes
+INC01181,2024-10-17,18:47,Fire,CO Alarm,Cedar Street,Birchwood Estates,Numi Park,2,17.2,Pending,No
+INC00408,2024-10-18,11:05,Police,Vehicle Accident,Maple Avenue,Old Town,Numi Park,2,9.9,Yes,No
+INC00272,2024-10-19,23:40,EMS,Chest Pain,Ironwood Street,The Summit,Numi Park,3,11.7,Pending,Yes
+INC00692,2024-10-19,21:41,Police,Vehicle Accident,Clover Field Lane,Birchwood Estates,Numi Park,3,5.5,Yes,Yes
+INC01126,2024-10-19,04:46,Police,Domestic Disturbance,Elm Street,The Summit,Numi Park,1,4.4,Yes,Yes
+INC00401,2024-10-20,23:45,Police,Traffic Stop,Clover Field Lane,Birchwood Estates,Numi Park,4,10.0,Yes,No
+INC00124,2024-10-22,02:02,EMS,Allergic Reaction,Summit Court,Meadowbrook,Numi Park,3,17.5,Yes,Yes
+INC00793,2024-10-22,19:34,Police,Vehicle Accident,Town Center Drive,Valley Commons,Numi Park,2,7.2,Yes,Yes
+INC01026,2024-10-23,21:07,Police,Noise Complaint,Elm Street,Lakeside,Numi Park,4,3.8,Yes,No
+INC00099,2024-10-24,20:04,Fire,CO Alarm,Autumn Ridge Road,Pine Ridge,Numi Park,1,16.8,Yes,Yes
+INC00210,2024-10-24,12:36,EMS,Allergic Reaction,Forest Path,Valley Commons,Numi Park,3,9.9,Yes,Yes
+INC00318,2024-10-24,14:34,Police,Theft Report,Autumn Ridge Road,Lakeside,Numi Park,4,10.2,Pending,No
+INC00335,2024-10-24,08:50,Fire,False Alarm,Pine Ridge Road,Valley Commons,Numi Park,1,3.2,Yes,No
+INC00366,2024-10-24,13:25,Fire,Brush Fire,Willow Creek Drive,Valley Commons,Numi Park,4,5.7,Pending,No
+INC00389,2024-10-24,13:47,Police,Theft Report,Numi Park Boulevard,Birchwood Estates,Numi Park,4,9.6,Yes,Yes
+INC00447,2024-10-24,10:43,EMS,Chest Pain,Orchard Way,The Summit,Numi Park,3,16.6,Yes,No
+INC00474,2024-10-24,17:19,Police,Vandalism,Cedar Street,Birchwood Estates,Numi Park,2,10.9,Pending,Yes
+INC00701,2024-10-24,14:07,Police,Theft Report,Elm Street,Millpond District,Numi Park,1,10.4,Pending,No
+INC01184,2024-10-24,05:47,Fire,Brush Fire,Blue Heron Way,Lakeside,Numi Park,1,6.4,Pending,No
+INC00260,2024-10-25,12:44,Fire,False Alarm,Harbor View Road,Birchwood Estates,Numi Park,3,12.7,Yes,No
+INC00748,2024-10-25,07:52,Fire,Structure Fire,Mill Pond Road,Lakeside,Numi Park,3,9.2,Pending,No
+INC00914,2024-10-25,03:02,EMS,Overdose,Willow Creek Drive,Lakeside,Numi Park,2,7.7,Yes,No
+INC01099,2024-10-25,12:27,EMS,Stroke,Meadow Lane,Birchwood Estates,Numi Park,3,16.8,Yes,Yes
+INC01145,2024-10-25,09:12,Fire,Electrical Issue,Cedar Street,Old Town,Numi Park,2,12.4,Pending,Yes
+INC00057,2024-10-26,04:29,EMS,Stroke,Pine Ridge Road,Valley Commons,Numi Park,3,9.2,Yes,No
+INC00138,2024-10-26,22:53,EMS,Fall,Ironwood Street,The Summit,Numi Park,3,6.8,Yes,No
+INC00254,2024-10-26,04:18,Fire,Electrical Issue,Mill Pond Road,Valley Commons,Numi Park,2,6.1,Yes,Yes
+INC00410,2024-10-26,19:03,Fire,False Alarm,River Bend Road,Millpond District,Numi Park,3,3.5,Pending,No
+INC00558,2024-10-26,15:07,Fire,Assist EMS,Orchard Way,Millpond District,Numi Park,4,3.9,Yes,No
+INC00744,2024-10-26,00:07,Fire,Brush Fire,Cedar Street,Old Town,Numi Park,1,17.1,Yes,No
+INC00746,2024-10-26,11:40,Fire,False Alarm,Orchard Way,Millpond District,Numi Park,4,10.3,Yes,No
+INC00403,2024-10-27,05:13,EMS,Stroke,Clover Field Lane,Pine Ridge,Numi Park,4,12.5,Yes,Yes
+INC00576,2024-10-27,04:47,Fire,False Alarm,Cobblestone Way,Valley Commons,Numi Park,4,17.7,Yes,No
+INC00580,2024-10-27,21:45,EMS,Stroke,Clover Field Lane,Birchwood Estates,Numi Park,2,7.5,Yes,Yes
+INC00772,2024-10-27,14:24,EMS,Medical Emergency,Ironwood Street,Meadowbrook,Numi Park,1,8.4,Yes,Yes
+INC00899,2024-10-27,19:36,Police,Domestic Disturbance,Stonegate Drive,Millpond District,Numi Park,1,12.5,Pending,No
+INC00094,2024-10-28,16:22,Police,Vandalism,Orchard Way,Pine Ridge,Numi Park,2,13.5,Yes,Yes
+INC00624,2024-10-28,03:12,EMS,Chest Pain,Clover Field Lane,Old Town,Numi Park,2,3.7,Yes,Yes
+INC01189,2024-10-28,03:23,Police,Noise Complaint,Stonegate Drive,Millpond District,Numi Park,1,11.6,Yes,No
+INC00050,2024-10-29,08:44,Fire,False Alarm,Old Post Road,Old Town,Numi Park,3,18.0,Yes,Yes
+INC00418,2024-10-29,11:48,Police,Welfare Check,Autumn Ridge Road,Meadowbrook,Numi Park,1,16.0,Yes,Yes
+INC00043,2024-10-30,11:05,EMS,Fall,River Bend Road,Pine Ridge,Numi Park,1,4.0,Yes,Yes
+INC00351,2024-10-30,01:10,Fire,Assist EMS,Hilltop Circle,Old Town,Numi Park,3,4.4,Pending,No
+INC00491,2024-10-30,01:55,EMS,Stroke,Mill Pond Road,Old Town,Numi Park,2,14.5,Yes,Yes
+INC00795,2024-10-30,20:13,EMS,Stroke,Forest Path,Valley Commons,Numi Park,4,9.4,Yes,No
+INC00053,2024-10-31,07:48,Fire,Vehicle Fire,Numi Park Boulevard,Lakeside,Numi Park,1,15.2,Pending,Yes
+INC00399,2024-10-31,04:56,Police,Suspicious Activity,Cedar Street,Pine Ridge,Numi Park,1,14.8,Yes,Yes
+INC00126,2024-11-01,05:14,EMS,Fall,Cobblestone Way,Meadowbrook,Numi Park,3,6.0,Yes,No
+INC00363,2024-11-01,13:52,Police,Theft Report,Elm Street,Pine Ridge,Numi Park,3,2.4,Yes,No
+INC00913,2024-11-01,22:36,Fire,CO Alarm,Pine Ridge Road,Pine Ridge,Numi Park,4,14.4,Yes,Yes
+INC01019,2024-11-01,12:49,Fire,False Alarm,Sunrise Blvd,Meadowbrook,Numi Park,1,7.8,Pending,No
+INC00007,2024-11-02,14:23,Police,Vehicle Accident,Maple Avenue,Old Town,Numi Park,4,4.5,Yes,No
+INC00429,2024-11-02,03:22,EMS,Stroke,Birchwood Lane,Old Town,Numi Park,4,5.8,Yes,Yes
+INC00459,2024-11-02,11:38,Fire,Electrical Issue,Willow Creek Drive,Old Town,Numi Park,3,2.2,Yes,No
+INC00300,2024-11-03,19:53,Police,Theft Report,Fernwood Circle,Birchwood Estates,Numi Park,3,15.8,Yes,No
+INC00902,2024-11-03,13:42,EMS,Fall,Fernwood Circle,Meadowbrook,Numi Park,1,3.7,Yes,No
+INC00058,2024-11-04,07:12,Fire,Vehicle Fire,Elm Street,Meadowbrook,Numi Park,1,16.8,Pending,Yes
+INC00436,2024-11-04,13:10,Police,Domestic Disturbance,Autumn Ridge Road,Birchwood Estates,Numi Park,2,4.7,Yes,Yes
+INC00493,2024-11-04,05:42,Fire,Brush Fire,Fernwood Circle,The Summit,Numi Park,4,4.3,Yes,Yes
+INC01069,2024-11-04,12:15,EMS,Chest Pain,Stonegate Drive,Millpond District,Numi Park,1,16.9,Yes,No
+INC00416,2024-11-05,12:58,Police,Noise Complaint,Stonegate Drive,The Summit,Numi Park,2,11.2,Yes,Yes
+INC01024,2024-11-05,16:53,EMS,Vehicle Accident,Maple Avenue,Birchwood Estates,Numi Park,3,9.1,Yes,Yes
+INC01037,2024-11-05,15:12,Police,Domestic Disturbance,Cobblestone Way,Valley Commons,Numi Park,1,4.3,Yes,No
+INC01076,2024-11-05,02:55,Fire,Electrical Issue,Willow Creek Drive,Old Town,Numi Park,1,4.2,Yes,No
+INC00879,2024-11-06,22:53,Fire,Assist EMS,Harbor View Road,Meadowbrook,Numi Park,3,17.2,Yes,Yes
+INC01014,2024-11-06,21:57,Fire,Smoke Investigation,Numi Park Boulevard,Millpond District,Numi Park,4,14.5,Yes,Yes
+INC01103,2024-11-07,19:56,Police,Theft Report,Misty Hollow,The Summit,Numi Park,1,9.7,Yes,Yes
+INC00114,2024-11-08,17:44,Fire,Assist EMS,Willow Creek Drive,Birchwood Estates,Numi Park,4,4.6,Pending,No
+INC00930,2024-11-08,12:16,Police,Traffic Stop,Misty Hollow,Millpond District,Numi Park,4,13.7,Yes,No
+INC00431,2024-11-09,04:42,Fire,Vehicle Fire,Willow Creek Drive,Millpond District,Numi Park,3,3.3,Yes,No
+INC01008,2024-11-09,10:08,Police,Vehicle Accident,Valley Road,Meadowbrook,Numi Park,2,2.3,Yes,No
+INC00274,2024-11-10,00:36,Fire,Smoke Investigation,Hilltop Circle,Meadowbrook,Numi Park,3,14.2,Yes,No
+INC01137,2024-11-10,06:21,Fire,Vehicle Fire,Lakeview Drive,Valley Commons,Numi Park,4,9.5,Pending,Yes
+INC01164,2024-11-10,03:04,EMS,Allergic Reaction,Blue Heron Way,Lakeside,Numi Park,1,9.2,Yes,Yes
+INC00063,2024-11-11,17:18,Fire,Vehicle Fire,River Bend Road,Lakeside,Numi Park,4,12.9,Yes,Yes
+INC00093,2024-11-11,02:33,Police,Theft Report,Fernwood Circle,The Summit,Numi Park,2,9.3,Pending,No
+INC00265,2024-11-11,12:13,Police,Suspicious Activity,Lakeview Drive,Meadowbrook,Numi Park,2,11.5,Yes,Yes
+INC00868,2024-11-11,01:39,Fire,Brush Fire,Elm Street,Millpond District,Numi Park,2,12.4,Pending,No
+INC00396,2024-11-12,12:30,Fire,Structure Fire,Summit Court,The Summit,Numi Park,2,13.5,Yes,No
+INC00782,2024-11-12,09:17,Police,Vandalism,Blue Heron Way,The Summit,Numi Park,1,2.6,Yes,No
+INC01128,2024-11-12,14:29,Fire,Electrical Issue,Town Center Drive,Old Town,Numi Park,4,13.7,Yes,Yes
+INC00150,2024-11-13,14:27,EMS,Fall,Ironwood Street,Birchwood Estates,Numi Park,4,10.8,Yes,No
+INC00182,2024-11-14,05:55,Fire,Structure Fire,Blue Heron Way,Lakeside,Numi Park,4,5.6,Yes,Yes
+INC00821,2024-11-14,13:41,Fire,Electrical Issue,River Bend Road,Pine Ridge,Numi Park,3,12.6,Yes,Yes
+INC01006,2024-11-14,04:29,Police,Noise Complaint,Autumn Ridge Road,Pine Ridge,Numi Park,4,16.4,Yes,Yes
+INC01147,2024-11-14,14:22,Police,Vehicle Accident,Old Post Road,The Summit,Numi Park,2,11.5,Pending,No
+INC00125,2024-11-15,19:39,EMS,Medical Emergency,Pine Ridge Road,The Summit,Numi Park,3,7.8,Yes,Yes
+INC00242,2024-11-15,10:56,Fire,CO Alarm,Blue Heron Way,Meadowbrook,Numi Park,1,6.5,Yes,Yes
+INC00278,2024-11-15,03:29,EMS,Stroke,Harbor View Road,The Summit,Numi Park,3,17.8,Yes,No
+INC00634,2024-11-15,08:32,EMS,Allergic Reaction,Autumn Ridge Road,Valley Commons,Numi Park,4,15.2,Pending,Yes
+INC00992,2024-11-15,11:18,EMS,Overdose,Sunrise Blvd,Millpond District,Numi Park,3,6.2,Yes,No
+INC01041,2024-11-15,06:35,EMS,Overdose,River Bend Road,Pine Ridge,Numi Park,1,13.9,Pending,No
+INC00256,2024-11-16,04:59,Police,Traffic Stop,Autumn Ridge Road,Pine Ridge,Numi Park,2,4.9,Yes,No
+INC00258,2024-11-16,12:28,EMS,Allergic Reaction,Orchard Way,Birchwood Estates,Numi Park,3,6.2,Yes,No
+INC00388,2024-11-16,09:43,Police,Noise Complaint,Orchard Way,The Summit,Numi Park,1,9.1,Yes,Yes
+INC00308,2024-11-17,20:24,Fire,False Alarm,Old Post Road,Meadowbrook,Numi Park,1,5.2,Yes,Yes
+INC00669,2024-11-17,07:34,EMS,Medical Emergency,Maple Avenue,Birchwood Estates,Numi Park,3,3.3,Pending,No
+INC00915,2024-11-17,02:48,EMS,Fall,Maple Avenue,Meadowbrook,Numi Park,4,5.5,Yes,No
+INC00025,2024-11-18,01:51,EMS,Stroke,Autumn Ridge Road,Old Town,Numi Park,3,5.7,Yes,Yes
+INC00015,2024-11-19,04:46,Police,Traffic Stop,Willow Creek Drive,The Summit,Numi Park,1,7.8,Pending,No
+INC00048,2024-11-19,16:27,Police,Suspicious Activity,Maple Avenue,The Summit,Numi Park,4,4.2,Yes,Yes
+INC00052,2024-11-19,09:15,Fire,Structure Fire,Ironwood Street,Valley Commons,Numi Park,1,9.5,Yes,Yes
+INC00733,2024-11-19,03:44,EMS,Stroke,Hilltop Circle,Birchwood Estates,Numi Park,2,15.9,Yes,No
+INC00785,2024-11-19,16:31,EMS,Chest Pain,Hilltop Circle,Meadowbrook,Numi Park,4,16.7,Yes,Yes
+INC00012,2024-11-20,02:43,Police,Noise Complaint,Mill Pond Road,Valley Commons,Numi Park,2,7.3,Yes,Yes
+INC00294,2024-11-21,10:56,Fire,Brush Fire,Clover Field Lane,Meadowbrook,Numi Park,2,7.1,Yes,No
+INC00844,2024-11-21,20:10,Fire,Assist EMS,Autumn Ridge Road,Millpond District,Numi Park,2,3.5,Pending,Yes
+INC00852,2024-11-21,14:06,Police,Vandalism,Mill Pond Road,Lakeside,Numi Park,1,3.1,Yes,Yes
+INC00947,2024-11-21,12:03,Police,Vandalism,Cobblestone Way,Millpond District,Numi Park,4,6.5,Yes,No
+INC00183,2024-11-22,13:29,Police,Vehicle Accident,Maple Avenue,Meadowbrook,Numi Park,3,11.8,Yes,Yes
+INC00205,2024-11-22,10:43,Fire,Electrical Issue,Pine Ridge Road,Valley Commons,Numi Park,2,9.1,Yes,No
+INC00607,2024-11-22,03:37,Fire,CO Alarm,Old Post Road,Meadowbrook,Numi Park,3,2.8,Yes,Yes
+INC00173,2024-11-23,17:49,Police,Theft Report,Misty Hollow,Lakeside,Numi Park,2,7.1,Yes,No
+INC00577,2024-11-23,04:02,Fire,False Alarm,Willow Creek Drive,Valley Commons,Numi Park,3,4.8,Yes,No
+INC00654,2024-11-23,22:18,Fire,Brush Fire,Sunrise Blvd,The Summit,Numi Park,4,8.9,Yes,No
+INC00658,2024-11-23,15:59,Police,Vandalism,Hilltop Circle,Millpond District,Numi Park,1,15.7,Yes,Yes
+INC00812,2024-11-23,02:14,Police,Welfare Check,Maple Avenue,Birchwood Estates,Numi Park,4,17.0,Yes,No
+INC00828,2024-11-24,23:42,Police,Welfare Check,Hilltop Circle,Millpond District,Numi Park,3,15.9,Yes,Yes
+INC01152,2024-11-24,04:48,EMS,Fall,Summit Court,Old Town,Numi Park,2,3.2,Yes,No
+INC00989,2024-11-25,00:05,Fire,False Alarm,Elm Street,Pine Ridge,Numi Park,3,4.2,Yes,No
+INC01146,2024-11-25,08:59,EMS,Medical Emergency,Birchwood Lane,Millpond District,Numi Park,2,13.6,Pending,No
+INC00452,2024-11-26,07:31,EMS,Fall,Birchwood Lane,Pine Ridge,Numi Park,2,6.4,Yes,Yes
+INC00834,2024-11-26,22:43,Fire,Assist EMS,Maple Avenue,Birchwood Estates,Numi Park,1,16.3,Pending,Yes
+INC00898,2024-11-26,11:26,Fire,Smoke Investigation,Numi Park Boulevard,The Summit,Numi Park,3,11.6,Yes,Yes
+INC01004,2024-11-26,04:51,Police,Traffic Stop,Hilltop Circle,Meadowbrook,Numi Park,4,4.9,Yes,No
+INC00180,2024-11-27,22:38,Fire,Smoke Investigation,Birchwood Lane,Meadowbrook,Numi Park,4,12.9,Pending,Yes
+INC01116,2024-11-27,08:03,Fire,Assist EMS,Forest Path,Valley Commons,Numi Park,2,13.3,Pending,Yes
+INC00037,2024-11-28,21:17,EMS,Overdose,Numi Park Boulevard,Birchwood Estates,Numi Park,2,4.1,Yes,No
+INC00110,2024-11-28,15:30,EMS,Overdose,Ironwood Street,Old Town,Numi Park,2,17.0,Yes,No
+INC01034,2024-11-28,01:47,EMS,Fall,Elm Street,Millpond District,Numi Park,1,2.2,Yes,No
+INC01157,2024-11-28,14:51,Fire,Structure Fire,Willow Creek Drive,Meadowbrook,Numi Park,4,2.0,Yes,Yes
+INC00141,2024-11-29,19:15,Fire,Assist EMS,Summit Court,The Summit,Numi Park,1,15.2,Yes,No
+INC00235,2024-11-29,18:11,Police,Traffic Stop,Autumn Ridge Road,Lakeside,Numi Park,3,5.2,Yes,No
+INC00532,2024-11-29,14:19,EMS,Overdose,Meadow Lane,Lakeside,Numi Park,4,6.7,Yes,No
+INC00627,2024-11-29,21:00,EMS,Chest Pain,Meadow Lane,Old Town,Numi Park,3,12.4,Yes,No
+INC00070,2024-11-30,11:27,EMS,Difficulty Breathing,Town Center Drive,Lakeside,Numi Park,4,2.9,Yes,Yes
+INC00462,2024-11-30,21:50,Fire,Smoke Investigation,Orchard Way,Old Town,Numi Park,1,9.0,Pending,No
+INC00528,2024-11-30,11:45,Police,Welfare Check,Old Post Road,Meadowbrook,Numi Park,2,4.4,Yes,Yes
+INC00687,2024-11-30,05:24,Fire,Brush Fire,Old Post Road,Pine Ridge,Numi Park,2,8.3,Pending,Yes
+INC00710,2024-11-30,03:44,EMS,Difficulty Breathing,Autumn Ridge Road,Millpond District,Numi Park,2,15.5,Yes,No
+INC01055,2024-11-30,22:06,Fire,CO Alarm,Harbor View Road,Lakeside,Numi Park,1,10.4,Yes,No
+INC00679,2024-12-01,13:27,EMS,Difficulty Breathing,Stonegate Drive,Lakeside,Numi Park,1,8.7,Yes,No
+INC00232,2024-12-02,01:48,Fire,CO Alarm,Willow Creek Drive,Old Town,Numi Park,2,11.3,Yes,Yes
+INC00470,2024-12-02,23:04,EMS,Overdose,Elm Street,Valley Commons,Numi Park,1,10.5,Yes,No
+INC00629,2024-12-02,01:53,Police,Noise Complaint,Sunrise Blvd,Old Town,Numi Park,4,3.3,Yes,Yes
+INC00905,2024-12-02,05:32,EMS,Chest Pain,Hilltop Circle,Birchwood Estates,Numi Park,1,14.3,Pending,Yes
+INC00101,2024-12-03,16:57,Fire,Assist EMS,Town Center Drive,Millpond District,Numi Park,1,4.3,Yes,No
+INC00195,2024-12-03,02:45,Police,Noise Complaint,Hilltop Circle,Millpond District,Numi Park,2,17.8,Pending,Yes
+INC00553,2024-12-03,09:13,Fire,Vehicle Fire,Summit Court,Millpond District,Numi Park,1,8.5,Yes,Yes
+INC00784,2024-12-03,18:14,EMS,Fall,Stonegate Drive,The Summit,Numi Park,2,14.6,Yes,No
+INC00443,2024-12-04,22:45,EMS,Difficulty Breathing,Fernwood Circle,The Summit,Numi Park,3,7.9,Yes,Yes
+INC00355,2024-12-05,08:58,Fire,Assist EMS,Harbor View Road,Valley Commons,Numi Park,3,17.3,Yes,No
+INC00805,2024-12-05,10:50,Fire,Assist EMS,Stonegate Drive,Old Town,Numi Park,3,10.7,Yes,Yes
+INC01198,2024-12-05,14:08,EMS,Allergic Reaction,Meadow Lane,Old Town,Numi Park,1,9.1,Yes,No
+INC00186,2024-12-06,18:32,EMS,Allergic Reaction,Birchwood Lane,Pine Ridge,Numi Park,2,14.4,Pending,No
+INC00243,2024-12-06,05:19,Fire,Vehicle Fire,Cobblestone Way,Valley Commons,Numi Park,2,4.8,Pending,Yes
+INC00348,2024-12-06,15:26,Fire,CO Alarm,Meadow Lane,Valley Commons,Numi Park,1,11.8,Yes,No
+INC00850,2024-12-06,21:36,Fire,False Alarm,Meadow Lane,The Summit,Numi Park,3,15.1,Yes,Yes
+INC00919,2024-12-06,21:52,Fire,Brush Fire,Cobblestone Way,Millpond District,Numi Park,3,12.5,Yes,Yes
+INC00648,2024-12-07,00:31,EMS,Overdose,Meadow Lane,Old Town,Numi Park,1,15.9,Yes,No
+INC00856,2024-12-08,16:59,EMS,Fall,Stonegate Drive,Old Town,Numi Park,3,8.4,Yes,Yes
+INC00188,2024-12-09,20:20,Police,Vandalism,Willow Creek Drive,Meadowbrook,Numi Park,1,6.4,Yes,No
+INC00246,2024-12-09,03:06,Fire,Assist EMS,Blue Heron Way,Lakeside,Numi Park,3,3.4,Yes,Yes
+INC00673,2024-12-09,05:14,Fire,Brush Fire,Stonegate Drive,Valley Commons,Numi Park,4,5.6,Yes,No
+INC00264,2024-12-10,08:27,Fire,Electrical Issue,Meadow Lane,Birchwood Estates,Numi Park,2,14.3,Yes,Yes
+INC00283,2024-12-10,16:51,EMS,Allergic Reaction,Numi Park Boulevard,Birchwood Estates,Numi Park,2,16.9,Yes,No
+INC00941,2024-12-10,10:02,Police,Vehicle Accident,Stonegate Drive,Birchwood Estates,Numi Park,3,8.1,Yes,No
+INC00222,2024-12-11,21:44,EMS,Vehicle Accident,Elm Street,The Summit,Numi Park,1,12.4,Yes,Yes
+INC00862,2024-12-11,02:08,Police,Welfare Check,Sunrise Blvd,The Summit,Numi Park,1,6.1,Yes,Yes
+INC00866,2024-12-11,15:43,EMS,Chest Pain,Valley Road,Valley Commons,Numi Park,3,4.3,Yes,No
+INC01095,2024-12-11,01:55,EMS,Stroke,Harbor View Road,Valley Commons,Numi Park,2,9.7,Pending,No
+INC00895,2024-12-12,11:31,Police,Noise Complaint,Orchard Way,Meadowbrook,Numi Park,4,13.5,Yes,No
+INC00928,2024-12-12,03:54,Police,Vandalism,Blue Heron Way,Meadowbrook,Numi Park,3,16.0,Yes,Yes
+INC00198,2024-12-13,16:11,EMS,Medical Emergency,River Bend Road,Pine Ridge,Numi Park,3,15.5,Yes,No
+INC01118,2024-12-13,00:16,Fire,Assist EMS,Cobblestone Way,Meadowbrook,Numi Park,4,11.7,Yes,Yes
+INC00060,2024-12-14,07:23,EMS,Vehicle Accident,Cobblestone Way,The Summit,Numi Park,3,15.0,Yes,Yes
+INC00288,2024-12-14,05:27,Police,Vehicle Accident,Orchard Way,Pine Ridge,Numi Park,2,4.8,Yes,Yes
+INC00754,2024-12-14,15:44,Police,Vandalism,Summit Court,Lakeside,Numi Park,4,10.6,Pending,No
+INC00151,2024-12-15,08:06,EMS,Allergic Reaction,Elm Street,Valley Commons,Numi Park,4,14.1,Yes,No
+INC00552,2024-12-15,21:19,Police,Suspicious Activity,Clover Field Lane,The Summit,Numi Park,2,11.2,Yes,Yes
+INC00800,2024-12-15,07:51,Fire,Smoke Investigation,Forest Path,The Summit,Numi Park,2,8.9,Pending,No
+INC00824,2024-12-15,22:25,Police,Vandalism,River Bend Road,Birchwood Estates,Numi Park,4,5.1,Yes,No
+INC01199,2024-12-15,06:44,Fire,Electrical Issue,Sunrise Blvd,Meadowbrook,Numi Park,3,5.6,Yes,Yes
+INC00106,2024-12-16,14:27,Police,Welfare Check,Town Center Drive,Valley Commons,Numi Park,1,5.7,Pending,Yes
+INC00375,2024-12-16,12:32,Fire,Assist EMS,Lakeview Drive,Lakeside,Numi Park,3,12.3,Pending,No
+INC00554,2024-12-16,04:06,EMS,Allergic Reaction,Cobblestone Way,Pine Ridge,Numi Park,1,4.0,Yes,Yes
+INC00723,2024-12-16,12:15,Police,Traffic Stop,Pine Ridge Road,The Summit,Numi Park,2,8.2,Yes,Yes
+INC00861,2024-12-16,13:35,Police,Theft Report,Elm Street,The Summit,Numi Park,3,10.2,Yes,No
+INC00116,2024-12-17,07:45,Police,Vehicle Accident,Town Center Drive,Pine Ridge,Numi Park,4,3.1,Yes,No
+INC00287,2024-12-17,08:51,Police,Suspicious Activity,Meadow Lane,Valley Commons,Numi Park,2,4.6,Yes,Yes
+INC00362,2024-12-17,21:51,Fire,Electrical Issue,Hilltop Circle,Pine Ridge,Numi Park,2,17.7,Pending,Yes
+INC00434,2024-12-17,20:32,Fire,Smoke Investigation,Valley Road,The Summit,Numi Park,3,2.2,Yes,Yes
+INC00527,2024-12-17,21:12,Police,Theft Report,Valley Road,Old Town,Numi Park,3,9.6,Yes,Yes
+INC00661,2024-12-17,11:01,Fire,Structure Fire,Stonegate Drive,Old Town,Numi Park,4,5.1,Yes,Yes
+INC00677,2024-12-17,20:21,Fire,Assist EMS,Cedar Street,Meadowbrook,Numi Park,3,6.3,Pending,Yes
+INC00918,2024-12-17,08:35,Fire,Brush Fire,Cedar Street,Pine Ridge,Numi Park,2,5.1,Yes,Yes
+INC01028,2024-12-17,12:26,EMS,Difficulty Breathing,Misty Hollow,The Summit,Numi Park,2,10.0,Pending,No
+INC00631,2024-12-18,10:13,Police,Domestic Disturbance,Sunrise Blvd,Millpond District,Numi Park,1,10.6,Pending,No
+INC00756,2024-12-18,20:56,Police,Welfare Check,Old Post Road,Pine Ridge,Numi Park,3,8.0,Pending,Yes
+INC00877,2024-12-18,06:54,EMS,Fall,Meadow Lane,Old Town,Numi Park,3,11.4,Yes,Yes
+INC00988,2024-12-18,07:46,Police,Vandalism,River Bend Road,Old Town,Numi Park,3,2.3,Yes,Yes
+INC00207,2024-12-19,19:12,Police,Vandalism,Numi Park Boulevard,Valley Commons,Numi Park,3,15.2,Yes,No
+INC00628,2024-12-19,17:50,EMS,Chest Pain,Autumn Ridge Road,Valley Commons,Numi Park,2,6.7,Yes,Yes
+INC00739,2024-12-19,20:11,Fire,False Alarm,Misty Hollow,Lakeside,Numi Park,4,14.8,Yes,No
+INC00755,2024-12-19,05:51,Police,Noise Complaint,Valley Road,Birchwood Estates,Numi Park,4,4.9,Yes,No
+INC00887,2024-12-20,18:20,EMS,Difficulty Breathing,Lakeview Drive,Pine Ridge,Numi Park,2,11.7,Pending,No
+INC00137,2024-12-21,20:59,Fire,False Alarm,Summit Court,Millpond District,Numi Park,2,9.3,Yes,No
+INC00163,2024-12-21,11:19,EMS,Medical Emergency,Meadow Lane,Old Town,Numi Park,2,10.4,Yes,No
+INC00376,2024-12-22,20:00,Police,Theft Report,Numi Park Boulevard,Meadowbrook,Numi Park,1,2.2,Yes,Yes
+INC00681,2024-12-22,00:37,EMS,Difficulty Breathing,Hilltop Circle,Meadowbrook,Numi Park,1,11.0,Yes,Yes
+INC00788,2024-12-22,20:11,Police,Vehicle Accident,Sunrise Blvd,Pine Ridge,Numi Park,2,16.8,Yes,Yes
+INC00277,2024-12-23,03:01,Fire,CO Alarm,Willow Creek Drive,Millpond District,Numi Park,2,3.8,Yes,No
+INC00380,2024-12-23,16:32,Police,Theft Report,Summit Court,Meadowbrook,Numi Park,2,4.4,Yes,No
+INC00547,2024-12-23,12:02,Fire,Brush Fire,Stonegate Drive,Valley Commons,Numi Park,4,9.7,Yes,No
+INC00561,2024-12-23,02:31,EMS,Difficulty Breathing,Mill Pond Road,The Summit,Numi Park,2,12.7,Yes,Yes
+INC00990,2024-12-23,02:53,EMS,Difficulty Breathing,Maple Avenue,Millpond District,Numi Park,3,8.6,Yes,Yes
+INC00130,2024-12-24,09:05,Fire,Brush Fire,Misty Hollow,Old Town,Numi Park,1,2.8,Yes,Yes
+INC00519,2024-12-24,12:12,Fire,Vehicle Fire,Stonegate Drive,Old Town,Numi Park,3,14.9,Pending,Yes
+INC00786,2024-12-24,16:28,EMS,Allergic Reaction,Lakeview Drive,Meadowbrook,Numi Park,2,2.4,Yes,Yes
+INC01017,2024-12-24,22:18,Police,Theft Report,Stonegate Drive,The Summit,Numi Park,2,15.2,Yes,Yes
+INC00097,2024-12-25,03:25,EMS,Difficulty Breathing,Valley Road,Lakeside,Numi Park,4,6.4,Yes,Yes
+INC00717,2024-12-25,00:27,EMS,Allergic Reaction,Autumn Ridge Road,Meadowbrook,Numi Park,4,9.6,Pending,No
+INC00819,2024-12-25,15:45,Fire,False Alarm,Cobblestone Way,Birchwood Estates,Numi Park,1,3.1,Yes,No
+INC00976,2024-12-25,11:26,EMS,Medical Emergency,Blue Heron Way,Pine Ridge,Numi Park,2,15.3,Yes,Yes
+INC00367,2024-12-26,22:17,EMS,Medical Emergency,Ironwood Street,Valley Commons,Numi Park,2,9.5,Yes,Yes
+INC00750,2024-12-26,10:48,EMS,Medical Emergency,Maple Avenue,Old Town,Numi Park,4,9.3,Yes,No
+INC00817,2024-12-26,16:16,Police,Theft Report,Maple Avenue,Pine Ridge,Numi Park,4,10.7,Pending,No
+INC00874,2024-12-26,22:56,Fire,CO Alarm,Valley Road,Valley Commons,Numi Park,2,2.5,Pending,No
+INC01100,2024-12-26,02:57,EMS,Medical Emergency,Elm Street,The Summit,Numi Park,4,17.6,Pending,Yes
+INC00211,2024-12-27,04:25,Police,Vandalism,Elm Street,Millpond District,Numi Park,2,5.1,Yes,No
+INC00693,2024-12-27,02:26,Fire,Brush Fire,Fernwood Circle,Pine Ridge,Numi Park,4,11.0,Pending,Yes
+INC00749,2024-12-27,20:48,Police,Welfare Check,Misty Hollow,The Summit,Numi Park,1,9.5,Pending,Yes
+INC00993,2024-12-27,04:05,EMS,Overdose,Summit Court,The Summit,Numi Park,1,4.2,Pending,Yes
+INC01082,2024-12-27,17:40,Police,Suspicious Activity,Town Center Drive,Pine Ridge,Numi Park,3,4.0,Yes,Yes
+INC01149,2024-12-27,21:58,Fire,Electrical Issue,Lakeview Drive,Valley Commons,Numi Park,1,7.8,Yes,No
+INC00241,2024-12-28,20:53,EMS,Overdose,Pine Ridge Road,Old Town,Numi Park,4,11.0,Yes,Yes
+INC00686,2024-12-28,22:05,Police,Domestic Disturbance,Maple Avenue,Pine Ridge,Numi Park,1,10.8,Yes,Yes
+INC00707,2024-12-28,04:03,Fire,Smoke Investigation,Sunrise Blvd,Lakeside,Numi Park,2,12.5,Yes,No
+INC00759,2024-12-28,15:09,Police,Theft Report,Stonegate Drive,The Summit,Numi Park,1,11.5,Pending,No
+INC01035,2024-12-28,13:37,Fire,Assist EMS,Cobblestone Way,Old Town,Numi Park,2,15.1,Pending,No
+INC00535,2024-12-29,18:44,EMS,Vehicle Accident,Clover Field Lane,Pine Ridge,Numi Park,1,10.8,Pending,No
+INC00656,2024-12-29,02:43,Police,Theft Report,Maple Avenue,Pine Ridge,Numi Park,2,4.2,Yes,No
+INC01013,2024-12-30,01:58,Police,Suspicious Activity,Old Post Road,Pine Ridge,Numi Park,3,17.2,Yes,Yes

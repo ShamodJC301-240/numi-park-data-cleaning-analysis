@@ -1,0 +1,21 @@
+geo_id,name,type,location,town,state,description,acres,elevation_ft,public_access,managed_by
+GEO01,Mirror Lake,Lake,Northern edge of town,Numi Park,VT,"124-acre glacial lake, max depth 38ft, stocked with trout and bass",2486.6,,Yes,Private
+GEO02,Numi Creek,Creek,Runs through town center,Numi Park,VT,"Fed by Mirror Lake, flows south 4.2 miles through town",,,Partial,Private
+GEO03,Mill Pond,Pond,Near Mill Pond Road,Numi Park,VT,"Historic mill pond, 6 acres, popular for ice skating in winter",,,Yes,Private
+GEO04,Hidden Spring,Spring,Deep Forest Area,Numi Park,VT,"Natural freshwater spring, source of Numi Creek headwaters",,,Partial,Federal Forest Service
+GEO05,Summit Peak,Mountain,Northeast,Numi Park,VT,"Highest point at 3,847ft, groomed ski trails, hiking in summer",,1318.0,Yes,Private
+GEO06,Pine Ridge,Ridge,East of town,Numi Park,VT,"Long wooded ridge, 2,200ft elevation, popular hiking corridor",,2004.0,Partial,Federal Forest Service
+GEO07,Ironwood Bluff,Bluff,West of town,Numi Park,VT,"Dramatic rock face overlooking valley, 1,600ft, scenic overlook",,1759.0,Partial,Federal Forest Service
+GEO08,Meadow Hill,Hill,South of town,Numi Park,VT,"Gentle hill, 900ft, farmland and apple orchards on lower slopes",,3719.0,Yes,State of Vermont
+GEO09,Fernwood Forest,Forest,Northwest,Numi Park,VT,"2,800-acre mixed hardwood forest, maple, birch, oak, hiking trails",1425.7,,Yes,State of Vermont
+GEO10,Pine Ridge State Forest,Forest,East,Numi Park,VT,"1,400-acre pine forest managed by state, logging permitted zones",2231.2,,Yes,Private
+GEO11,Birchwood Grove,Forest,South,Numi Park,VT,"Small 200-acre birch grove, popular for fall foliage walks",2141.4,,Yes,Private
+GEO12,Misty Hollow Woods,Forest,West,Numi Park,VT,"Dense hemlock forest in a valley hollow, year-round shade",1017.1,,Partial,State of Vermont
+GEO13,Numi Park Town Green,Park,Town Center,Numi Park,VT,"2-acre green with gazebo, benches, seasonal farmers market",375.9,,Yes,Private
+GEO14,Lakeview Park,Park,Lakeside,Numi Park,VT,"8-acre lakefront park with beach, boat launch, picnic pavilions",1158.4,,Yes,State of Vermont
+GEO15,Meadowbrook Park,Park,Meadowbrook neighborhood,Numi Park,VT,"4-acre neighborhood park, baseball diamond, playground",1161.9,,Yes,Private
+GEO16,River Walk Trail,Trail,Along Numi Creek,Numi Park,VT,2.1-mile paved trail following the creek through town,,,Yes,Federal Forest Service
+GEO17,Summit Trail System,Trail,Pine Ridge / Summit Peak,Numi Park,VT,18 miles of marked hiking and mountain bike trails,,,Yes,State of Vermont
+GEO18,Old Quarry,Landmark,North end of Pine Ridge,Numi Park,VT,"Abandoned granite quarry, now a swimming hole in summer",,,Yes,Town of Numi Park
+GEO19,Covered Bridge,Landmark,Mill Pond Road,Numi Park,VT,"Historic 1887 covered bridge over Numi Creek, on town registry",,,Partial,Private
+GEO20,Viewpoint Overlook,Overlook,Ironwood Bluff summit,Numi Park,VT,"Panoramic view of Mirror Lake and valley, accessible by trail",,1177.0,Yes,Town of Numi Park
